@@ -37,3 +37,5 @@ Things that cannot be verified from the build environment (a headless Linux Chro
 
 - [ ] Announcements (Review > Listening lab > Announcements): in Live mode the button plays once and then reads “Played once”; Practice mode replays and slows; the voice is Japanese; questions appear after playing.
 - [ ] Email composer on a phone: long Japanese lines wrap inside the cards and Copy email puts the text on the clipboard.
+
+- [ ] Journey log > Memories on a phone: choose a photo from the camera roll (try a large one and, on iPhone, a HEIC), save, reload, and export a backup; the photo should still show after restoring it.

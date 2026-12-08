@@ -79,6 +79,8 @@ export interface JournalRecord {
   kind: 'entry' | 'memory' | 'stamp';
   text: string;
   ref?: string;
+  /** A memory's photo, shrunk and stored as a JPEG data URL so it is part of the JSON backup. */
+  photo?: string;
 }
 export interface NoteRecord {
   id?: number;

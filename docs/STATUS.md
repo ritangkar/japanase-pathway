@@ -57,7 +57,7 @@ Last updated: Chapter 2 slice (D201 to D203).
 Be clear about the size of the gap: the app is a working, tested framework with one real chapter. Not built or not authored:
 
 - **Content**: Depth at N3 and N2: vocabulary is 81 N3 and 73 N2 words against targets of 3,000 to 3,800 and 5,500 to 7,500; and depth in the professional lane (one short scene per module). Without them the app cannot take a learner to any JLPT level; the JLPT screen says so.
-- **Features**: memories (photo/audio) in the journal, a mock that matches the real exam's question types, scaled scoring and official timing (the exam-style mocks below are built from this app's own items), speaking exercises with recording in scenes (the recorder and mora trainer exist), sound effects, File System Access auto-save, Noto Sans JP font subsetting (system Japanese font stack is used), the sound-check demo beyond a single phrase.
+- **Features**: audio memories in the journal, a mock that matches the real exam's question types, scaled scoring and official timing (the exam-style mocks below are built from this app's own items), speaking exercises with recording in scenes (the recorder and mora trainer exist), sound effects, File System Access auto-save, Noto Sans JP font subsetting (system Japanese font stack is used), the sound-check demo beyond a single phrase.
 - **Verification**: nothing has run on a real iPhone or Android device (see `DEVICE-CHECKLIST.md`); GitHub Pages deployment has not run; importers have only seen fixtures.
 
 ## Content coverage
@@ -79,6 +79,10 @@ Opens with destination D612. Twelve unaided conversations reused from the existi
 ## Exam-style mocks (`#/exam`, Progress)
 
 One mock per level, N5 to N2. Three timed sections as in the JLPT: vocabulary and kanji (up to 20 questions, 40 s each), grammar and reading (15, 60 s each) and listening (10, 60 s each). No feedback while taking it, no returning to an earlier section, a section ends by itself when time runs out, and the result lists every mistake with the right answer. Built only from multiple-choice exercises of that level in downloaded chapters (S0 counts with N5); it refuses to start if a section has fewer than five questions. Limits: it is not an official test; question types are limited to this app's exercise types, there are no long reading passages and listening is the device voice (replayable); times are a pace I chose, not the official limits; there is no scaled score and no pass/fail claim; the pool is small at N3 and N2 so questions repeat across attempts. The last percentage per level is kept. The browser test completes all four levels (N5, N4, N3, N2) with seeded progress.
+
+## Photo memories (More > Journey log > Memories)
+
+Choose a photo, add a description, save. The picture is shrunk to at most 800 px and stored as a JPEG inside the journal record, so it stays on the device and is included in backups (which grow with each photo, roughly 50 to 150 KB each). The description is used as the picture's alt text. Delete removes it. Covered by a browser test (save, reload, delete, accessibility). Not built: audio memories, editing, and a size warning for backups with many photos. The picture picker and resizing use the browser's file input and canvas; behaviour with very large phone photos (HEIC on iPhone, 12 MP) is not verified on a device.
 
 ## Browser verification of later chapters
 
