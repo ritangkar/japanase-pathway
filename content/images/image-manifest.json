@@ -1342,6 +1342,295 @@
       "source": "KanjiVG",
       "licence": "LIC-KANJIVG",
       "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:d401-takoyaki",
+      "file": "images/d401-takoyaki.svg",
+      "alt": "A takoyaki stall with a line of people, a menu board and hot trays of round snacks.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:d402-castle",
+      "file": "images/d402-castle.svg",
+      "alt": "A castle keep behind a stone wall, with a ticket booth and opening-hours sign.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:d403-kushikatsu",
+      "file": "images/d403-kushikatsu.svg",
+      "alt": "A counter with fried skewers, a shared sauce tray and a sign about dipping.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:d404-kuromon",
+      "file": "images/d404-kuromon.svg",
+      "alt": "A seafood stall with crabs on ice and hand-written price signs.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:d405-usj",
+      "file": "images/d405-usj.svg",
+      "alt": "A theme-park entrance with a ticket gate and a lost-property counter.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:d406-denden",
+      "file": "images/d406-denden.svg",
+      "alt": "An electronics street with game shops, discount signs and a stop sign.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:d407-fumi",
+      "file": "images/d407-fumi.svg",
+      "alt": "An older woman on a bench in a shopping street, smiling and speaking.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:kvg-0962a",
+      "file": "kanji-strokes/0962a.svg",
+      "alt": "Stroke order of 阪, 7 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-0713c",
+      "file": "kanji-strokes/0713c.svg",
+      "alt": "Stroke order of 焼, 12 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-04e26",
+      "file": "kanji-strokes/04e26.svg",
+      "alt": "Stroke order of 並, 8 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-071b1",
+      "file": "kanji-strokes/071b1.svg",
+      "alt": "Stroke order of 熱, 15 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-05217",
+      "file": "kanji-strokes/05217.svg",
+      "alt": "Stroke order of 列, 6 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-057ce",
+      "file": "kanji-strokes/057ce.svg",
+      "alt": "Stroke order of 城, 9 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-05b88",
+      "file": "kanji-strokes/05b88.svg",
+      "alt": "Stroke order of 守, 6 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-09589",
+      "file": "kanji-strokes/09589.svg",
+      "alt": "Stroke order of 閉, 11 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-077f3",
+      "file": "kanji-strokes/077f3.svg",
+      "alt": "Stroke order of 石, 5 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-06025",
+      "file": "kanji-strokes/06025.svg",
+      "alt": "Stroke order of 急, 9 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-04e16",
+      "file": "kanji-strokes/04e16.svg",
+      "alt": "Stroke order of 世, 5 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-0754c",
+      "file": "kanji-strokes/0754c.svg",
+      "alt": "Stroke order of 界, 9 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-05ea6",
+      "file": "kanji-strokes/05ea6.svg",
+      "alt": "Stroke order of 度, 9 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-0901a",
+      "file": "kanji-strokes/0901a.svg",
+      "alt": "Stroke order of 通, 10 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-09ed2",
+      "file": "kanji-strokes/09ed2.svg",
+      "alt": "Stroke order of 黒, 11 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-09580",
+      "file": "kanji-strokes/09580.svg",
+      "alt": "Stroke order of 門, 8 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-05024",
+      "file": "kanji-strokes/05024.svg",
+      "alt": "Stroke order of 値, 10 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-06bb5",
+      "file": "kanji-strokes/06bb5.svg",
+      "alt": "Stroke order of 段, 9 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-05f15",
+      "file": "kanji-strokes/05f15.svg",
+      "alt": "Stroke order of 引, 4 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-06bd4",
+      "file": "kanji-strokes/06bd4.svg",
+      "alt": "Stroke order of 比, 4 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-05fd8",
+      "file": "kanji-strokes/05fd8.svg",
+      "alt": "Stroke order of 忘, 7 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-0843d",
+      "file": "kanji-strokes/0843d.svg",
+      "alt": "Stroke order of 落, 12 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-04fc2",
+      "file": "kanji-strokes/04fc2.svg",
+      "alt": "Stroke order of 係, 9 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-054e1",
+      "file": "kanji-strokes/054e1.svg",
+      "alt": "Stroke order of 員, 10 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-05238",
+      "file": "kanji-strokes/05238.svg",
+      "alt": "Stroke order of 券, 8 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-08857",
+      "file": "kanji-strokes/08857.svg",
+      "alt": "Stroke order of 街, 12 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-06700",
+      "file": "kanji-strokes/06700.svg",
+      "alt": "Stroke order of 最, 12 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-05272",
+      "file": "kanji-strokes/05272.svg",
+      "alt": "Stroke order of 割, 12 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-08d70",
+      "file": "kanji-strokes/08d70.svg",
+      "alt": "Stroke order of 走, 7 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-06b62",
+      "file": "kanji-strokes/06b62.svg",
+      "alt": "Stroke order of 止, 4 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
     }
   ]
 }

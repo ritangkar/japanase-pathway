@@ -22,7 +22,8 @@
     "journey:ref": "node scripts/make-journey-ref.mjs",
     "author:ch01": "node scripts/author/build-chapter.mjs ch01 && prettier --write content",
     "author:ch02": "node scripts/author/build-chapter.mjs ch02 && prettier --write content",
-    "author:ch03": "node scripts/author/build-chapter.mjs ch03 && prettier --write content"
+    "author:ch03": "node scripts/author/build-chapter.mjs ch03 && prettier --write content",
+    "author:ch04": "node scripts/author/build-chapter.mjs ch04 && prettier --write content"
   },
   "repository": {
     "type": "git",

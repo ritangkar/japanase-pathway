@@ -1298,5 +1298,205 @@
       "exercises": ["ex:G4-21-1"]
     },
     "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G4-22",
+    "pattern": "場合は / 間に / ながら / とき",
+    "level": "N4",
+    "register": "polite",
+    "summary": "Links two things by time or condition: in case, while, during.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "ながら joins two actions done at once (stem + ながら). 間に = during. とき = when. 場合は = in the case that."
+      }
+    ],
+    "examples": ["sent:G4-22-1", "sent:G4-22-2"],
+    "firstScene": "D401",
+    "recycledIn": [],
+    "exercises": ["ex:G4-22-1"],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D401",
+      "scenarios": ["sc:D401"],
+      "exercises": ["ex:G4-22-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G4-23",
+    "pattern": "てほしい / ほうがいい",
+    "level": "N4",
+    "register": "polite",
+    "summary": "Says what you want someone to do, or what is advisable.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "て-form + ほしい = I want you to. た-form + ほうがいい = you had better. ない-form + ほうがいい = you had better not."
+      }
+    ],
+    "examples": ["sent:G4-23-1", "sent:G4-23-2"],
+    "firstScene": "D402",
+    "recycledIn": [],
+    "exercises": ["ex:G4-23-1"],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D402",
+      "scenarios": ["sc:D402"],
+      "exercises": ["ex:G4-23-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G4-24",
+    "pattern": "Relative clauses",
+    "level": "N4",
+    "register": "polite",
+    "summary": "A whole clause describes a noun, placed before it.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "In Japanese the clause comes first: わたしが買ったお土産 = \"the souvenir that I bought\". In the clause, the subject takes が, not は."
+      }
+    ],
+    "examples": ["sent:G4-24-1", "sent:G4-24-2"],
+    "firstScene": "D402",
+    "recycledIn": [],
+    "exercises": ["ex:G4-24-1"],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D402",
+      "scenarios": ["sc:D402"],
+      "exercises": ["ex:G4-24-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G4-25",
+    "pattern": "という / こと / の",
+    "level": "N4",
+    "register": "polite",
+    "summary": "という names something; こと and の turn a verb into a noun.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "A + という + B = \"B called A\". 食べることがすき = \"I like eating\". の can replace こと in many cases."
+      }
+    ],
+    "examples": ["sent:G4-25-1", "sent:G4-25-2"],
+    "firstScene": "D403",
+    "recycledIn": [],
+    "exercises": ["ex:G4-25-1"],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D403",
+      "scenarios": ["sc:D403"],
+      "exercises": ["ex:G4-25-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G4-27",
+    "pattern": "かどうか / でも",
+    "level": "N4",
+    "register": "polite",
+    "summary": "かどうか means \"whether or not\"; でも after a noun means \"or something\".",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "たべるかどうか = whether (I) eat. お茶でも = \"tea or something\", a soft suggestion."
+      }
+    ],
+    "examples": ["sent:G4-27-1", "sent:G4-27-2"],
+    "firstScene": "D403",
+    "recycledIn": [],
+    "exercises": ["ex:G4-27-1"],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D403",
+      "scenarios": ["sc:D403"],
+      "exercises": ["ex:G4-27-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G4-26",
+    "pattern": "Imperative and prohibition",
+    "level": "N4",
+    "register": "casual",
+    "summary": "Blunt orders: しろ forms and するな. Learn to read them; do not use them.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "Group 1: え-row (とまる → とまれ). Group 2: stem + ろ. Prohibition: dictionary form + な. These appear on signs and in shouting; use ください forms with people."
+      }
+    ],
+    "examples": ["sent:G4-26-1", "sent:G4-26-2"],
+    "firstScene": "D406",
+    "recycledIn": [],
+    "exercises": ["ex:G4-26-1"],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D406",
+      "scenarios": ["sc:D406"],
+      "exercises": ["ex:G4-26-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G4-03",
+    "pattern": "Plain form and casual speech",
+    "level": "N4",
+    "register": "casual",
+    "summary": "Friends and family use the plain form; learn to understand it before using it.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "Plain present: いく, たべる; past: いった; negative: いかない. Add よ or ね for a friendly tone. With strangers keep です/ます."
+      }
+    ],
+    "examples": ["sent:G4-03-1", "sent:G4-03-2"],
+    "firstScene": "D407",
+    "recycledIn": [],
+    "exercises": ["ex:G4-03-1"],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D407",
+      "scenarios": ["sc:D407"],
+      "exercises": ["ex:G4-03-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G4-04",
+    "pattern": "と思う / と言う",
+    "level": "N4",
+    "register": "polite",
+    "summary": "と marks what someone thinks or says.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "Plain sentence + と思います = \"I think that\". 「…」と言いました = \"said\". Use the plain form before と."
+      }
+    ],
+    "examples": ["sent:G4-04-1", "sent:G4-04-2"],
+    "firstScene": "D407",
+    "recycledIn": [],
+    "exercises": ["ex:G4-04-1"],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D407",
+      "scenarios": ["sc:D407"],
+      "exercises": ["ex:G4-04-1"]
+    },
+    "reviewStatus": "unreviewed"
   }
 ]

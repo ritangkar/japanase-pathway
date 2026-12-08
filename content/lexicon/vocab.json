@@ -7494,5 +7494,1193 @@
       "skills": ["recognise", "recall"]
     },
     "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:oosaka",
+    "schemaVersion": "1.0.0",
+    "surface": "大阪",
+    "reading": "おおさか",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "place",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "Osaka"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D401",
+      "scenarios": ["sc:D401"],
+      "exercises": ["ex:D401-oosaka"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:takoyaki",
+    "schemaVersion": "1.0.0",
+    "surface": "たこ焼き",
+    "reading": "たこやき",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "food",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "takoyaki"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D401",
+      "scenarios": ["sc:D401"],
+      "exercises": ["ex:D401-takoyaki"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:narabu",
+    "schemaVersion": "1.0.0",
+    "surface": "並ぶ",
+    "reading": "ならぶ",
+    "pos": ["verb"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "action",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "to line up"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D401",
+      "scenarios": ["sc:D401"],
+      "exercises": ["ex:D401-narabu"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:atsui2",
+    "schemaVersion": "1.0.0",
+    "surface": "熱い",
+    "reading": "あつい",
+    "pos": ["adjective-i"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "adjective",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "hot (to touch or eat)"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D401",
+      "scenarios": ["sc:D401"],
+      "exercises": ["ex:D401-atsui2"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:tsumayouji",
+    "schemaVersion": "1.0.0",
+    "surface": "爪楊枝",
+    "reading": "つまようじ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "food",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "toothpick"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D401",
+      "scenarios": ["sc:D401"],
+      "exercises": ["ex:D401-tsumayouji"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:gyouretsu",
+    "schemaVersion": "1.0.0",
+    "surface": "行列",
+    "reading": "ぎょうれつ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "place",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "queue; line"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D401",
+      "scenarios": ["sc:D401"],
+      "exercises": ["ex:D401-gyouretsu"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:menyuu",
+    "schemaVersion": "1.0.0",
+    "surface": "メニュー",
+    "reading": "メニュー",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "food",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "menu"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D401",
+      "scenarios": ["sc:D401"],
+      "exercises": ["ex:D401-menyuu"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:shiro",
+    "schemaVersion": "1.0.0",
+    "surface": "城",
+    "reading": "しろ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "place",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "castle"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D402",
+      "scenarios": ["sc:D402"],
+      "exercises": ["ex:D402-shiro"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:tenshukaku",
+    "schemaVersion": "1.0.0",
+    "surface": "天守閣",
+    "reading": "てんしゅかく",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "place",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "castle keep"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D402",
+      "scenarios": ["sc:D402"],
+      "exercises": ["ex:D402-tenshukaku"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kaikan",
+    "schemaVersion": "1.0.0",
+    "surface": "開館",
+    "reading": "かいかん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "time",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "opening (of a museum)"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D402",
+      "scenarios": ["sc:D402"],
+      "exercises": ["ex:D402-kaikan"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:heikan",
+    "schemaVersion": "1.0.0",
+    "surface": "閉館",
+    "reading": "へいかん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "time",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "closing (of a museum)"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D402",
+      "scenarios": ["sc:D402"],
+      "exercises": ["ex:D402-heikan"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:ishigaki",
+    "schemaVersion": "1.0.0",
+    "surface": "石垣",
+    "reading": "いしがき",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "place",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "stone wall"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D402",
+      "scenarios": ["sc:D402"],
+      "exercises": ["ex:D402-ishigaki"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:isogu",
+    "schemaVersion": "1.0.0",
+    "surface": "急ぐ",
+    "reading": "いそぐ",
+    "pos": ["verb"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "action",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "to hurry"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D402",
+      "scenarios": ["sc:D402"],
+      "exercises": ["ex:D402-isogu"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:shinsekai",
+    "schemaVersion": "1.0.0",
+    "surface": "新世界",
+    "reading": "しんせかい",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "place",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "Shinsekai"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D403",
+      "scenarios": ["sc:D403"],
+      "exercises": ["ex:D403-shinsekai"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kushikatsu",
+    "schemaVersion": "1.0.0",
+    "surface": "串カツ",
+    "reading": "くしかつ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "food",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "fried skewers"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D403",
+      "scenarios": ["sc:D403"],
+      "exercises": ["ex:D403-kushikatsu"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:soosu",
+    "schemaVersion": "1.0.0",
+    "surface": "ソース",
+    "reading": "ソース",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "food",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "sauce"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D403",
+      "scenarios": ["sc:D403"],
+      "exercises": ["ex:D403-soosu"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:nidozuke",
+    "schemaVersion": "1.0.0",
+    "surface": "二度づけ",
+    "reading": "にどづけ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "food",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "double dipping"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D403",
+      "scenarios": ["sc:D403"],
+      "exercises": ["ex:D403-nidozuke"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:tsuutenkaku",
+    "schemaVersion": "1.0.0",
+    "surface": "通天閣",
+    "reading": "つうてんかく",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "place",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "Tsutenkaku Tower"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D403",
+      "scenarios": ["sc:D403"],
+      "exercises": ["ex:D403-tsuutenkaku"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kyabetsu",
+    "schemaVersion": "1.0.0",
+    "surface": "キャベツ",
+    "reading": "キャベツ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "food",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "cabbage"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D403",
+      "scenarios": ["sc:D403"],
+      "exercises": ["ex:D403-kyabetsu"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kuromon",
+    "schemaVersion": "1.0.0",
+    "surface": "黒門",
+    "reading": "くろもん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "place",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "Kuromon"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D404",
+      "scenarios": ["sc:D404"],
+      "exercises": ["ex:D404-kuromon"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:nedan",
+    "schemaVersion": "1.0.0",
+    "surface": "値段",
+    "reading": "ねだん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "shop",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "price"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D404",
+      "scenarios": ["sc:D404"],
+      "exercises": ["ex:D404-nedan"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:nebiki",
+    "schemaVersion": "1.0.0",
+    "surface": "値引き",
+    "reading": "ねびき",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "shop",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "discount"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D404",
+      "scenarios": ["sc:D404"],
+      "exercises": ["ex:D404-nebiki"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kaisen",
+    "schemaVersion": "1.0.0",
+    "surface": "海鮮",
+    "reading": "かいせん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "food",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "seafood"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D404",
+      "scenarios": ["sc:D404"],
+      "exercises": ["ex:D404-kaisen"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kani",
+    "schemaVersion": "1.0.0",
+    "surface": "カニ",
+    "reading": "カニ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "food",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "crab"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D404",
+      "scenarios": ["sc:D404"],
+      "exercises": ["ex:D404-kani"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kuraberu",
+    "schemaVersion": "1.0.0",
+    "surface": "比べる",
+    "reading": "くらべる",
+    "pos": ["verb"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "action",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "to compare"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D404",
+      "scenarios": ["sc:D404"],
+      "exercises": ["ex:D404-kuraberu"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:atorakushon",
+    "schemaVersion": "1.0.0",
+    "surface": "アトラクション",
+    "reading": "アトラクション",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "place",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "attraction; ride"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D405",
+      "scenarios": ["sc:D405"],
+      "exercises": ["ex:D405-atorakushon"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:wasuremono",
+    "schemaVersion": "1.0.0",
+    "surface": "忘れ物",
+    "reading": "わすれもの",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "shop",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "lost property"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D405",
+      "scenarios": ["sc:D405"],
+      "exercises": ["ex:D405-wasuremono"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:otosu",
+    "schemaVersion": "1.0.0",
+    "surface": "落とす",
+    "reading": "おとす",
+    "pos": ["verb"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "action",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "to drop"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D405",
+      "scenarios": ["sc:D405"],
+      "exercises": ["ex:D405-otosu"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kakariin",
+    "schemaVersion": "1.0.0",
+    "surface": "係員",
+    "reading": "かかりいん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "person",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "attendant"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D405",
+      "scenarios": ["sc:D405"],
+      "exercises": ["ex:D405-kakariin"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:nyuujouken",
+    "schemaVersion": "1.0.0",
+    "surface": "入場券",
+    "reading": "にゅうじょうけん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "ticket",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "admission ticket"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D405",
+      "scenarios": ["sc:D405"],
+      "exercises": ["ex:D405-nyuujouken"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kauntaa",
+    "schemaVersion": "1.0.0",
+    "surface": "カウンター",
+    "reading": "カウンター",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "shop",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "counter"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D405",
+      "scenarios": ["sc:D405"],
+      "exercises": ["ex:D405-kauntaa"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:mitsukaru",
+    "schemaVersion": "1.0.0",
+    "surface": "見つかる",
+    "reading": "みつかる",
+    "pos": ["verb"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "action",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "to be found"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D405",
+      "scenarios": ["sc:D405"],
+      "exercises": ["ex:D405-mitsukaru"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:denkigai",
+    "schemaVersion": "1.0.0",
+    "surface": "電気街",
+    "reading": "でんきがい",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "place",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "electronics district"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D406",
+      "scenarios": ["sc:D406"],
+      "exercises": ["ex:D406-denkigai"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:saishin",
+    "schemaVersion": "1.0.0",
+    "surface": "最新",
+    "reading": "さいしん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "shop",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "latest"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D406",
+      "scenarios": ["sc:D406"],
+      "exercises": ["ex:D406-saishin"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:waribiki",
+    "schemaVersion": "1.0.0",
+    "surface": "割引",
+    "reading": "わりびき",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "shop",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "discount"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D406",
+      "scenarios": ["sc:D406"],
+      "exercises": ["ex:D406-waribiki"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:geemu",
+    "schemaVersion": "1.0.0",
+    "surface": "ゲーム",
+    "reading": "ゲーム",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "shop",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "game"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D406",
+      "scenarios": ["sc:D406"],
+      "exercises": ["ex:D406-geemu"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:hashiru",
+    "schemaVersion": "1.0.0",
+    "surface": "走る",
+    "reading": "はしる",
+    "pos": ["verb"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "action",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "to run"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D406",
+      "scenarios": ["sc:D406"],
+      "exercises": ["ex:D406-hashiru"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:tomaru",
+    "schemaVersion": "1.0.0",
+    "surface": "止まる",
+    "reading": "とまる",
+    "pos": ["verb"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "action",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "to stop"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D406",
+      "scenarios": ["sc:D406"],
+      "exercises": ["ex:D406-tomaru"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:ookini",
+    "schemaVersion": "1.0.0",
+    "surface": "おおきに",
+    "reading": "おおきに",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "kansai",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "thank you (Kansai)"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D407",
+      "scenarios": ["sc:D407"],
+      "exercises": ["ex:D407-ookini"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:honma",
+    "schemaVersion": "1.0.0",
+    "surface": "ほんま",
+    "reading": "ほんま",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "kansai",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "really (Kansai)"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D407",
+      "scenarios": ["sc:D407"],
+      "exercises": ["ex:D407-honma"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:ee",
+    "schemaVersion": "1.0.0",
+    "surface": "ええ",
+    "reading": "ええ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "kansai",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "good (Kansai for いい)"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D407",
+      "scenarios": ["sc:D407"],
+      "exercises": ["ex:D407-ee"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:akan",
+    "schemaVersion": "1.0.0",
+    "surface": "あかん",
+    "reading": "あかん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "kansai",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "no good (Kansai)"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D407",
+      "scenarios": ["sc:D407"],
+      "exercises": ["ex:D407-akan"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:nandeyanen",
+    "schemaVersion": "1.0.0",
+    "surface": "なんでやねん",
+    "reading": "なんでやねん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "kansai",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "\"why on earth?\" (Kansai)"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D407",
+      "scenarios": ["sc:D407"],
+      "exercises": ["ex:D407-nandeyanen"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:obaachan",
+    "schemaVersion": "1.0.0",
+    "surface": "おばあちゃん",
+    "reading": "おばあちゃん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "person",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "grandmother"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH04",
+      "destination": "D407",
+      "scenarios": ["sc:D407"],
+      "exercises": ["ex:D407-obaachan"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
   }
 ]

@@ -1153,5 +1153,181 @@
       "licence": "LIC-ORIGINAL"
     },
     "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G4-22-1",
+    "ja": "歩きながら、たべないでください。",
+    "reading": "あるきながら、たべないでください。",
+    "register": "polite",
+    "en": "Please do not eat while walking.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G4-22-2",
+    "ja": "雨のばあいは、バスでいきます。",
+    "reading": "あめのばあいは、バスでいきます。",
+    "register": "polite",
+    "en": "If it rains, I will go by bus.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G4-23-1",
+    "ja": "もうすこし、ゆっくりはなしてほしいです。",
+    "reading": "もうすこし、ゆっくりはなしてほしいです。",
+    "register": "polite",
+    "en": "I would like you to speak a little more slowly.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G4-23-2",
+    "ja": "はやくねたほうがいいですよ。",
+    "reading": "はやくねたほうがいいですよ。",
+    "register": "polite",
+    "en": "You had better go to bed early.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G4-24-1",
+    "ja": "わたしがきのう買ったお土産です。",
+    "reading": "わたしがきのうかったおみやげです。",
+    "register": "polite",
+    "en": "This is the souvenir I bought yesterday.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G4-24-2",
+    "ja": "京都で見た桜はきれいでした。",
+    "reading": "きょうとでみたさくらはきれいでした。",
+    "register": "polite",
+    "en": "The cherry blossoms I saw in Kyoto were beautiful.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G4-25-1",
+    "ja": "大阪というまちへいきます。",
+    "reading": "おおさかというまちへいきます。",
+    "register": "polite",
+    "en": "I am going to a city called Osaka.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G4-25-2",
+    "ja": "にほんごではなすことがすきです。",
+    "reading": "にほんごではなすことがすきです。",
+    "register": "polite",
+    "en": "I like speaking Japanese.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G4-27-1",
+    "ja": "たべるかどうか、わかりません。",
+    "reading": "たべるかどうか、わかりません。",
+    "register": "polite",
+    "en": "I do not know whether I will eat it.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G4-27-2",
+    "ja": "お茶でもいかがですか。",
+    "reading": "おちゃでもいかがですか。",
+    "register": "polite",
+    "en": "How about some tea or something?",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G4-26-1",
+    "ja": "ここではしるな。",
+    "reading": "ここではしるな。",
+    "register": "casual",
+    "en": "Do not run here (blunt order).",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G4-26-2",
+    "ja": "とまれ。",
+    "reading": "とまれ。",
+    "register": "casual",
+    "en": "Stop (blunt order).",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G4-03-1",
+    "ja": "あしたはがっこうへいくよ。",
+    "reading": "あしたはがっこうへいくよ。",
+    "register": "casual",
+    "en": "I am going to school tomorrow (casual).",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G4-03-2",
+    "ja": "このラーメン、おいしいね。",
+    "reading": "このラーメン、おいしいね。",
+    "register": "casual",
+    "en": "This ramen is good, isn’t it (casual).",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G4-04-1",
+    "ja": "あしたは雨だとおもいます。",
+    "reading": "あしたはあめだとおもいます。",
+    "register": "polite",
+    "en": "I think it will rain tomorrow.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G4-04-2",
+    "ja": "せんせいは、あしたはやすみですといいました。",
+    "reading": "せんせいは、あしたはやすみですといいました。",
+    "register": "polite",
+    "en": "The teacher said, \"Tomorrow is a holiday.\"",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
   }
 ]
