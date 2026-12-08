@@ -161,6 +161,16 @@ export function Journey() {
               );
             })}
           </ul>
+          <a class="card" style={{ display: 'block', textDecoration: 'none', color: 'inherit' }} href="#/work/email">
+            <strong>Email composer</strong>
+            <span class="muted small">
+              {' '}
+              ·{' '}
+              {states.value['P09'] && states.value['P09'] !== 'locked'
+                ? 'build or check a business email'
+                : 'opens with module P09'}
+            </span>
+          </a>
         </section>
       </div>
       <Sheet open={sel !== null} onClose={() => setSel(null)} title={sel?.title ?? ''}>

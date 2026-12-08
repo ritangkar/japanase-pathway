@@ -4,6 +4,7 @@ import { dbError, onboarded, ready } from './state/app';
 import { TabBar, Toast } from './ui/components';
 import { Onboarding } from './ui/screens/Onboarding';
 import { Today } from './ui/screens/Today';
+import { Email } from './ui/screens/Email';
 import { Journey } from './ui/screens/Journey';
 import { Scene } from './ui/screens/Scene';
 import { Gate } from './ui/screens/Gate';
@@ -64,6 +65,7 @@ function Screen() {
     if (b === 'practise') return <KanjiPractise />;
     return b ? <KanjiDetail ch={decodeURIComponent(b)} /> : <KanjiList />;
   }
+  if (a === 'work' && b === 'email') return <Email />;
   if (a === 'lab') return <ListeningLab />;
   if (a === 'mock') return <Mock />;
   if (a === 'grammar') return <GrammarLibrary {...(b ? { id: b } : {})} />;

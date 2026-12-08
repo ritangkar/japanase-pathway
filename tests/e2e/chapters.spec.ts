@@ -4,6 +4,7 @@ import { test, expect, type Page } from '@playwright/test';
 import { readFileSync } from 'node:fs';
 import AxeBuilder from '@axe-core/playwright';
 import { BASE, onboard } from './helpers';
+import { SCENARIOS } from '../../src/work/emailScenarios';
 
 test.use({ viewport: { width: 390, height: 844 } });
 test.setTimeout(300_000);
@@ -163,6 +164,45 @@ async function playScene(page: Page, id: string) {
   await expect(page.getByText('Scene recorded.')).toBeVisible();
 }
 
+async function playEmailComposer(page: Page) {
+  await page.goto(`${BASE}#/work/email`);
+  await expect(page.getByRole('heading', { name: 'Email composer' })).toBeVisible();
+  const axe = async () =>
+    expect(
+      (await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze()).violations,
+    ).toEqual([]);
+  await axe();
+  for (const s of SCENARIOS) {
+    await page.getByRole('button', { name: s.title }).click();
+    let first = true;
+    for (const p of s.parts) {
+      const good = p.options.find((o) => o.ok)!;
+      const bad = p.options.find((o) => !o.ok && o.ja)!;
+      if (first) {
+        await page.getByRole('button', { name: bad.ja, exact: true }).click();
+        await expect(page.getByText('Not this one.')).toBeVisible();
+        await axe();
+        first = false;
+      }
+      await page.getByRole('button', { name: good.ja || '(leave it empty)', exact: true }).click();
+    }
+    await expect(page.getByRole('heading', { name: 'Your email' })).toBeVisible();
+    // long Japanese lines must wrap on a phone, not push the page wider than the screen
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+    await axe();
+    await page.getByRole('button', { name: 'Another scenario' }).click();
+  }
+  // Check mode: a casual draft to a client is flagged, with reasons and what is not checked.
+  await page.getByRole('button', { name: 'Check mine' }).click();
+  await page.getByRole('button', { name: 'Client' }).click();
+  await page.getByLabel('Email body').fill('佐藤さん\n了解です！明日の会議には私が行く。');
+  await page.getByRole('button', { name: 'Check email' }).click();
+  await expect(page.getByText('了解 is not for superiors or clients')).toBeVisible();
+  await expect(page.getByText('Plain-form sentence')).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Not checked' })).toBeVisible();
+  await axe();
+}
+
 test('later chapters unlock from real evidence and their scenes play', async ({ page }) => {
   await onboard(page);
   await downloadFor(page, /Arrival hall and signs/);
@@ -177,9 +217,13 @@ test('later chapters unlock from real evidence and their scenes play', async ({ 
   await seedChapter(page, 4);
   await downloadFor(page, /Language school/);
   await playScene(page, 'D501');
+  // The email composer stays closed until P09's gate (Chapter 5) is passed.
+  await page.goto(`${BASE}#/work/email`);
+  await expect(page.getByText(/opens together with module P09/)).toBeVisible();
   await seedChapter(page, 5);
   await downloadFor(page, /Neighbourhood meeting/);
   await playScene(page, 'D601');
+  await playEmailComposer(page);
   // Professional lane: P01 opened with the Chapter 1 gate, and plays like any scene.
   await downloadFor(page, /P01 Introducing yourself professionally/);
   await playScene(page, 'P01');
