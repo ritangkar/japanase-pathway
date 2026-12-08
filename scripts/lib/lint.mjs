@@ -63,6 +63,7 @@ export function sentenceStyle(tokenizer, sentence) {
     toks.pop();
   const last = toks[toks.length - 1];
   if (!last) return 'unknown';
+  if (last.surface_form === 'た' && toks.length > 1 && toks[toks.length - 2].surface_form === 'まし') return 'polite';
   const polite = [
     'です',
     'でした',
@@ -247,8 +248,9 @@ export async function lintContent(c, { checkReadings = true } = {}) {
     const ref = c.reference.grammarPoints.find((p) => `grammar:${p.id}` === g.id);
     if (!ref) err(g.id, 'not a grammar point in the curriculum reference');
     else {
-      if (ref.firstScene !== g.firstScene)
-        err(g.id, `firstScene ${g.firstScene} differs from curriculum (${ref.firstScene})`);
+      const moved = c.reference.amendments?.grammarFirstScene?.[ref.id];
+      if ((moved?.to ?? ref.firstScene) !== g.firstScene)
+        err(g.id, `firstScene ${g.firstScene} differs from curriculum (${moved?.to ?? ref.firstScene})`);
       if (g.trace && g.trace.destination !== g.firstScene)
         err(g.id, `trace.destination ${g.trace.destination} must equal firstScene ${g.firstScene}`);
     }

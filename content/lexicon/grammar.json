@@ -748,5 +748,555 @@
       "exercises": ["ex:G5-22-1"]
     },
     "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G4-05",
+    "pattern": "つもり / 予定",
+    "level": "N4",
+    "register": "polite",
+    "summary": "Says what you intend to do (つもり) or what is scheduled (予定).",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "Dictionary form + つもりです = \"I intend to\". Noun or verb + 予定です = \"it is planned/scheduled\". つもり is your own intention; 予定 is a schedule."
+      }
+    ],
+    "examples": ["sent:G4-05-1", "sent:G4-05-2"],
+    "firstScene": "D301",
+    "recycledIn": ["D309"],
+    "exercises": ["ex:G4-05-1"],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH03",
+      "destination": "D301",
+      "scenarios": ["sc:D301"],
+      "exercises": ["ex:G4-05-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G4-06",
+    "pattern": "なければならない / なくてもいい",
+    "level": "N4",
+    "register": "polite",
+    "summary": "Says you must do something, or that you do not have to.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "ない-form without い + ければなりません = must. ない-form without い + くてもいいです = do not have to. おさない → おさなければなりません."
+      }
+    ],
+    "examples": ["sent:G4-06-1", "sent:G4-06-2"],
+    "firstScene": "D302",
+    "recycledIn": [],
+    "exercises": ["ex:G4-06-1"],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH03",
+      "destination": "D302",
+      "scenarios": ["sc:D302"],
+      "exercises": ["ex:G4-06-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G4-01",
+    "pattern": "たことがある",
+    "level": "N4",
+    "register": "polite",
+    "summary": "Says you have done something at least once.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "た-form + ことがあります = \"I have (ever) done\". Negative: たことがありません = never. Different from simply saying you did it."
+      }
+    ],
+    "examples": ["sent:G4-01-1", "sent:G4-01-2"],
+    "firstScene": "D303",
+    "recycledIn": [],
+    "exercises": ["ex:G4-01-1"],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH03",
+      "destination": "D303",
+      "scenarios": ["sc:D303"],
+      "exercises": ["ex:G4-01-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G4-07",
+    "pattern": "Potential form",
+    "level": "N4",
+    "register": "polite",
+    "summary": "Says what someone can do.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "Group 2 verbs: stem + られる (おきる → おきられる). Group 1 verbs: last sound え-row + る (あるく → あるける). In the potential, the object may take が."
+      }
+    ],
+    "examples": ["sent:G4-07-1", "sent:G4-07-2"],
+    "firstScene": "D303",
+    "recycledIn": [],
+    "exercises": ["ex:G4-07-1"],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH03",
+      "destination": "D303",
+      "scenarios": ["sc:D303"],
+      "exercises": ["ex:G4-07-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G4-08",
+    "pattern": "ことができる",
+    "level": "N4",
+    "register": "polite",
+    "summary": "Says that something is possible or allowed.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "Dictionary form + ことができます = \"can do\". More formal than the potential form and common on signs and in rules."
+      }
+    ],
+    "examples": ["sent:G4-08-1", "sent:G4-08-2"],
+    "firstScene": "D303",
+    "recycledIn": [],
+    "exercises": ["ex:G4-08-1"],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH03",
+      "destination": "D303",
+      "scenarios": ["sc:D303"],
+      "exercises": ["ex:G4-08-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G4-10",
+    "pattern": "ている (habit, result)",
+    "level": "N4",
+    "register": "polite",
+    "summary": "Shows a repeated habit or a state that remains after a change.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "て-form + いる. はしっています can mean a habit (\"I run every day\"); しまっています = \"is closed\" (the door shut and stays shut)."
+      }
+    ],
+    "examples": ["sent:G4-10-1", "sent:G4-10-2"],
+    "firstScene": "D304",
+    "recycledIn": [],
+    "exercises": ["ex:G4-10-1"],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH03",
+      "destination": "D304",
+      "scenarios": ["sc:D304"],
+      "exercises": ["ex:G4-10-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G4-12",
+    "pattern": "Volitional form + と思う",
+    "level": "N4",
+    "register": "polite",
+    "summary": "Says what you have decided to do or think you will do.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "Group 2: stem + よう (たべる → たべよう). Group 1: last sound お-row + う (いく → いこう). Add とおもいます for \"I think I will\"."
+      }
+    ],
+    "examples": ["sent:G4-12-1", "sent:G4-12-2"],
+    "firstScene": "D304",
+    "recycledIn": [],
+    "exercises": ["ex:G4-12-1"],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH03",
+      "destination": "D304",
+      "scenarios": ["sc:D304"],
+      "exercises": ["ex:G4-12-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G4-02",
+    "pattern": "たり～たりする",
+    "level": "N4",
+    "register": "polite",
+    "summary": "Lists examples of things you do, without saying that is all.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "た-form + り, repeated: さんぽしたり、おちゃをのんだりします = \"things like taking walks and drinking tea\"."
+      }
+    ],
+    "examples": ["sent:G4-02-1", "sent:G4-02-2"],
+    "firstScene": "D305",
+    "recycledIn": [],
+    "exercises": ["ex:G4-02-1"],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH03",
+      "destination": "D305",
+      "scenarios": ["sc:D305"],
+      "exercises": ["ex:G4-02-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G4-13",
+    "pattern": "Conditionals: たら, ば, と, なら",
+    "level": "N4",
+    "register": "polite",
+    "summary": "Says what happens or will happen if something else does.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "た-form + ら is the everyday \"if/when\". と is for natural results (春になると…). ば and なら appear later with more care."
+      }
+    ],
+    "examples": ["sent:G4-13-1", "sent:G4-13-2"],
+    "firstScene": "D305",
+    "recycledIn": [],
+    "exercises": ["ex:G4-13-1"],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH03",
+      "destination": "D305",
+      "scenarios": ["sc:D305"],
+      "exercises": ["ex:G4-13-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G4-11",
+    "pattern": "てあげる / てもらう / てくれる",
+    "level": "N4",
+    "register": "polite",
+    "summary": "Shows who does a favour for whom.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "てあげる: I do a favour for someone. てくれる: someone does a favour for me. てもらう: I receive a favour from someone."
+      }
+    ],
+    "examples": ["sent:G4-11-1", "sent:G4-11-2"],
+    "firstScene": "D306",
+    "recycledIn": [],
+    "exercises": ["ex:G4-11-1"],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH03",
+      "destination": "D306",
+      "scenarios": ["sc:D306"],
+      "exercises": ["ex:G4-11-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G4-30",
+    "pattern": "あげる / くれる / もらう",
+    "level": "N4",
+    "register": "polite",
+    "summary": "Summarises giving and receiving.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "あげる: I give to you or others. くれる: others give to me. もらう: I receive from others (the giver takes に)."
+      }
+    ],
+    "examples": ["sent:G4-30-1", "sent:G4-30-2"],
+    "firstScene": "D306",
+    "recycledIn": [],
+    "exercises": ["ex:G4-30-1"],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH03",
+      "destination": "D306",
+      "scenarios": ["sc:D306"],
+      "exercises": ["ex:G4-30-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G4-28",
+    "pattern": "Basic keigo",
+    "level": "N4",
+    "register": "honorific",
+    "summary": "Polite forms used by shop and hotel staff: ございます, いらっしゃる, ご覧になる.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "ございます is a polite あります. いらっしゃる is a respectful いる/いく/くる. ご覧になる is a respectful 見る. Learn to recognise them first."
+      }
+    ],
+    "examples": ["sent:G4-28-1", "sent:G4-28-2"],
+    "firstScene": "D306",
+    "recycledIn": ["D308"],
+    "exercises": ["ex:G4-28-1"],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH03",
+      "destination": "D306",
+      "scenarios": ["sc:D306"],
+      "exercises": ["ex:G4-28-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G4-14",
+    "pattern": "そうだ (appearance, hearsay)",
+    "level": "N4",
+    "register": "polite",
+    "summary": "そう after a stem means \"looks like\"; そう after a plain sentence means \"I hear\".",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "おいしい → おいしそうです (looks tasty). 雨がふるそうです = \"I hear it will rain\"."
+      }
+    ],
+    "examples": ["sent:G4-14-1", "sent:G4-14-2"],
+    "firstScene": "D307",
+    "recycledIn": [],
+    "exercises": ["ex:G4-14-1"],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH03",
+      "destination": "D307",
+      "scenarios": ["sc:D307"],
+      "exercises": ["ex:G4-14-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G4-15",
+    "pattern": "すぎる, やすい / にくい",
+    "level": "N4",
+    "register": "polite",
+    "summary": "すぎる means \"too much\"; やすい / にくい mean \"easy / hard to do\".",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "Verb stem or い-adjective stem + すぎる. Verb stem + やすい / にくい. あまい → あますぎる."
+      }
+    ],
+    "examples": ["sent:G4-15-1", "sent:G4-15-2"],
+    "firstScene": "D307",
+    "recycledIn": [],
+    "exercises": ["ex:G4-15-1"],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH03",
+      "destination": "D307",
+      "scenarios": ["sc:D307"],
+      "exercises": ["ex:G4-15-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G4-16",
+    "pattern": "Passive basics",
+    "level": "N4",
+    "register": "polite",
+    "summary": "Says that something is done to someone or something.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "Group 2: stem + られる. Group 1: あ-row + れる. ほめる → ほめられる. The doer takes に."
+      }
+    ],
+    "examples": ["sent:G4-16-1", "sent:G4-16-2"],
+    "firstScene": "D308",
+    "recycledIn": [],
+    "exercises": ["ex:G4-16-1"],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH03",
+      "destination": "D308",
+      "scenarios": ["sc:D308"],
+      "exercises": ["ex:G4-16-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G4-17",
+    "pattern": "Causative basics",
+    "level": "N4",
+    "register": "polite",
+    "summary": "Says that someone makes or lets someone do something.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "Group 2: stem + させる. Group 1: あ-row + せる. たべる → たべさせる. The person made to act takes に."
+      }
+    ],
+    "examples": ["sent:G4-17-1", "sent:G4-17-2"],
+    "firstScene": "D308",
+    "recycledIn": [],
+    "exercises": ["ex:G4-17-1"],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH03",
+      "destination": "D308",
+      "scenarios": ["sc:D308"],
+      "exercises": ["ex:G4-17-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G4-18",
+    "pattern": "てしまう / ておく / てみる",
+    "level": "N4",
+    "register": "polite",
+    "summary": "Adds a feeling or purpose: finished or regretted, done in advance, or tried out.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "てしまう: done completely, often with regret. ておく: do ahead of time. てみる: try doing."
+      }
+    ],
+    "examples": ["sent:G4-18-1", "sent:G4-18-2"],
+    "firstScene": "D309",
+    "recycledIn": [],
+    "exercises": ["ex:G4-18-1"],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH03",
+      "destination": "D309",
+      "scenarios": ["sc:D309"],
+      "exercises": ["ex:G4-18-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G4-19",
+    "pattern": "ために / ように",
+    "level": "N4",
+    "register": "polite",
+    "summary": "Gives a purpose: ために for a goal you control, ように for a result you hope for.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "Dictionary form + ために = in order to. Dictionary form or ない-form + ように = so that. わすれないように."
+      }
+    ],
+    "examples": ["sent:G4-19-1", "sent:G4-19-2"],
+    "firstScene": "D309",
+    "recycledIn": [],
+    "exercises": ["ex:G4-19-1"],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH03",
+      "destination": "D309",
+      "scenarios": ["sc:D309"],
+      "exercises": ["ex:G4-19-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G4-09",
+    "pattern": "ようになる / ことになる / ことにする",
+    "level": "N4",
+    "register": "polite",
+    "summary": "Says a change in ability, a decision made by others, or your own decision.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "ようになる = come to be able to. ことになる = it has been decided (by others). ことにする = I decide."
+      }
+    ],
+    "examples": ["sent:G4-09-1", "sent:G4-09-2"],
+    "firstScene": "D309",
+    "recycledIn": [],
+    "exercises": ["ex:G4-09-1"],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH03",
+      "destination": "D309",
+      "scenarios": ["sc:D309"],
+      "exercises": ["ex:G4-09-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G4-29",
+    "pattern": "お / ご + noun",
+    "level": "N4",
+    "register": "honorific",
+    "summary": "Polite prefix on nouns, especially about the listener.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "お usually goes before native Japanese words (お部屋, お名前); ご before Chinese-origin words (ご予約)."
+      }
+    ],
+    "examples": ["sent:G4-29-1", "sent:G4-29-2"],
+    "firstScene": "D309",
+    "recycledIn": [],
+    "exercises": ["ex:G4-29-1"],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH03",
+      "destination": "D309",
+      "scenarios": ["sc:D309"],
+      "exercises": ["ex:G4-29-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G4-20",
+    "pattern": "ので / のに / ても",
+    "level": "N4",
+    "register": "polite",
+    "summary": "ので gives a reason, のに means \"although\", ても means \"even if\".",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "Plain form + ので (noun/な-adjective + なので). ても: て-form + も. さむくても = even if cold."
+      }
+    ],
+    "examples": ["sent:G4-20-1", "sent:G4-20-2"],
+    "firstScene": "D310",
+    "recycledIn": [],
+    "exercises": ["ex:G4-20-1"],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH03",
+      "destination": "D310",
+      "scenarios": ["sc:D310"],
+      "exercises": ["ex:G4-20-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G4-21",
+    "pattern": "かもしれない / はずだ / でしょう",
+    "level": "N4",
+    "register": "polite",
+    "summary": "かもしれない: might. はずだ: should be, expected. でしょう: probably.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "Plain form + かもしれません. 雨かもしれません = it might rain."
+      }
+    ],
+    "examples": ["sent:G4-21-1", "sent:G4-21-2"],
+    "firstScene": "D310",
+    "recycledIn": [],
+    "exercises": ["ex:G4-21-1"],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CH03",
+      "destination": "D310",
+      "scenarios": ["sc:D310"],
+      "exercises": ["ex:G4-21-1"]
+    },
+    "reviewStatus": "unreviewed"
   }
 ]

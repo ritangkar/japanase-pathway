@@ -116,7 +116,7 @@ const sentences = Object.entries(SENT).map(([k, [ja, reading, register, en]]) =>
   reviewStatus: 'unreviewed',
 }));
 const grammar = [];
-for (const [gid, [pattern, summary, note, first, recycled, cloze]] of Object.entries(GRAMMAR)) {
+for (const [gid, [pattern, summary, note, first, recycled, cloze, register = 'polite']] of Object.entries(GRAMMAR)) {
   const exId = `ex:${gid}-1`;
   const [text, options, answerIdx, distractorNote, wrong] = cloze;
   exercises.push({
@@ -138,8 +138,8 @@ for (const [gid, [pattern, summary, note, first, recycled, cloze]] of Object.ent
   grammar.push({
     id: `grammar:${gid}`,
     pattern,
-    level: 'N5',
-    register: 'polite',
+    level: META.level,
+    register,
     summary,
     notes: [{ lang: 'en', text: note }],
     examples,

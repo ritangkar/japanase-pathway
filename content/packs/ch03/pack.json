@@ -1,0 +1,4918 @@
+{
+  "packId": "ch03-kyoto",
+  "schemaVersion": "1.0.0",
+  "version": "0.1.0",
+  "title": "Chapter 3: Kyoto and Nara (D301 to D310)",
+  "destinations": ["D301", "D302", "D303", "D304", "D305", "D306", "D307", "D308", "D309", "D310"],
+  "scenes": [
+    {
+      "id": "sc:D301",
+      "destination": "D301",
+      "title": "Shinkansen to Kyoto",
+      "objectives": [
+        {
+          "id": "obj:D301-1",
+          "text": "Choose a window or aisle seat"
+        },
+        {
+          "id": "obj:D301-2",
+          "text": "Say where you are going"
+        },
+        {
+          "id": "obj:D301-3",
+          "text": "Understand a delay"
+        }
+      ],
+      "stages": ["explore", "observe", "listen", "understand", "interact", "practise", "retain", "progress"],
+      "explore": {
+        "image": "img:d301-shinkansen",
+        "narration": "You buy a seat on the bullet train to Kyoto.",
+        "hotspots": [
+          {
+            "id": "h1",
+            "vocab": "vocab:shinkansen",
+            "x": 25,
+            "y": 30
+          },
+          {
+            "id": "h2",
+            "vocab": "vocab:madogawa",
+            "x": 60,
+            "y": 30
+          },
+          {
+            "id": "h3",
+            "vocab": "vocab:tsuurogawa",
+            "x": 75,
+            "y": 55
+          },
+          {
+            "id": "h4",
+            "vocab": "vocab:ekiben",
+            "x": 40,
+            "y": 70
+          }
+        ]
+      },
+      "observe": [
+        "vocab:shinkansen",
+        "vocab:kyouto",
+        "vocab:ekiben",
+        "vocab:madogawa",
+        "vocab:tsuurogawa",
+        "vocab:okure",
+        "vocab:yotei"
+      ],
+      "listen": [
+        {
+          "id": "lst:D301-1",
+          "ja": "新幹線は遅れています。",
+          "reading": "しんかんせんはおくれています。",
+          "gist": "The bullet train is delayed."
+        },
+        {
+          "id": "lst:D301-2",
+          "ja": "窓側の席です。",
+          "reading": "まどがわのせきです。",
+          "gist": "It is a window seat."
+        }
+      ],
+      "dialogues": [
+        {
+          "id": "dlg:D301-1",
+          "start": "t1",
+          "turns": [
+            {
+              "id": "t1",
+              "speaker": "staff",
+              "ja": "いらっしゃいませ。どちらの席ですか。",
+              "reading": "いらっしゃいませ。どちらのせきですか。",
+              "register": "polite",
+              "next": "t2"
+            },
+            {
+              "id": "t2",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "窓側の指定席をお願いします。",
+                  "reading": "まどがわのしていせきをおねがいします。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t3",
+                  "consequence": "The clerk checks the seat map."
+                },
+                {
+                  "id": "c2",
+                  "ja": "窓側！",
+                  "reading": "まどがわ！",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t2-retry",
+                  "consequence": "A shouted word is not a polite request."
+                }
+              ]
+            },
+            {
+              "id": "t2-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t2"
+            },
+            {
+              "id": "t3",
+              "speaker": "staff",
+              "ja": "京都までですね。新幹線は八時の予定です。",
+              "reading": "きょうとまでですね。しんかんせんははちじのよていです。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t4",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "はい、お願いします。",
+                  "reading": "はい、おねがいします。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t5",
+                  "consequence": "The clerk prints the ticket."
+                },
+                {
+                  "id": "c2",
+                  "ja": "いいえ、大丈夫です。",
+                  "reading": "いいえ、だいじょうぶです。",
+                  "register": "polite",
+                  "correct": false,
+                  "next": "t4-retry",
+                  "consequence": "You turn down the ticket you came to buy."
+                }
+              ]
+            },
+            {
+              "id": "t4-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t5",
+              "speaker": "staff",
+              "ja": "ありがとうございます。",
+              "reading": "ありがとうございます。",
+              "register": "polite",
+              "end": true
+            }
+          ]
+        }
+      ],
+      "practise": [
+        "ex:D301-shinkansen",
+        "ex:D301-kyouto",
+        "ex:D301-ekiben",
+        "ex:D301-madogawa",
+        "ex:D301-tsuurogawa",
+        "ex:D301-okure",
+        "ex:D301-yotei",
+        "ex:G4-05-1",
+        "ex:D301-sit1",
+        "ex:D301-sit2",
+        "ex:D301-lst1",
+        "ex:kanji-04eac",
+        "ex:kanji-090fd",
+        "ex:kanji-05b9a"
+      ],
+      "retain": [
+        "vocab:shinkansen",
+        "vocab:kyouto",
+        "vocab:ekiben",
+        "vocab:madogawa",
+        "vocab:tsuurogawa",
+        "grammar:G4-05"
+      ],
+      "mastery": {
+        "requiredItems": [
+          "vocab:shinkansen",
+          "vocab:kyouto",
+          "vocab:ekiben",
+          "vocab:madogawa",
+          "vocab:tsuurogawa",
+          "vocab:okure",
+          "vocab:yotei"
+        ],
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "sc:D302",
+      "destination": "D302",
+      "title": "Kyoto Station and buses",
+      "objectives": [
+        {
+          "id": "obj:D302-1",
+          "text": "Ask if a bus goes to a place"
+        },
+        {
+          "id": "obj:D302-2",
+          "text": "Understand the fare"
+        },
+        {
+          "id": "obj:D302-3",
+          "text": "Know when to press the stop button"
+        }
+      ],
+      "stages": ["explore", "observe", "listen", "understand", "interact", "practise", "retain", "progress"],
+      "explore": {
+        "image": "img:d302-bus",
+        "narration": "You ask the driver whether this bus goes to Kyoto Station.",
+        "hotspots": [
+          {
+            "id": "h1",
+            "vocab": "vocab:basu",
+            "x": 25,
+            "y": 30
+          },
+          {
+            "id": "h2",
+            "vocab": "vocab:teiryuujo",
+            "x": 55,
+            "y": 30
+          },
+          {
+            "id": "h3",
+            "vocab": "vocab:unchin",
+            "x": 75,
+            "y": 55
+          },
+          {
+            "id": "h4",
+            "vocab": "vocab:untenshu",
+            "x": 45,
+            "y": 70
+          }
+        ]
+      },
+      "observe": ["vocab:basu", "vocab:untenshu", "vocab:teiryuujo", "vocab:unchin", "vocab:noru", "vocab:oriru"],
+      "listen": [
+        {
+          "id": "lst:D302-1",
+          "ja": "運賃は二百二十円です。",
+          "reading": "うんちんはにひゃくにじゅうえんです。",
+          "gist": "The fare is 220 yen."
+        },
+        {
+          "id": "lst:D302-2",
+          "ja": "おりるまえに、ボタンをおさなければなりません。",
+          "reading": "おりるまえに、ボタンをおさなければなりません。",
+          "gist": "You must press the button before getting off."
+        }
+      ],
+      "dialogues": [
+        {
+          "id": "dlg:D302-1",
+          "start": "t1",
+          "turns": [
+            {
+              "id": "t1",
+              "speaker": "staff",
+              "ja": "いらっしゃいませ。",
+              "reading": "いらっしゃいませ。",
+              "register": "polite",
+              "next": "t2"
+            },
+            {
+              "id": "t2",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "このバスは京都駅へいきますか。",
+                  "reading": "このバスはきょうとえきへいきますか。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t3",
+                  "consequence": "The driver nods."
+                },
+                {
+                  "id": "c2",
+                  "ja": "京都駅！",
+                  "reading": "きょうとえき！",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t2-retry",
+                  "consequence": "A place name alone does not ask a question."
+                }
+              ]
+            },
+            {
+              "id": "t2-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t2"
+            },
+            {
+              "id": "t3",
+              "speaker": "staff",
+              "ja": "はい、いきます。運賃は二百二十円です。",
+              "reading": "はい、いきます。うんちんはにひゃくにじゅうえんです。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t4",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "はい、わかりました。",
+                  "reading": "はい、わかりました。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t5",
+                  "consequence": "You take a seat."
+                },
+                {
+                  "id": "c2",
+                  "ja": "わからない。",
+                  "reading": "わからない。",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t4-retry",
+                  "consequence": "That is rude to the driver."
+                }
+              ]
+            },
+            {
+              "id": "t4-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t5",
+              "speaker": "staff",
+              "ja": "おりるまえに、ボタンをおさなければなりませんよ。",
+              "reading": "おりるまえに、ボタンをおさなければなりませんよ。",
+              "register": "polite",
+              "next": "t6"
+            },
+            {
+              "id": "t6",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "ありがとうございます。",
+                  "reading": "ありがとうございます。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t7",
+                  "consequence": "The driver smiles."
+                },
+                {
+                  "id": "c2",
+                  "ja": "うん。",
+                  "reading": "うん。",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t6-retry",
+                  "consequence": "A grunt is too casual for a stranger."
+                }
+              ]
+            },
+            {
+              "id": "t6-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t6"
+            },
+            {
+              "id": "t7",
+              "speaker": "staff",
+              "ja": "いってらっしゃい。",
+              "reading": "いってらっしゃい。",
+              "register": "polite",
+              "end": true
+            }
+          ]
+        }
+      ],
+      "practise": [
+        "ex:D302-basu",
+        "ex:D302-untenshu",
+        "ex:D302-teiryuujo",
+        "ex:D302-unchin",
+        "ex:D302-noru",
+        "ex:D302-oriru",
+        "ex:G4-06-1",
+        "ex:D302-sit1",
+        "ex:D302-sit2",
+        "ex:kanji-04e57",
+        "ex:kanji-0964d",
+        "ex:kanji-0904b",
+        "ex:kanji-08ee2"
+      ],
+      "retain": ["vocab:basu", "vocab:untenshu", "vocab:teiryuujo", "vocab:unchin", "vocab:noru", "grammar:G4-06"],
+      "mastery": {
+        "requiredItems": [
+          "vocab:basu",
+          "vocab:untenshu",
+          "vocab:teiryuujo",
+          "vocab:unchin",
+          "vocab:noru",
+          "vocab:oriru"
+        ],
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "sc:D303",
+      "destination": "D303",
+      "title": "Fushimi Inari",
+      "objectives": [
+        {
+          "id": "obj:D303-1",
+          "text": "Say you have been somewhere before"
+        },
+        {
+          "id": "obj:D303-2",
+          "text": "Ask whether you can walk the path"
+        },
+        {
+          "id": "obj:D303-3",
+          "text": "Say you will rest"
+        }
+      ],
+      "stages": ["explore", "observe", "listen", "understand", "interact", "practise", "retain", "progress"],
+      "explore": {
+        "image": "img:d303-torii",
+        "narration": "You start up the mountain path through the red gates.",
+        "hotspots": [
+          {
+            "id": "h1",
+            "vocab": "vocab:torii",
+            "x": 25,
+            "y": 30
+          },
+          {
+            "id": "h2",
+            "vocab": "vocab:yamamichi",
+            "x": 55,
+            "y": 35
+          },
+          {
+            "id": "h3",
+            "vocab": "vocab:choujou",
+            "x": 75,
+            "y": 25
+          },
+          {
+            "id": "h4",
+            "vocab": "vocab:negai",
+            "x": 45,
+            "y": 70
+          }
+        ]
+      },
+      "observe": ["vocab:torii", "vocab:yamamichi", "vocab:choujou", "vocab:aruku", "vocab:yasumu", "vocab:negai"],
+      "listen": [
+        {
+          "id": "lst:D303-1",
+          "ja": "頂上まで山道です。",
+          "reading": "ちょうじょうまでやまみちです。",
+          "gist": "The way to the summit is a mountain path."
+        },
+        {
+          "id": "lst:D303-2",
+          "ja": "ゆっくり休んでください。",
+          "reading": "ゆっくりやすんでください。",
+          "gist": "Please rest slowly."
+        }
+      ],
+      "dialogues": [
+        {
+          "id": "dlg:D303-1",
+          "start": "t1",
+          "turns": [
+            {
+              "id": "t1",
+              "speaker": "staff",
+              "ja": "こんにちは。山道ははじめてですか。",
+              "reading": "こんにちは。やまみちははじめてですか。",
+              "register": "polite",
+              "next": "t2"
+            },
+            {
+              "id": "t2",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "いいえ、前にきたことがあります。",
+                  "reading": "いいえ、まえにきたことがあります。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t3",
+                  "consequence": "The hiker smiles."
+                },
+                {
+                  "id": "c2",
+                  "ja": "うん、はじめて。",
+                  "reading": "うん、はじめて。",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t2-retry",
+                  "consequence": "Plain \"うん\" is too casual for a stranger, and it is also untrue."
+                }
+              ]
+            },
+            {
+              "id": "t2-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t2"
+            },
+            {
+              "id": "t3",
+              "speaker": "staff",
+              "ja": "頂上まで山道です。歩けますか。",
+              "reading": "ちょうじょうまでやまみちです。あるけますか。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t4",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "はい、歩けます。ゆっくり休みます。",
+                  "reading": "はい、あるけます。ゆっくりやすみます。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t5",
+                  "consequence": "The hiker nods."
+                },
+                {
+                  "id": "c2",
+                  "ja": "むり！",
+                  "reading": "むり！",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t4-retry",
+                  "consequence": "A blunt \"no way\" is rude."
+                }
+              ]
+            },
+            {
+              "id": "t4-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t5",
+              "speaker": "staff",
+              "ja": "いってらっしゃい。",
+              "reading": "いってらっしゃい。",
+              "register": "polite",
+              "end": true
+            }
+          ]
+        }
+      ],
+      "practise": [
+        "ex:D303-torii",
+        "ex:D303-yamamichi",
+        "ex:D303-choujou",
+        "ex:D303-aruku",
+        "ex:D303-yasumu",
+        "ex:D303-negai",
+        "ex:G4-01-1",
+        "ex:G4-07-1",
+        "ex:G4-08-1",
+        "ex:D303-sit1",
+        "ex:D303-sit2",
+        "ex:D303-lst1",
+        "ex:kanji-09053",
+        "ex:kanji-06b69",
+        "ex:kanji-04f11",
+        "ex:kanji-09858"
+      ],
+      "retain": [
+        "vocab:torii",
+        "vocab:yamamichi",
+        "vocab:choujou",
+        "vocab:aruku",
+        "vocab:yasumu",
+        "grammar:G4-01",
+        "grammar:G4-07",
+        "grammar:G4-08"
+      ],
+      "mastery": {
+        "requiredItems": [
+          "vocab:torii",
+          "vocab:yamamichi",
+          "vocab:choujou",
+          "vocab:aruku",
+          "vocab:yasumu",
+          "vocab:negai"
+        ],
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "sc:D304",
+      "destination": "D304",
+      "title": "Kiyomizu-dera",
+      "objectives": [
+        {
+          "id": "obj:D304-1",
+          "text": "Comment on a view"
+        },
+        {
+          "id": "obj:D304-2",
+          "text": "Name a season you like"
+        },
+        {
+          "id": "obj:D304-3",
+          "text": "Say what you will do tomorrow"
+        }
+      ],
+      "stages": ["explore", "observe", "listen", "understand", "interact", "practise", "retain", "progress"],
+      "explore": {
+        "image": "img:d304-kiyomizu",
+        "narration": "On the terrace, a guide asks which season you like.",
+        "hotspots": [
+          {
+            "id": "h1",
+            "vocab": "vocab:keshiki",
+            "x": 25,
+            "y": 30
+          },
+          {
+            "id": "h2",
+            "vocab": "vocab:kisetsu",
+            "x": 55,
+            "y": 30
+          },
+          {
+            "id": "h3",
+            "vocab": "vocab:sakura",
+            "x": 75,
+            "y": 55
+          },
+          {
+            "id": "h4",
+            "vocab": "vocab:aki",
+            "x": 45,
+            "y": 70
+          }
+        ]
+      },
+      "observe": [
+        "vocab:keshiki",
+        "vocab:kisetsu",
+        "vocab:haru",
+        "vocab:natsu",
+        "vocab:aki",
+        "vocab:fuyu",
+        "vocab:sakura"
+      ],
+      "listen": [
+        {
+          "id": "lst:D304-1",
+          "ja": "春は桜、秋はもみじがきれいです。",
+          "reading": "はるはさくら、あきはもみじがきれいです。",
+          "gist": "Spring has cherry blossoms; autumn has maple leaves."
+        },
+        {
+          "id": "lst:D304-2",
+          "ja": "まいとし、おおぜいのひとがきています。",
+          "reading": "まいとし、おおぜいのひとがきています。",
+          "gist": "Many people come every year."
+        }
+      ],
+      "dialogues": [
+        {
+          "id": "dlg:D304-1",
+          "start": "t1",
+          "turns": [
+            {
+              "id": "t1",
+              "speaker": "staff",
+              "ja": "いい景色ですね。",
+              "reading": "いいけしきですね。",
+              "register": "polite",
+              "next": "t2"
+            },
+            {
+              "id": "t2",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "はい、きれいですね。",
+                  "reading": "はい、きれいですね。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t3",
+                  "consequence": "The guide smiles."
+                },
+                {
+                  "id": "c2",
+                  "ja": "ふつう。",
+                  "reading": "ふつう。",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t2-retry",
+                  "consequence": "That is a flat, careless answer."
+                }
+              ]
+            },
+            {
+              "id": "t2-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t2"
+            },
+            {
+              "id": "t3",
+              "speaker": "staff",
+              "ja": "春は桜、秋はもみじがきれいです。どの季節がすきですか。",
+              "reading": "はるはさくら、あきはもみじがきれいです。どのきせつがすきですか。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t4",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "秋がすきです。あしたもここにこようとおもいます。",
+                  "reading": "あきがすきです。あしたもここにこようとおもいます。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t5",
+                  "consequence": "The guide is pleased."
+                },
+                {
+                  "id": "c2",
+                  "ja": "すきじゃない。",
+                  "reading": "すきじゃない。",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t4-retry",
+                  "consequence": "Plain speech is too casual for the guide."
+                }
+              ]
+            },
+            {
+              "id": "t4-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t5",
+              "speaker": "staff",
+              "ja": "そうですか。まいとし、おおぜいのひとがきています。",
+              "reading": "そうですか。まいとし、おおぜいのひとがきています。",
+              "register": "polite",
+              "end": true
+            }
+          ]
+        }
+      ],
+      "practise": [
+        "ex:D304-keshiki",
+        "ex:D304-kisetsu",
+        "ex:D304-haru",
+        "ex:D304-natsu",
+        "ex:D304-aki",
+        "ex:D304-fuyu",
+        "ex:D304-sakura",
+        "ex:G4-10-1",
+        "ex:G4-12-1",
+        "ex:D304-sit1",
+        "ex:D304-lst1",
+        "ex:kanji-06625",
+        "ex:kanji-0590f",
+        "ex:kanji-079cb",
+        "ex:kanji-051ac"
+      ],
+      "retain": [
+        "vocab:keshiki",
+        "vocab:kisetsu",
+        "vocab:haru",
+        "vocab:natsu",
+        "vocab:aki",
+        "grammar:G4-10",
+        "grammar:G4-12"
+      ],
+      "mastery": {
+        "requiredItems": [
+          "vocab:keshiki",
+          "vocab:kisetsu",
+          "vocab:haru",
+          "vocab:natsu",
+          "vocab:aki",
+          "vocab:fuyu",
+          "vocab:sakura"
+        ],
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "sc:D305",
+      "destination": "D305",
+      "title": "Arashiyama Bamboo Grove",
+      "objectives": [
+        {
+          "id": "obj:D305-1",
+          "text": "Say it is quiet or cool"
+        },
+        {
+          "id": "obj:D305-2",
+          "text": "List things you do"
+        },
+        {
+          "id": "obj:D305-3",
+          "text": "Say what you do if it rains"
+        }
+      ],
+      "stages": ["explore", "observe", "listen", "understand", "interact", "practise", "retain", "progress"],
+      "explore": {
+        "image": "img:d305-bamboo",
+        "narration": "You walk through the bamboo grove and chat about the weather.",
+        "hotspots": [
+          {
+            "id": "h1",
+            "vocab": "vocab:take",
+            "x": 25,
+            "y": 30
+          },
+          {
+            "id": "h2",
+            "vocab": "vocab:hayashi",
+            "x": 55,
+            "y": 30
+          },
+          {
+            "id": "h3",
+            "vocab": "vocab:kawa",
+            "x": 75,
+            "y": 55
+          },
+          {
+            "id": "h4",
+            "vocab": "vocab:shizen",
+            "x": 45,
+            "y": 70
+          }
+        ]
+      },
+      "observe": [
+        "vocab:take",
+        "vocab:hayashi",
+        "vocab:kawa",
+        "vocab:shizen",
+        "vocab:shizuka",
+        "vocab:suzushii",
+        "vocab:atsui",
+        "vocab:samui"
+      ],
+      "listen": [
+        {
+          "id": "lst:D305-1",
+          "ja": "きょうは涼しいですね。",
+          "reading": "きょうはすずしいですね。",
+          "gist": "It is cool today."
+        },
+        {
+          "id": "lst:D305-2",
+          "ja": "雨がふったら、バスでかえってください。",
+          "reading": "あめがふったら、バスでかえってください。",
+          "gist": "If it rains, please go back by bus."
+        }
+      ],
+      "dialogues": [
+        {
+          "id": "dlg:D305-1",
+          "start": "t1",
+          "turns": [
+            {
+              "id": "t1",
+              "speaker": "staff",
+              "ja": "この竹の林は静かですね。",
+              "reading": "このたけのはやしはしずかですね。",
+              "register": "polite",
+              "next": "t2"
+            },
+            {
+              "id": "t2",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "はい、とても静かです。",
+                  "reading": "はい、とてもしずかです。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t3",
+                  "consequence": "You both smile."
+                },
+                {
+                  "id": "c2",
+                  "ja": "ふつう。",
+                  "reading": "ふつう。",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t2-retry",
+                  "consequence": "That is a flat answer."
+                }
+              ]
+            },
+            {
+              "id": "t2-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t2"
+            },
+            {
+              "id": "t3",
+              "speaker": "staff",
+              "ja": "川をあるいたり、お茶をのんだりしてください。",
+              "reading": "かわをあるいたり、おちゃをのんだりしてください。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t4",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "ありがとうございます。そうします。",
+                  "reading": "ありがとうございます。そうします。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t5",
+                  "consequence": "The stranger waves."
+                },
+                {
+                  "id": "c2",
+                  "ja": "いやだ。",
+                  "reading": "いやだ。",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t4-retry",
+                  "consequence": "Refusing a kind tip like that is rude."
+                }
+              ]
+            },
+            {
+              "id": "t4-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t5",
+              "speaker": "staff",
+              "ja": "雨がふったら、バスでかえってくださいね。",
+              "reading": "あめがふったら、バスでかえってくださいね。",
+              "register": "polite",
+              "end": true
+            }
+          ]
+        }
+      ],
+      "practise": [
+        "ex:D305-take",
+        "ex:D305-hayashi",
+        "ex:D305-kawa",
+        "ex:D305-shizen",
+        "ex:D305-shizuka",
+        "ex:D305-suzushii",
+        "ex:D305-atsui",
+        "ex:D305-samui",
+        "ex:G4-02-1",
+        "ex:G4-13-1",
+        "ex:D305-sit1",
+        "ex:D305-lst1",
+        "ex:kanji-07af9",
+        "ex:kanji-06797",
+        "ex:kanji-05ddd",
+        "ex:kanji-081ea",
+        "ex:kanji-07136",
+        "ex:kanji-09759",
+        "ex:kanji-06691",
+        "ex:kanji-05bd2"
+      ],
+      "retain": [
+        "vocab:take",
+        "vocab:hayashi",
+        "vocab:kawa",
+        "vocab:shizen",
+        "vocab:shizuka",
+        "grammar:G4-02",
+        "grammar:G4-13"
+      ],
+      "mastery": {
+        "requiredItems": [
+          "vocab:take",
+          "vocab:hayashi",
+          "vocab:kawa",
+          "vocab:shizen",
+          "vocab:shizuka",
+          "vocab:suzushii",
+          "vocab:atsui",
+          "vocab:samui"
+        ],
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "sc:D306",
+      "destination": "D306",
+      "title": "Gion and a tea house",
+      "objectives": [
+        {
+          "id": "obj:D306-1",
+          "text": "Accept tea politely"
+        },
+        {
+          "id": "obj:D306-2",
+          "text": "Understand honorific lines"
+        },
+        {
+          "id": "obj:D306-3",
+          "text": "Say you cannot sit on your heels"
+        }
+      ],
+      "stages": ["explore", "observe", "listen", "understand", "interact", "practise", "retain", "progress"],
+      "explore": {
+        "image": "img:d306-gion",
+        "narration": "At a tea house in Gion, the host serves matcha and sweets.",
+        "hotspots": [
+          {
+            "id": "h1",
+            "vocab": "vocab:matcha",
+            "x": 25,
+            "y": 30
+          },
+          {
+            "id": "h2",
+            "vocab": "vocab:wagashi",
+            "x": 55,
+            "y": 30
+          },
+          {
+            "id": "h3",
+            "vocab": "vocab:tatami",
+            "x": 75,
+            "y": 55
+          },
+          {
+            "id": "h4",
+            "vocab": "vocab:seiza",
+            "x": 45,
+            "y": 70
+          }
+        ]
+      },
+      "observe": [
+        "vocab:gion",
+        "vocab:matcha",
+        "vocab:wagashi",
+        "vocab:tatami",
+        "vocab:seiza",
+        "vocab:kimono",
+        "vocab:maiko"
+      ],
+      "listen": [
+        {
+          "id": "lst:D306-1",
+          "ja": "抹茶と和菓子がございます。",
+          "reading": "まっちゃとわがしがございます。",
+          "gist": "We have matcha and Japanese sweets."
+        },
+        {
+          "id": "lst:D306-2",
+          "ja": "ごゆっくりどうぞ。",
+          "reading": "ごゆっくりどうぞ。",
+          "gist": "Please take your time."
+        }
+      ],
+      "dialogues": [
+        {
+          "id": "dlg:D306-1",
+          "start": "t1",
+          "turns": [
+            {
+              "id": "t1",
+              "speaker": "staff",
+              "ja": "いらっしゃいませ。抹茶と和菓子がございます。",
+              "reading": "いらっしゃいませ。まっちゃとわがしがございます。",
+              "register": "honorific",
+              "next": "t2"
+            },
+            {
+              "id": "t2",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "ありがとうございます。いただきます。",
+                  "reading": "ありがとうございます。いただきます。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t3",
+                  "consequence": "The host serves the tea."
+                },
+                {
+                  "id": "c2",
+                  "ja": "はやくちょうだい。",
+                  "reading": "はやくちょうだい。",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t2-retry",
+                  "consequence": "Demanding it that way is rude."
+                }
+              ]
+            },
+            {
+              "id": "t2-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t2"
+            },
+            {
+              "id": "t3",
+              "speaker": "staff",
+              "ja": "正座でなくても大丈夫ですよ。",
+              "reading": "せいざでなくてもだいじょうぶですよ。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t4",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "ありがとうございます。たすかります。",
+                  "reading": "ありがとうございます。たすかります。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t5",
+                  "consequence": "You relax your legs."
+                },
+                {
+                  "id": "c2",
+                  "ja": "いや！",
+                  "reading": "いや！",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t4-retry",
+                  "consequence": "A blunt refusal is rude."
+                }
+              ]
+            },
+            {
+              "id": "t4-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t5",
+              "speaker": "staff",
+              "ja": "ごゆっくりどうぞ。",
+              "reading": "ごゆっくりどうぞ。",
+              "register": "honorific",
+              "end": true
+            }
+          ]
+        }
+      ],
+      "practise": [
+        "ex:D306-gion",
+        "ex:D306-matcha",
+        "ex:D306-wagashi",
+        "ex:D306-tatami",
+        "ex:D306-seiza",
+        "ex:D306-kimono",
+        "ex:D306-maiko",
+        "ex:G4-11-1",
+        "ex:G4-30-1",
+        "ex:G4-28-1",
+        "ex:D306-sit1",
+        "ex:D306-sit2",
+        "ex:D306-lst1",
+        "ex:kanji-0548c",
+        "ex:kanji-05b50",
+        "ex:kanji-07740",
+        "ex:kanji-07269"
+      ],
+      "retain": [
+        "vocab:gion",
+        "vocab:matcha",
+        "vocab:wagashi",
+        "vocab:tatami",
+        "vocab:seiza",
+        "grammar:G4-11",
+        "grammar:G4-30",
+        "grammar:G4-28"
+      ],
+      "mastery": {
+        "requiredItems": [
+          "vocab:gion",
+          "vocab:matcha",
+          "vocab:wagashi",
+          "vocab:tatami",
+          "vocab:seiza",
+          "vocab:kimono",
+          "vocab:maiko"
+        ],
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "sc:D307",
+      "destination": "D307",
+      "title": "Nishiki Market",
+      "objectives": [
+        {
+          "id": "obj:D307-1",
+          "text": "Accept a sample"
+        },
+        {
+          "id": "obj:D307-2",
+          "text": "Say something tastes good"
+        },
+        {
+          "id": "obj:D307-3",
+          "text": "Buy something you tried"
+        }
+      ],
+      "stages": ["explore", "observe", "listen", "understand", "interact", "practise", "retain", "progress"],
+      "explore": {
+        "image": "img:d307-nishiki",
+        "narration": "You walk down the market and try free samples.",
+        "hotspots": [
+          {
+            "id": "h1",
+            "vocab": "vocab:ichiba",
+            "x": 25,
+            "y": 30
+          },
+          {
+            "id": "h2",
+            "vocab": "vocab:tsukemono",
+            "x": 55,
+            "y": 30
+          },
+          {
+            "id": "h3",
+            "vocab": "vocab:toufu",
+            "x": 75,
+            "y": 55
+          },
+          {
+            "id": "h4",
+            "vocab": "vocab:shishoku",
+            "x": 45,
+            "y": 70
+          }
+        ]
+      },
+      "observe": [
+        "vocab:ichiba",
+        "vocab:tsukemono",
+        "vocab:toufu",
+        "vocab:shishoku",
+        "vocab:aji",
+        "vocab:amai",
+        "vocab:oishii"
+      ],
+      "listen": [
+        {
+          "id": "lst:D307-1",
+          "ja": "試食はいかがですか。",
+          "reading": "ししょくはいかがですか。",
+          "gist": "Would you like a sample?"
+        },
+        {
+          "id": "lst:D307-2",
+          "ja": "この漬物はたべやすいですよ。",
+          "reading": "このつけものはたべやすいですよ。",
+          "gist": "These pickles are easy to eat."
+        }
+      ],
+      "dialogues": [
+        {
+          "id": "dlg:D307-1",
+          "start": "t1",
+          "turns": [
+            {
+              "id": "t1",
+              "speaker": "staff",
+              "ja": "いらっしゃいませ。試食はいかがですか。",
+              "reading": "いらっしゃいませ。ししょくはいかがですか。",
+              "register": "polite",
+              "next": "t2"
+            },
+            {
+              "id": "t2",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "はい、いただきます。おいしそうですね。",
+                  "reading": "はい、いただきます。おいしそうですね。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t3",
+                  "consequence": "The seller hands you a sample."
+                },
+                {
+                  "id": "c2",
+                  "ja": "いらない。",
+                  "reading": "いらない。",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t2-retry",
+                  "consequence": "That is a blunt refusal to a seller."
+                }
+              ]
+            },
+            {
+              "id": "t2-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t2"
+            },
+            {
+              "id": "t3",
+              "speaker": "staff",
+              "ja": "この漬物はちょっと甘いですが、たべやすいですよ。",
+              "reading": "このつけものはちょっとあまいですが、たべやすいですよ。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t4",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "じゃあ、これをください。",
+                  "reading": "じゃあ、これをください。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t5",
+                  "consequence": "The seller wraps the pickles."
+                },
+                {
+                  "id": "c2",
+                  "ja": "いらない。",
+                  "reading": "いらない。",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t4-retry",
+                  "consequence": "You tried it; saying you do not want it that bluntly is rude."
+                }
+              ]
+            },
+            {
+              "id": "t4-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t5",
+              "speaker": "staff",
+              "ja": "ありがとうございます。",
+              "reading": "ありがとうございます。",
+              "register": "polite",
+              "end": true
+            }
+          ]
+        }
+      ],
+      "practise": [
+        "ex:D307-ichiba",
+        "ex:D307-tsukemono",
+        "ex:D307-toufu",
+        "ex:D307-shishoku",
+        "ex:D307-aji",
+        "ex:D307-amai",
+        "ex:D307-oishii",
+        "ex:G4-14-1",
+        "ex:G4-15-1",
+        "ex:D307-sit1",
+        "ex:D307-sit2",
+        "ex:kanji-05e02",
+        "ex:kanji-05473",
+        "ex:kanji-07518"
+      ],
+      "retain": [
+        "vocab:ichiba",
+        "vocab:tsukemono",
+        "vocab:toufu",
+        "vocab:shishoku",
+        "vocab:aji",
+        "grammar:G4-14",
+        "grammar:G4-15"
+      ],
+      "mastery": {
+        "requiredItems": [
+          "vocab:ichiba",
+          "vocab:tsukemono",
+          "vocab:toufu",
+          "vocab:shishoku",
+          "vocab:aji",
+          "vocab:amai",
+          "vocab:oishii"
+        ],
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "sc:D308",
+      "destination": "D308",
+      "title": "Kaiseki restaurant",
+      "objectives": [
+        {
+          "id": "obj:D308-1",
+          "text": "Confirm a reservation"
+        },
+        {
+          "id": "obj:D308-2",
+          "text": "Mention what you cannot eat"
+        },
+        {
+          "id": "obj:D308-3",
+          "text": "Hear a passive sentence"
+        }
+      ],
+      "stages": ["explore", "observe", "listen", "understand", "interact", "practise", "retain", "progress"],
+      "explore": {
+        "image": "img:d308-kaiseki",
+        "narration": "You have a reservation at a kaiseki restaurant.",
+        "hotspots": [
+          {
+            "id": "h1",
+            "vocab": "vocab:kaiseki",
+            "x": 25,
+            "y": 30
+          },
+          {
+            "id": "h2",
+            "vocab": "vocab:koshitsu",
+            "x": 55,
+            "y": 30
+          },
+          {
+            "id": "h3",
+            "vocab": "vocab:arerugii",
+            "x": 75,
+            "y": 55
+          },
+          {
+            "id": "h4",
+            "vocab": "vocab:koosu",
+            "x": 45,
+            "y": 70
+          }
+        ]
+      },
+      "observe": [
+        "vocab:kaiseki",
+        "vocab:ryouri",
+        "vocab:koosu",
+        "vocab:arerugii",
+        "vocab:koshitsu",
+        "vocab:nigate",
+        "vocab:shokuji"
+      ],
+      "listen": [
+        {
+          "id": "lst:D308-1",
+          "ja": "アレルギーはございますか。",
+          "reading": "アレルギーはございますか。",
+          "gist": "Do you have any allergies?"
+        },
+        {
+          "id": "lst:D308-2",
+          "ja": "この料理は魚でつくられています。",
+          "reading": "このりょうりはさかなでつくられています。",
+          "gist": "This dish is made from fish."
+        }
+      ],
+      "dialogues": [
+        {
+          "id": "dlg:D308-1",
+          "start": "t1",
+          "turns": [
+            {
+              "id": "t1",
+              "speaker": "staff",
+              "ja": "いらっしゃいませ。ご予約でいらっしゃいますか。",
+              "reading": "いらっしゃいませ。ごよやくでいらっしゃいますか。",
+              "register": "honorific",
+              "next": "t2"
+            },
+            {
+              "id": "t2",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "はい、予約しています。個室をお願いします。",
+                  "reading": "はい、よやくしています。こしつをおねがいします。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t3",
+                  "consequence": "The host shows you to the room."
+                },
+                {
+                  "id": "c2",
+                  "ja": "ないよ。",
+                  "reading": "ないよ。",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t2-retry",
+                  "consequence": "That denies the reservation and is too casual."
+                }
+              ]
+            },
+            {
+              "id": "t2-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t2"
+            },
+            {
+              "id": "t3",
+              "speaker": "staff",
+              "ja": "アレルギーや苦手なものはございますか。",
+              "reading": "アレルギーやにがてなものはございますか。",
+              "register": "honorific",
+              "next": "t4"
+            },
+            {
+              "id": "t4",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "アレルギーはありませんが、魚が苦手です。",
+                  "reading": "アレルギーはありませんが、さかながにがてです。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t5",
+                  "consequence": "The host notes it down."
+                },
+                {
+                  "id": "c2",
+                  "ja": "ない。",
+                  "reading": "ない。",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t4-retry",
+                  "consequence": "A one-word plain answer is too casual."
+                }
+              ]
+            },
+            {
+              "id": "t4-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t5",
+              "speaker": "staff",
+              "ja": "かしこまりました。コースの料理をおだしします。",
+              "reading": "かしこまりました。コースのりょうりをおだしします。",
+              "register": "honorific",
+              "end": true
+            }
+          ]
+        }
+      ],
+      "practise": [
+        "ex:D308-kaiseki",
+        "ex:D308-ryouri",
+        "ex:D308-koosu",
+        "ex:D308-arerugii",
+        "ex:D308-koshitsu",
+        "ex:D308-nigate",
+        "ex:D308-shokuji",
+        "ex:G4-16-1",
+        "ex:G4-17-1",
+        "ex:D308-sit1",
+        "ex:D308-sit2",
+        "ex:kanji-06599",
+        "ex:kanji-07406",
+        "ex:kanji-04e8b"
+      ],
+      "retain": [
+        "vocab:kaiseki",
+        "vocab:ryouri",
+        "vocab:koosu",
+        "vocab:arerugii",
+        "vocab:koshitsu",
+        "grammar:G4-16",
+        "grammar:G4-17"
+      ],
+      "mastery": {
+        "requiredItems": [
+          "vocab:kaiseki",
+          "vocab:ryouri",
+          "vocab:koosu",
+          "vocab:arerugii",
+          "vocab:koshitsu",
+          "vocab:nigate",
+          "vocab:shokuji"
+        ],
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "sc:D309",
+      "destination": "D309",
+      "title": "Ryokan stay",
+      "objectives": [
+        {
+          "id": "obj:D309-1",
+          "text": "Give your name at check-in"
+        },
+        {
+          "id": "obj:D309-2",
+          "text": "Understand dinner time and curfew"
+        },
+        {
+          "id": "obj:D309-3",
+          "text": "Ask about the yukata"
+        }
+      ],
+      "stages": ["explore", "observe", "listen", "understand", "interact", "practise", "retain", "progress"],
+      "explore": {
+        "image": "img:d309-ryokan",
+        "narration": "You check in at a traditional inn.",
+        "hotspots": [
+          {
+            "id": "h1",
+            "vocab": "vocab:ryokan",
+            "x": 25,
+            "y": 30
+          },
+          {
+            "id": "h2",
+            "vocab": "vocab:futon",
+            "x": 55,
+            "y": 30
+          },
+          {
+            "id": "h3",
+            "vocab": "vocab:onsen",
+            "x": 75,
+            "y": 55
+          },
+          {
+            "id": "h4",
+            "vocab": "vocab:yukata",
+            "x": 45,
+            "y": 70
+          }
+        ]
+      },
+      "observe": ["vocab:ryokan", "vocab:futon", "vocab:onsen", "vocab:yukata", "vocab:yuushoku", "vocab:mongen"],
+      "listen": [
+        {
+          "id": "lst:D309-1",
+          "ja": "夕食は六時です。",
+          "reading": "ゆうしょくはろくじです。",
+          "gist": "Dinner is at six."
+        },
+        {
+          "id": "lst:D309-2",
+          "ja": "門限は十一時です。",
+          "reading": "もんげんはじゅういちじです。",
+          "gist": "The curfew is eleven."
+        }
+      ],
+      "dialogues": [
+        {
+          "id": "dlg:D309-1",
+          "start": "t1",
+          "turns": [
+            {
+              "id": "t1",
+              "speaker": "staff",
+              "ja": "いらっしゃいませ。ご予約のお名前をお願いします。",
+              "reading": "いらっしゃいませ。ごよやくのおなまえをおねがいします。",
+              "register": "honorific",
+              "next": "t2"
+            },
+            {
+              "id": "t2",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "予約したブラウンです。お願いします。",
+                  "reading": "よやくしたブラウンです。おねがいします。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t3",
+                  "consequence": "The staff find your name."
+                },
+                {
+                  "id": "c2",
+                  "ja": "ブラウン！",
+                  "reading": "ブラウン！",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t2-retry",
+                  "consequence": "Shouting only your name is rude."
+                }
+              ]
+            },
+            {
+              "id": "t2-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t2"
+            },
+            {
+              "id": "t3",
+              "speaker": "staff",
+              "ja": "夕食は六時です。門限は十一時ですので、おぼえておいてください。",
+              "reading": "ゆうしょくはろくじです。もんげんはじゅういちじですので、おぼえておいてください。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t4",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "はい、わかりました。浴衣をきてもいいですか。",
+                  "reading": "はい、わかりました。ゆかたをきてもいいですか。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t5",
+                  "consequence": "The staff nod."
+                },
+                {
+                  "id": "c2",
+                  "ja": "わかった。",
+                  "reading": "わかった。",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t4-retry",
+                  "consequence": "Plain speech is too casual here."
+                }
+              ]
+            },
+            {
+              "id": "t4-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t5",
+              "speaker": "staff",
+              "ja": "はい、お部屋にございます。お布団は夕食のあとでしきます。",
+              "reading": "はい、おへやにございます。おふとんはゆうしょくのあとでしきます。",
+              "register": "honorific",
+              "end": true
+            }
+          ]
+        }
+      ],
+      "practise": [
+        "ex:D309-ryokan",
+        "ex:D309-futon",
+        "ex:D309-onsen",
+        "ex:D309-yukata",
+        "ex:D309-yuushoku",
+        "ex:D309-mongen",
+        "ex:G4-18-1",
+        "ex:G4-19-1",
+        "ex:G4-09-1",
+        "ex:G4-29-1",
+        "ex:D309-sit1",
+        "ex:D309-sit2",
+        "ex:D309-lst1",
+        "ex:kanji-065c5",
+        "ex:kanji-09928",
+        "ex:kanji-06e29",
+        "ex:kanji-06cc9",
+        "ex:kanji-05e03"
+      ],
+      "retain": [
+        "vocab:ryokan",
+        "vocab:futon",
+        "vocab:onsen",
+        "vocab:yukata",
+        "vocab:yuushoku",
+        "grammar:G4-18",
+        "grammar:G4-19",
+        "grammar:G4-09",
+        "grammar:G4-29"
+      ],
+      "mastery": {
+        "requiredItems": [
+          "vocab:ryokan",
+          "vocab:futon",
+          "vocab:onsen",
+          "vocab:yukata",
+          "vocab:yuushoku",
+          "vocab:mongen"
+        ],
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "sc:D310",
+      "destination": "D310",
+      "title": "Nara day trip",
+      "objectives": [
+        {
+          "id": "obj:D310-1",
+          "text": "Buy deer crackers"
+        },
+        {
+          "id": "obj:D310-2",
+          "text": "Take care around the deer"
+        },
+        {
+          "id": "obj:D310-3",
+          "text": "Say what you will see next"
+        }
+      ],
+      "stages": ["explore", "observe", "listen", "understand", "interact", "practise", "retain", "progress"],
+      "explore": {
+        "image": "img:d310-nara",
+        "narration": "You feed the deer in Nara on a day trip.",
+        "hotspots": [
+          {
+            "id": "h1",
+            "vocab": "vocab:nara",
+            "x": 25,
+            "y": 30
+          },
+          {
+            "id": "h2",
+            "vocab": "vocab:shika",
+            "x": 55,
+            "y": 30
+          },
+          {
+            "id": "h3",
+            "vocab": "vocab:daibutsu",
+            "x": 75,
+            "y": 55
+          },
+          {
+            "id": "h4",
+            "vocab": "vocab:senbei",
+            "x": 45,
+            "y": 70
+          }
+        ]
+      },
+      "observe": ["vocab:nara", "vocab:shika", "vocab:daibutsu", "vocab:rekishi", "vocab:higaeri", "vocab:senbei"],
+      "listen": [
+        {
+          "id": "lst:D310-1",
+          "ja": "鹿はおなかがすいているので、すぐきます。",
+          "reading": "しかはおなかがすいているので、すぐきます。",
+          "gist": "The deer are hungry, so they come right away."
+        },
+        {
+          "id": "lst:D310-2",
+          "ja": "あとで大仏も見てください。",
+          "reading": "あとでだいぶつもみてください。",
+          "gist": "Please see the great Buddha later too."
+        }
+      ],
+      "dialogues": [
+        {
+          "id": "dlg:D310-1",
+          "start": "t1",
+          "turns": [
+            {
+              "id": "t1",
+              "speaker": "staff",
+              "ja": "こんにちは。鹿せんべいですか。",
+              "reading": "こんにちは。しかせんべいですか。",
+              "register": "polite",
+              "next": "t2"
+            },
+            {
+              "id": "t2",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "はい、ください。",
+                  "reading": "はい、ください。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t3",
+                  "consequence": "The seller hands them over."
+                },
+                {
+                  "id": "c2",
+                  "ja": "よこせ！",
+                  "reading": "よこせ！",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t2-retry",
+                  "consequence": "That is a very rude command."
+                }
+              ]
+            },
+            {
+              "id": "t2-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t2"
+            },
+            {
+              "id": "t3",
+              "speaker": "staff",
+              "ja": "鹿はおなかがすいているので、すぐくるかもしれません。気をつけてください。",
+              "reading": "しかはおなかがすいているので、すぐくるかもしれません。きをつけてください。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t4",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "わかりました。気をつけます。",
+                  "reading": "わかりました。きをつけます。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t5",
+                  "consequence": "The seller smiles."
+                },
+                {
+                  "id": "c2",
+                  "ja": "へいき！",
+                  "reading": "へいき！",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t4-retry",
+                  "consequence": "Brushing off a safety tip is rude."
+                }
+              ]
+            },
+            {
+              "id": "t4-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t5",
+              "speaker": "staff",
+              "ja": "あとで大仏も見てください。歴史がありますよ。",
+              "reading": "あとでだいぶつもみてください。れきしがありますよ。",
+              "register": "polite",
+              "end": true
+            }
+          ]
+        }
+      ],
+      "practise": [
+        "ex:D310-nara",
+        "ex:D310-shika",
+        "ex:D310-daibutsu",
+        "ex:D310-rekishi",
+        "ex:D310-higaeri",
+        "ex:D310-senbei",
+        "ex:G4-20-1",
+        "ex:G4-21-1",
+        "ex:D310-sit1",
+        "ex:D310-sit2",
+        "ex:kanji-09e7f",
+        "ex:kanji-05948",
+        "ex:kanji-0826f"
+      ],
+      "retain": [
+        "vocab:nara",
+        "vocab:shika",
+        "vocab:daibutsu",
+        "vocab:rekishi",
+        "vocab:higaeri",
+        "grammar:G4-20",
+        "grammar:G4-21"
+      ],
+      "mastery": {
+        "requiredItems": [
+          "vocab:nara",
+          "vocab:shika",
+          "vocab:daibutsu",
+          "vocab:rekishi",
+          "vocab:higaeri",
+          "vocab:senbei"
+        ],
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2
+      },
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex:D301-shinkansen",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"bullet train\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["新幹線", "窓側", "通路側", "遅れ"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:shinkansen"],
+      "feedback": {
+        "wrong": "新幹線 (しんかんせん) means \"bullet train\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D301-kyouto",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"Kyoto\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["橋", "京都", "海", "展望台"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:kyouto"],
+      "feedback": {
+        "wrong": "京都 (きょうと) means \"Kyoto\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D301-ekiben",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"station boxed meal\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["割り勘", "お会計", "駅弁", "お通し"],
+      "answer": [2],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:ekiben"],
+      "feedback": {
+        "wrong": "駅弁 (えきべん) means \"station boxed meal\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D301-madogawa",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"window side\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["新幹線", "通路側", "遅れ", "窓側"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:madogawa"],
+      "feedback": {
+        "wrong": "窓側 (まどがわ) means \"window side\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D301-tsuurogawa",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"aisle side\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["通路側", "新幹線", "窓側", "遅れ"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:tsuurogawa"],
+      "feedback": {
+        "wrong": "通路側 (つうろがわ) means \"aisle side\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D301-okure",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"delay\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["新幹線", "遅れ", "窓側", "通路側"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:okure"],
+      "feedback": {
+        "wrong": "遅れ (おくれ) means \"delay\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D301-yotei",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"plan; schedule\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["一緒", "週末", "予定", "時間"],
+      "answer": [2],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:yotei"],
+      "feedback": {
+        "wrong": "予定 (よてい) means \"plan; schedule\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D302-basu",
+      "type": "audio-recognition",
+      "skill": "listen",
+      "prompt": {
+        "tts": "バス",
+        "instruction": "Listen, then choose the word you heard."
+      },
+      "options": ["バス", "モノレール", "ドア", "ビール"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other kana words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:basu"],
+      "feedback": {
+        "wrong": "You heard バス: \"bus\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D302-untenshu",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"driver\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["趣味", "運転手", "学生", "店員"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:untenshu"],
+      "feedback": {
+        "wrong": "運転手 (うんてんしゅ) means \"driver\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D302-teiryuujo",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"bus stop\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["運賃", "新幹線", "停留所", "窓側"],
+      "answer": [2],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:teiryuujo"],
+      "feedback": {
+        "wrong": "停留所 (ていりゅうじょ) means \"bus stop\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D302-unchin",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"fare\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["停留所", "新幹線", "窓側", "運賃"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:unchin"],
+      "feedback": {
+        "wrong": "運賃 (うんちん) means \"fare\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D302-noru",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"to ride; to board\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["乗る", "降りる", "開く", "見える"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:noru"],
+      "feedback": {
+        "wrong": "乗る (のる) means \"to ride; to board\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D302-oriru",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"to get off\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["乗る", "降りる", "開く", "見える"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:oriru"],
+      "feedback": {
+        "wrong": "降りる (おりる) means \"to get off\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D303-torii",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"torii gate\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["鳥居", "山道", "頂上", "京都"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:torii"],
+      "feedback": {
+        "wrong": "鳥居 (とりい) means \"torii gate\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D303-yamamichi",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"mountain path\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["鳥居", "山道", "頂上", "京都"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:yamamichi"],
+      "feedback": {
+        "wrong": "山道 (やまみち) means \"mountain path\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D303-choujou",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"summit\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["鳥居", "山道", "頂上", "京都"],
+      "answer": [2],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:choujou"],
+      "feedback": {
+        "wrong": "頂上 (ちょうじょう) means \"summit\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D303-aruku",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"to walk\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["休む", "乗る", "降りる", "歩く"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:aruku"],
+      "feedback": {
+        "wrong": "歩く (あるく) means \"to walk\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D303-yasumu",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"to rest\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["休む", "歩く", "乗る", "降りる"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:yasumu"],
+      "feedback": {
+        "wrong": "休む (やすむ) means \"to rest\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D303-negai",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"wish\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["運転手", "願い", "趣味", "学生"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:negai"],
+      "feedback": {
+        "wrong": "願い (ねがい) means \"wish\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D304-keshiki",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"scenery; view\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["景色", "季節", "春", "夏"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:keshiki"],
+      "feedback": {
+        "wrong": "景色 (けしき) means \"scenery; view\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D304-kisetsu",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"season\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["景色", "季節", "春", "夏"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:kisetsu"],
+      "feedback": {
+        "wrong": "季節 (きせつ) means \"season\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D304-haru",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"spring\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["景色", "季節", "春", "夏"],
+      "answer": [2],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:haru"],
+      "feedback": {
+        "wrong": "春 (はる) means \"spring\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D304-natsu",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"summer\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["景色", "季節", "春", "夏"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:natsu"],
+      "feedback": {
+        "wrong": "夏 (なつ) means \"summer\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D304-aki",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"autumn\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["秋", "景色", "季節", "春"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:aki"],
+      "feedback": {
+        "wrong": "秋 (あき) means \"autumn\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D304-fuyu",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"winter\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["景色", "冬", "季節", "春"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:fuyu"],
+      "feedback": {
+        "wrong": "冬 (ふゆ) means \"winter\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D304-sakura",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"cherry blossom\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["景色", "季節", "桜", "春"],
+      "answer": [2],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:sakura"],
+      "feedback": {
+        "wrong": "桜 (さくら) means \"cherry blossom\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D305-take",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"bamboo\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["竹", "林", "川", "自然"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:take"],
+      "feedback": {
+        "wrong": "竹 (たけ) means \"bamboo\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D305-hayashi",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"grove; woods\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["竹", "林", "川", "自然"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:hayashi"],
+      "feedback": {
+        "wrong": "林 (はやし) means \"grove; woods\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D305-kawa",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"river\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["竹", "林", "川", "自然"],
+      "answer": [2],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:kawa"],
+      "feedback": {
+        "wrong": "川 (かわ) means \"river\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D305-shizen",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"nature\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["竹", "林", "川", "自然"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:shizen"],
+      "feedback": {
+        "wrong": "自然 (しぜん) means \"nature\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D305-shizuka",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"quiet\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["静か", "涼しい", "暑い", "寒い"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:shizuka"],
+      "feedback": {
+        "wrong": "静か (しずか) means \"quiet\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D305-suzushii",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"pleasantly cool\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["静か", "涼しい", "暑い", "寒い"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:suzushii"],
+      "feedback": {
+        "wrong": "涼しい (すずしい) means \"pleasantly cool\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D305-atsui",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"hot (weather)\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["静か", "涼しい", "暑い", "寒い"],
+      "answer": [2],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:atsui"],
+      "feedback": {
+        "wrong": "暑い (あつい) means \"hot (weather)\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D305-samui",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"cold (weather)\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["静か", "涼しい", "暑い", "寒い"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:samui"],
+      "feedback": {
+        "wrong": "寒い (さむい) means \"cold (weather)\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D306-gion",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"Gion\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["祇園", "鳥居", "山道", "頂上"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:gion"],
+      "feedback": {
+        "wrong": "祇園 (ぎおん) means \"Gion\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D306-matcha",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"powdered green tea\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["和菓子", "抹茶", "駅弁", "割り勘"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:matcha"],
+      "feedback": {
+        "wrong": "抹茶 (まっちゃ) means \"powdered green tea\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D306-wagashi",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"Japanese sweets\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["抹茶", "駅弁", "和菓子", "割り勘"],
+      "answer": [2],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:wagashi"],
+      "feedback": {
+        "wrong": "和菓子 (わがし) means \"Japanese sweets\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D306-tatami",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"tatami mat\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["正座", "着物", "舞妓", "畳"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:tatami"],
+      "feedback": {
+        "wrong": "畳 (たたみ) means \"tatami mat\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D306-seiza",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"sitting on the heels\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["正座", "畳", "着物", "舞妓"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:seiza"],
+      "feedback": {
+        "wrong": "正座 (せいざ) means \"sitting on the heels\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D306-kimono",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"kimono\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["畳", "着物", "正座", "舞妓"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:kimono"],
+      "feedback": {
+        "wrong": "着物 (きもの) means \"kimono\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D306-maiko",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"apprentice geisha\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["畳", "正座", "舞妓", "着物"],
+      "answer": [2],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:maiko"],
+      "feedback": {
+        "wrong": "舞妓 (まいこ) means \"apprentice geisha\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D307-ichiba",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"market\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["市場", "買い物", "自宅", "化粧品"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:ichiba"],
+      "feedback": {
+        "wrong": "市場 (いちば) means \"market\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D307-tsukemono",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"pickles\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["豆腐", "漬物", "試食", "味"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:tsukemono"],
+      "feedback": {
+        "wrong": "漬物 (つけもの) means \"pickles\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D307-toufu",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"tofu\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["漬物", "試食", "豆腐", "味"],
+      "answer": [2],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:toufu"],
+      "feedback": {
+        "wrong": "豆腐 (とうふ) means \"tofu\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D307-shishoku",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"free sample\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["漬物", "豆腐", "味", "試食"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:shishoku"],
+      "feedback": {
+        "wrong": "試食 (ししょく) means \"free sample\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D307-aji",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"taste\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["味", "漬物", "豆腐", "試食"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:aji"],
+      "feedback": {
+        "wrong": "味 (あじ) means \"taste\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D307-amai",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"sweet\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["静か", "甘い", "涼しい", "暑い"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:amai"],
+      "feedback": {
+        "wrong": "甘い (あまい) means \"sweet\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D307-oishii",
+      "type": "audio-recognition",
+      "skill": "listen",
+      "prompt": {
+        "tts": "おいしい",
+        "instruction": "Listen, then choose the word you heard."
+      },
+      "options": ["かわいい", "バス", "おいしい", "ビール"],
+      "answer": [2],
+      "distractorRule": "manual",
+      "distractorNote": "Other kana words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:oishii"],
+      "feedback": {
+        "wrong": "You heard おいしい: \"tasty\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D308-kaiseki",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"kaiseki meal\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["懐石", "料理", "個室", "苦手"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:kaiseki"],
+      "feedback": {
+        "wrong": "懐石 (かいせき) means \"kaiseki meal\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D308-ryouri",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"cooking; dish\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["懐石", "料理", "個室", "苦手"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:ryouri"],
+      "feedback": {
+        "wrong": "料理 (りょうり) means \"cooking; dish\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D308-koosu",
+      "type": "audio-recognition",
+      "skill": "listen",
+      "prompt": {
+        "tts": "コース",
+        "instruction": "Listen, then choose the word you heard."
+      },
+      "options": ["アレルギー", "ビール", "コース", "おにぎり"],
+      "answer": [2],
+      "distractorRule": "manual",
+      "distractorNote": "Other kana words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:koosu"],
+      "feedback": {
+        "wrong": "You heard コース: \"set course\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D308-arerugii",
+      "type": "audio-recognition",
+      "skill": "listen",
+      "prompt": {
+        "tts": "アレルギー",
+        "instruction": "Listen, then choose the word you heard."
+      },
+      "options": ["コース", "ビール", "おにぎり", "アレルギー"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Other kana words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:arerugii"],
+      "feedback": {
+        "wrong": "You heard アレルギー: \"allergy\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D308-koshitsu",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"private room\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["個室", "懐石", "料理", "苦手"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:koshitsu"],
+      "feedback": {
+        "wrong": "個室 (こしつ) means \"private room\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D308-nigate",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"not good at; dislike\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["懐石", "苦手", "料理", "個室"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:nigate"],
+      "feedback": {
+        "wrong": "苦手 (にがて) means \"not good at; dislike\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D308-shokuji",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"meal\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["懐石", "料理", "食事", "個室"],
+      "answer": [2],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:shokuji"],
+      "feedback": {
+        "wrong": "食事 (しょくじ) means \"meal\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D309-ryokan",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"ryokan\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["旅館", "布団", "温泉", "浴衣"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:ryokan"],
+      "feedback": {
+        "wrong": "旅館 (りょかん) means \"ryokan\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D309-futon",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"futon\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["旅館", "布団", "温泉", "浴衣"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:futon"],
+      "feedback": {
+        "wrong": "布団 (ふとん) means \"futon\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D309-onsen",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"hot spring\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["旅館", "布団", "温泉", "浴衣"],
+      "answer": [2],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:onsen"],
+      "feedback": {
+        "wrong": "温泉 (おんせん) means \"hot spring\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D309-yukata",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"yukata\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["旅館", "布団", "温泉", "浴衣"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:yukata"],
+      "feedback": {
+        "wrong": "浴衣 (ゆかた) means \"yukata\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D309-yuushoku",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"dinner\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["夕食", "旅館", "布団", "温泉"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:yuushoku"],
+      "feedback": {
+        "wrong": "夕食 (ゆうしょく) means \"dinner\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D309-mongen",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"curfew\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["旅館", "門限", "布団", "温泉"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:mongen"],
+      "feedback": {
+        "wrong": "門限 (もんげん) means \"curfew\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D310-nara",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"Nara\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["奈良", "大仏", "日帰り", "祇園"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:nara"],
+      "feedback": {
+        "wrong": "奈良 (なら) means \"Nara\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D310-shika",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"deer\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["犬", "鹿", "奈良", "大仏"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:shika"],
+      "feedback": {
+        "wrong": "鹿 (しか) means \"deer\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D310-daibutsu",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"great Buddha statue\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["奈良", "日帰り", "大仏", "祇園"],
+      "answer": [2],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:daibutsu"],
+      "feedback": {
+        "wrong": "大仏 (だいぶつ) means \"great Buddha statue\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D310-rekishi",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"history\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["畳", "正座", "着物", "歴史"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:rekishi"],
+      "feedback": {
+        "wrong": "歴史 (れきし) means \"history\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D310-higaeri",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"day trip\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["日帰り", "奈良", "大仏", "祇園"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:higaeri"],
+      "feedback": {
+        "wrong": "日帰り (ひがえり) means \"day trip\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D310-senbei",
+      "type": "audio-recognition",
+      "skill": "listen",
+      "prompt": {
+        "tts": "せんべい",
+        "instruction": "Listen, then choose the word you heard."
+      },
+      "options": ["コース", "せんべい", "アレルギー", "ビール"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Other kana words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:senbei"],
+      "feedback": {
+        "wrong": "You heard せんべい: \"rice cracker\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:G4-05-1",
+      "type": "cloze",
+      "skill": "recall",
+      "prompt": {
+        "text": "あしたは京都へいく＿です。(I intend to go)",
+        "instruction": "Choose the word that fits the gap."
+      },
+      "options": ["つもり", "ほど", "まで"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "ほど (about) and まで (until) do not express intention.",
+      "targets": ["grammar:G4-05"],
+      "feedback": {
+        "wrong": "Dictionary form + つもりです."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:G4-06-1",
+      "type": "cloze",
+      "skill": "recall",
+      "prompt": {
+        "text": "ボタンをおさなければ＿。(I must press the button)",
+        "instruction": "Choose the word that fits the gap."
+      },
+      "options": ["なりません", "いいです", "できません"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "The rest do not complete なければ…",
+      "targets": ["grammar:G4-06"],
+      "feedback": {
+        "wrong": "なければなりません means \"must\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:G4-01-1",
+      "type": "cloze",
+      "skill": "recall",
+      "prompt": {
+        "text": "おてらへいった＿があります。(I have been to a temple)",
+        "instruction": "Choose the word that fits the gap."
+      },
+      "options": ["こと", "もの", "ところ"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "もの and ところ do not mean \"experience\".",
+      "targets": ["grammar:G4-01"],
+      "feedback": {
+        "wrong": "た-form + ことがあります."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:G4-07-1",
+      "type": "cloze",
+      "skill": "recall",
+      "prompt": {
+        "text": "きょうは山にのぼ＿ます。(I can climb today)",
+        "instruction": "Choose the word that fits the gap."
+      },
+      "options": ["れ", "ら", "ろ"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "ら and ろ do not make a potential verb.",
+      "targets": ["grammar:G4-07"],
+      "feedback": {
+        "wrong": "のぼる → のぼれる."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:G4-08-1",
+      "type": "cloze",
+      "skill": "recall",
+      "prompt": {
+        "text": "ここで写真をとる＿ができます。(You can take photos here)",
+        "instruction": "Choose the word that fits the gap."
+      },
+      "options": ["こと", "もの", "ところ"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "もの and ところ do not make \"can\".",
+      "targets": ["grammar:G4-08"],
+      "feedback": {
+        "wrong": "Dictionary form + ことができます."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:G4-10-1",
+      "type": "cloze",
+      "skill": "recall",
+      "prompt": {
+        "text": "まいあさ、はしっ＿います。(I run every morning)",
+        "instruction": "Choose the word that fits the gap."
+      },
+      "options": ["て", "た", "に"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "た and に cannot join with います.",
+      "targets": ["grammar:G4-10"],
+      "feedback": {
+        "wrong": "て-form + います."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:G4-12-1",
+      "type": "cloze",
+      "skill": "recall",
+      "prompt": {
+        "text": "あした、でかけ＿とおもいます。(I think I will go out)",
+        "instruction": "Choose the word that fits the gap."
+      },
+      "options": ["よう", "ない", "て"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "ない and て do not form the volitional.",
+      "targets": ["grammar:G4-12"],
+      "feedback": {
+        "wrong": "Group 2 verb stem + よう."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:G4-02-1",
+      "type": "cloze",
+      "skill": "recall",
+      "prompt": {
+        "text": "川をあるいた＿、写真をとったりします。(walk along the river, take photos)",
+        "instruction": "Choose the word that fits the gap."
+      },
+      "options": ["り", "て", "ら"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "て and ら do not make the list form.",
+      "targets": ["grammar:G4-02"],
+      "feedback": {
+        "wrong": "た-form + り."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:G4-13-1",
+      "type": "cloze",
+      "skill": "recall",
+      "prompt": {
+        "text": "雨がふっ＿、いきません。(If it rains, I will not go)",
+        "instruction": "Choose the word that fits the gap."
+      },
+      "options": ["たら", "から", "のに"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "から means \"because\" and のに means \"although\", which change the meaning.",
+      "targets": ["grammar:G4-13"],
+      "feedback": {
+        "wrong": "た-form + ら means \"if\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:G4-11-1",
+      "type": "cloze",
+      "skill": "recall",
+      "prompt": {
+        "text": "ともだちが写真をとって＿ました。(A friend took a photo for me)",
+        "instruction": "Choose the word that fits the gap."
+      },
+      "options": ["くれ", "あげ", "もらい"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "あげ and もらい do not fit ともだちが…",
+      "targets": ["grammar:G4-11"],
+      "feedback": {
+        "wrong": "ともだちが + てくれる."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:G4-30-1",
+      "type": "cloze",
+      "skill": "recall",
+      "prompt": {
+        "text": "わたしはともだちにおかしを＿ました。(I gave my friend sweets)",
+        "instruction": "Choose the word that fits the gap."
+      },
+      "options": ["あげ", "くれ", "もらい"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "くれ means someone gave to me; もらい means I received.",
+      "targets": ["grammar:G4-30"],
+      "feedback": {
+        "wrong": "I give: あげる."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:G4-28-1",
+      "type": "cloze",
+      "skill": "recall",
+      "prompt": {
+        "text": "抹茶と和菓子が＿。(We have matcha and sweets)",
+        "instruction": "Choose the word that fits the gap."
+      },
+      "options": ["ございます", "あります", "います"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "あります is plain polite; います is for living things.",
+      "targets": ["grammar:G4-28"],
+      "feedback": {
+        "wrong": "Staff say ございます."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:G4-14-1",
+      "type": "cloze",
+      "skill": "recall",
+      "prompt": {
+        "text": "おいし＿ですね。(It looks tasty)",
+        "instruction": "Choose the word that fits the gap."
+      },
+      "options": ["そう", "くて", "さ"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "くて and さ do not make \"looks\".",
+      "targets": ["grammar:G4-14"],
+      "feedback": {
+        "wrong": "Stem + そう."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:G4-15-1",
+      "type": "cloze",
+      "skill": "recall",
+      "prompt": {
+        "text": "この味はからく＿ぎます。(It is too spicy)",
+        "instruction": "Choose the word that fits the gap."
+      },
+      "options": ["す", "な", "こ"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "な and こ do not make すぎる.",
+      "targets": ["grammar:G4-15"],
+      "feedback": {
+        "wrong": "Stem + すぎる."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:G4-16-1",
+      "type": "cloze",
+      "skill": "recall",
+      "prompt": {
+        "text": "せんせいにほめ＿ました。(I was praised by the teacher)",
+        "instruction": "Choose the word that fits the gap."
+      },
+      "options": ["られ", "させ", "たい"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "させ is causative; たい is \"want\".",
+      "targets": ["grammar:G4-16"],
+      "feedback": {
+        "wrong": "Group 2 verb stem + られる."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:G4-17-1",
+      "type": "cloze",
+      "skill": "recall",
+      "prompt": {
+        "text": "こどもに野菜をたべ＿ます。(I make the child eat vegetables)",
+        "instruction": "Choose the word that fits the gap."
+      },
+      "options": ["させ", "られ", "たい"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "られ is passive; たい is \"want\".",
+      "targets": ["grammar:G4-17"],
+      "feedback": {
+        "wrong": "Group 2 verb stem + させる."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:G4-18-1",
+      "type": "cloze",
+      "skill": "recall",
+      "prompt": {
+        "text": "この漬物をたべ＿みます。(I will try these pickles)",
+        "instruction": "Choose the word that fits the gap."
+      },
+      "options": ["て", "た", "に"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "た and に cannot join with みます here.",
+      "targets": ["grammar:G4-18"],
+      "feedback": {
+        "wrong": "て-form + みる."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:G4-19-1",
+      "type": "cloze",
+      "skill": "recall",
+      "prompt": {
+        "text": "わすれない＿、メモをかきます。(so that I do not forget)",
+        "instruction": "Choose the word that fits the gap."
+      },
+      "options": ["ように", "ために", "ので"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "ために does not follow ない for hoped-for results; ので means \"because\".",
+      "targets": ["grammar:G4-19"],
+      "feedback": {
+        "wrong": "ない-form + ように."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:G4-09-1",
+      "type": "cloze",
+      "skill": "recall",
+      "prompt": {
+        "text": "まいにちあるく＿にしました。(I decided to walk every day)",
+        "instruction": "Choose the word that fits the gap."
+      },
+      "options": ["こと", "ため", "もの"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "ため and もの do not make \"decide\".",
+      "targets": ["grammar:G4-09"],
+      "feedback": {
+        "wrong": "Dictionary form + ことにする."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:G4-29-1",
+      "type": "cloze",
+      "skill": "recall",
+      "prompt": {
+        "text": "＿へやは二階です。(Your room is on the second floor)",
+        "instruction": "Choose the word that fits the gap."
+      },
+      "options": ["お", "ご", "に"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "ご is used with ご予約, not with へや.",
+      "targets": ["grammar:G4-29"],
+      "feedback": {
+        "wrong": "お + native word."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:G4-20-1",
+      "type": "cloze",
+      "skill": "recall",
+      "prompt": {
+        "text": "さむく＿、さんぽにいきます。(Even if it is cold, I will go for a walk)",
+        "instruction": "Choose the word that fits the gap."
+      },
+      "options": ["ても", "ので", "のに"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "ので and のに cannot follow さむく.",
+      "targets": ["grammar:G4-20"],
+      "feedback": {
+        "wrong": "て-form + も."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:G4-21-1",
+      "type": "cloze",
+      "skill": "recall",
+      "prompt": {
+        "text": "あしたは雨か＿しれません。(It might rain tomorrow)",
+        "instruction": "Choose the word that fits the gap."
+      },
+      "options": ["も", "は", "が"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "は and が do not form かもしれません.",
+      "targets": ["grammar:G4-21"],
+      "feedback": {
+        "wrong": "か + も + しれません."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D301-sit1",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "You want a window seat in a reserved car. What do you say?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["窓側！", "窓側の指定席をお願いします。"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:madogawa"],
+      "feedback": {
+        "wrong": "A shouted word is not a polite request."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D301-sit2",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "The clerk confirms the train and time. You want the ticket. What do you say?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["はい、お願いします。", "いいえ、大丈夫です。"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:yotei"],
+      "feedback": {
+        "wrong": "You turn down the ticket you came to buy."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D301-lst1",
+      "type": "audio-recognition",
+      "skill": "listen",
+      "prompt": {
+        "tts": "しんかんせんはおくれています。",
+        "instruction": "Listen, then choose the line you heard."
+      },
+      "options": [
+        "新幹線は遅れています。",
+        "窓側の席です。",
+        "いらっしゃいませ。どちらの席ですか。",
+        "京都までですね。新幹線は八時の予定です。"
+      ],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other lines spoken in this same scene.",
+      "targets": ["vocab:shinkansen"],
+      "feedback": {
+        "wrong": "You heard: 新幹線は遅れています。 (The bullet train is delayed.)"
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D302-sit1",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "You want to know if this bus goes to Kyoto Station. What do you say?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["京都駅！", "このバスは京都駅へいきますか。"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:basu"],
+      "feedback": {
+        "wrong": "A place name alone does not ask a question."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D302-sit2",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "The driver says the fare. You understand. What do you say?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["はい、わかりました。", "わからない。"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:unchin"],
+      "feedback": {
+        "wrong": "That is rude to the driver."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D303-sit1",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "A hiker asks if you have been here before. You have. What do you say?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["うん、はじめて。", "いいえ、前にきたことがあります。"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:yamamichi"],
+      "feedback": {
+        "wrong": "Plain \"うん\" is too casual for a stranger, and it is also untrue."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D303-sit2",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "A hiker asks if you can walk to the summit. You can. What do you say?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["はい、歩けます。ゆっくり休みます。", "むり！"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:aruku"],
+      "feedback": {
+        "wrong": "A blunt \"no way\" is rude."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D303-lst1",
+      "type": "audio-recognition",
+      "skill": "listen",
+      "prompt": {
+        "tts": "ちょうじょうまでやまみちです。",
+        "instruction": "Listen, then choose the line you heard."
+      },
+      "options": [
+        "頂上まで山道です。",
+        "ゆっくり休んでください。",
+        "こんにちは。山道ははじめてですか。",
+        "頂上まで山道です。歩けますか。"
+      ],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other lines spoken in this same scene.",
+      "targets": ["vocab:torii"],
+      "feedback": {
+        "wrong": "You heard: 頂上まで山道です。 (The way to the summit is a mountain path.)"
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D304-sit1",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "A guide asks which season you like. You like autumn. What do you say?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["すきじゃない。", "秋がすきです。あしたもここにこようとおもいます。"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:kisetsu"],
+      "feedback": {
+        "wrong": "Plain speech is too casual for the guide."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D304-lst1",
+      "type": "audio-recognition",
+      "skill": "listen",
+      "prompt": {
+        "tts": "はるはさくら、あきはもみじがきれいです。",
+        "instruction": "Listen, then choose the line you heard."
+      },
+      "options": [
+        "春は桜、秋はもみじがきれいです。",
+        "まいとし、おおぜいのひとがきています。",
+        "いい景色ですね。",
+        "春は桜、秋はもみじがきれいです。どの季節がすきですか。"
+      ],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other lines spoken in this same scene.",
+      "targets": ["vocab:keshiki"],
+      "feedback": {
+        "wrong": "You heard: 春は桜、秋はもみじがきれいです。 (Spring has cherry blossoms; autumn has maple leaves.)"
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D305-sit1",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "A stranger says the grove is quiet. You agree. What do you say?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["ふつう。", "はい、とても静かです。"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:shizuka"],
+      "feedback": {
+        "wrong": "That is a flat answer."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D305-lst1",
+      "type": "audio-recognition",
+      "skill": "listen",
+      "prompt": {
+        "tts": "きょうはすずしいですね。",
+        "instruction": "Listen, then choose the line you heard."
+      },
+      "options": [
+        "きょうは涼しいですね。",
+        "雨がふったら、バスでかえってください。",
+        "この竹の林は静かですね。",
+        "川をあるいたり、お茶をのんだりしてください。"
+      ],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other lines spoken in this same scene.",
+      "targets": ["vocab:take"],
+      "feedback": {
+        "wrong": "You heard: きょうは涼しいですね。 (It is cool today.)"
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D306-sit1",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "The host offers matcha and sweets. What do you say?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["はやくちょうだい。", "ありがとうございます。いただきます。"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:matcha"],
+      "feedback": {
+        "wrong": "Demanding it that way is rude."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D306-sit2",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "The host says you need not sit on your heels. What do you say?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["ありがとうございます。たすかります。", "いや！"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:seiza"],
+      "feedback": {
+        "wrong": "A blunt refusal is rude."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D306-lst1",
+      "type": "audio-recognition",
+      "skill": "listen",
+      "prompt": {
+        "tts": "まっちゃとわがしがございます。",
+        "instruction": "Listen, then choose the line you heard."
+      },
+      "options": [
+        "抹茶と和菓子がございます。",
+        "ごゆっくりどうぞ。",
+        "いらっしゃいませ。抹茶と和菓子がございます。",
+        "正座でなくても大丈夫ですよ。"
+      ],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other lines spoken in this same scene.",
+      "targets": ["vocab:gion"],
+      "feedback": {
+        "wrong": "You heard: 抹茶と和菓子がございます。 (We have matcha and Japanese sweets.)"
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D307-sit1",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "A seller offers a sample. You want to try it. What do you say?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["いらない。", "はい、いただきます。おいしそうですね。"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:shishoku"],
+      "feedback": {
+        "wrong": "That is a blunt refusal to a seller."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D307-sit2",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "You liked the pickles and want to buy them. What do you say?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["じゃあ、これをください。", "いらない。"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:tsukemono"],
+      "feedback": {
+        "wrong": "You tried it; saying you do not want it that bluntly is rude."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D308-sit1",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "The host asks if you have a reservation. You do. What do you say?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["ないよ。", "はい、予約しています。個室をお願いします。"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:kaiseki"],
+      "feedback": {
+        "wrong": "That denies the reservation and is too casual."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D308-sit2",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "The host asks about allergies and dislikes. You dislike fish. What do you say?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["アレルギーはありませんが、魚が苦手です。", "ない。"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:nigate"],
+      "feedback": {
+        "wrong": "A one-word plain answer is too casual."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D309-sit1",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "The staff ask for your name for the reservation. What do you say?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["ブラウン！", "予約したブラウンです。お願いします。"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:ryokan"],
+      "feedback": {
+        "wrong": "Shouting only your name is rude."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D309-sit2",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "The staff tell you dinner and curfew times. What do you say?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["はい、わかりました。浴衣をきてもいいですか。", "わかった。"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:mongen"],
+      "feedback": {
+        "wrong": "Plain speech is too casual here."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D309-lst1",
+      "type": "audio-recognition",
+      "skill": "listen",
+      "prompt": {
+        "tts": "ゆうしょくはろくじです。",
+        "instruction": "Listen, then choose the line you heard."
+      },
+      "options": [
+        "夕食は六時です。",
+        "門限は十一時です。",
+        "いらっしゃいませ。ご予約のお名前をお願いします。",
+        "夕食は六時です。門限は十一時ですので、おぼえておいてください。"
+      ],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other lines spoken in this same scene.",
+      "targets": ["vocab:ryokan"],
+      "feedback": {
+        "wrong": "You heard: 夕食は六時です。 (Dinner is at six.)"
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D310-sit1",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "A seller asks if you want deer crackers. You do. What do you say?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["よこせ！", "はい、ください。"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:senbei"],
+      "feedback": {
+        "wrong": "That is a very rude command."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:D310-sit2",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "The seller warns you to be careful. What do you say?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["わかりました。気をつけます。", "へいき！"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:shika"],
+      "feedback": {
+        "wrong": "Brushing off a safety tip is rude."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-04eac",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "京",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["capital", "interval; between", "fish", "car; vehicle"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:京"],
+      "feedback": {
+        "wrong": "京 means \"capital\". Readings: キョウ、ケイ."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-090fd",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "都",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["light", "metropolis; capital", "buy", "front; before"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:都"],
+      "feedback": {
+        "wrong": "都 means \"metropolis; capital\". Readings: ト、ツ、みやこ."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-09053",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "道",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["station", "spring (water)", "name", "road; way"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:道"],
+      "feedback": {
+        "wrong": "道 means \"road; way\". Readings: ドウ、みち."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-06b69",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "歩",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["six", "walk", "three", "outside"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:歩"],
+      "feedback": {
+        "wrong": "歩 means \"walk\". Readings: ホ、ある、あゆ."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-04f11",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "休",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["one", "rest", "see", "eat; food"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:休"],
+      "feedback": {
+        "wrong": "休 means \"rest\". Readings: キュウ、やす."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-09858",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "願",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["wish; request", "station", "spring (water)", "name"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:願"],
+      "feedback": {
+        "wrong": "願 means \"wish; request\". Readings: ガン、ねが."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-06625",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "春",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["front; before", "spring", "garden; park", "god"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:春"],
+      "feedback": {
+        "wrong": "春 means \"spring\". Readings: シュン、はる."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-0590f",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "夏",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["book; origin", "right", "so; -ly", "summer"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:夏"],
+      "feedback": {
+        "wrong": "夏 means \"summer\". Readings: カ、なつ."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-079cb",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "秋",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["four", "night", "good", "autumn"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:秋"],
+      "feedback": {
+        "wrong": "秋 means \"autumn\". Readings: シュウ、あき."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-051ac",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "冬",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["winter", "tea", "descend; fall", "cold"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:冬"],
+      "feedback": {
+        "wrong": "冬 means \"winter\". Readings: トウ、ふゆ."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-07af9",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "竹",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["two", "bamboo", "large building; hall", "below; down"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:竹"],
+      "feedback": {
+        "wrong": "竹 means \"bamboo\". Readings: チク、たけ."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-06797",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "林",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["quiet", "fee; materials", "mountain", "grove; woods"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:林"],
+      "feedback": {
+        "wrong": "林 means \"grove; woods\". Readings: リン、はやし."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-05ddd",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "川",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["inside; middle", "river", "water", "capital"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:川"],
+      "feedback": {
+        "wrong": "川 means \"river\". Readings: セン、かわ."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-081ea",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "自",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["yen; circle", "enter", "self", "inside"],
+      "answer": [2],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:自"],
+      "feedback": {
+        "wrong": "自 means \"self\". Readings: ジ、シ、みずか."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-07136",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "然",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["fee; materials", "mountain", "so; -ly", "electricity"],
+      "answer": [2],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:然"],
+      "feedback": {
+        "wrong": "然 means \"so; -ly\". Readings: ゼン、ネン."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-09759",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "静",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["four", "quiet", "night", "good"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:静"],
+      "feedback": {
+        "wrong": "静 means \"quiet\". Readings: セイ、ジョウ、しず."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-06691",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "暑",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["inside; middle", "hot (weather)", "water", "capital"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:暑"],
+      "feedback": {
+        "wrong": "暑 means \"hot (weather)\". Readings: ショ、あつ."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-05bd2",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "寒",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["promise; approximately", "travel", "cold (weather)", "above; up"],
+      "answer": [2],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:寒"],
+      "feedback": {
+        "wrong": "寒 means \"cold (weather)\". Readings: カン、さむ."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-0548c",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "和",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["harmony; Japanese style", "go", "child", "bamboo"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:和"],
+      "feedback": {
+        "wrong": "和 means \"harmony; Japanese style\". Readings: ワ、オ、やわ、なご."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-05b50",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "子",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["child", "wait", "spirit; air", "country"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:子"],
+      "feedback": {
+        "wrong": "子 means \"child\". Readings: シ、ス、こ."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-07740",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "着",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["wear; arrive", "turn; roll", "west", "five"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:着"],
+      "feedback": {
+        "wrong": "着 means \"wear; arrive\". Readings: チャク、ジャク、き、つ."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-07269",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "物",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["interval; between", "thing", "fish", "car; vehicle"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:物"],
+      "feedback": {
+        "wrong": "物 means \"thing\". Readings: ブツ、モツ、もの."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-05e02",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "市",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["reason; logic", "vegetable", "city; market", "field"],
+      "answer": [2],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:市"],
+      "feedback": {
+        "wrong": "市 means \"city; market\". Readings: シ、いち."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-05473",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "味",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["good", "sea", "south", "taste"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:味"],
+      "feedback": {
+        "wrong": "味 means \"taste\". Readings: ミ、あじ."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-07518",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "甘",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["sweet", "eat; food", "road; way", "yen; circle"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:甘"],
+      "feedback": {
+        "wrong": "甘 means \"sweet\". Readings: カン、あま."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-06599",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "料",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["part; section", "fee; materials", "hot (weather)", "red"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:料"],
+      "feedback": {
+        "wrong": "料 means \"fee; materials\". Readings: リョウ."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-07406",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "理",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["earth; soil", "autumn", "reason; logic", "exit; go out"],
+      "answer": [2],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:理"],
+      "feedback": {
+        "wrong": "理 means \"reason; logic\". Readings: リ."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-04e8b",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "事",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["three", "outside", "plan; idea", "matter"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:事"],
+      "feedback": {
+        "wrong": "事 means \"matter\". Readings: ジ、こと."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-065c5",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "旅",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["mouth; opening", "travel", "nine", "old"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:旅"],
+      "feedback": {
+        "wrong": "旅 means \"travel\". Readings: リョ、たび."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-09928",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "館",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["large building; hall", "rest", "turn; roll", "west"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:館"],
+      "feedback": {
+        "wrong": "館 means \"large building; hall\". Readings: カン."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-06e29",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "温",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["harbour", "warm", "place", "company; shrine"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:温"],
+      "feedback": {
+        "wrong": "温 means \"warm\". Readings: オン、あたた."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-06cc9",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "泉",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["place", "spring (water)", "company; shrine", "six"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:泉"],
+      "feedback": {
+        "wrong": "泉 means \"spring (water)\". Readings: セン、いずみ."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-05e03",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "布",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["fish", "car; vehicle", "cheap; safe", "cloth"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:布"],
+      "feedback": {
+        "wrong": "布 means \"cloth\". Readings: フ、ぬの."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-04e57",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "乗",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["station", "spring (water)", "name", "ride"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:乗"],
+      "feedback": {
+        "wrong": "乗 means \"ride\". Readings: ジョウ、の."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-0964d",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "降",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["yen; circle", "descend; fall", "enter", "inside"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:降"],
+      "feedback": {
+        "wrong": "降 means \"descend; fall\". Readings: コウ、お、ふ."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-0904b",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "運",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["three", "outside", "plan; idea", "carry; luck"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:運"],
+      "feedback": {
+        "wrong": "運 means \"carry; luck\". Readings: ウン、はこ."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-08ee2",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "転",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["water", "capital", "turn; roll", "matter"],
+      "answer": [2],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:転"],
+      "feedback": {
+        "wrong": "転 means \"turn; roll\". Readings: テン、ころ."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-05b9a",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "定",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["three", "outside", "decide; fixed", "plan; idea"],
+      "answer": [2],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:定"],
+      "feedback": {
+        "wrong": "定 means \"decide; fixed\". Readings: テイ、ジョウ、さだ."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-09e7f",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "鹿",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["three", "outside", "plan; idea", "deer"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:鹿"],
+      "feedback": {
+        "wrong": "鹿 means \"deer\". Readings: ロク、しか、か."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-05948",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "奈",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["Nara (used in names)", "inside; middle", "water", "capital"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:奈"],
+      "feedback": {
+        "wrong": "奈 means \"Nara (used in names)\". Readings: ナ."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-0826f",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "良",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["reason; logic", "vegetable", "field", "good"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:良"],
+      "feedback": {
+        "wrong": "良 means \"good\". Readings: リョウ、よ."
+      },
+      "reviewStatus": "unreviewed"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "1.0.0",
+  "note": "Deliberate, recorded deviations from the handoff curriculum. The linter accepts these and nothing else.",
+  "grammarFirstScene": {
+    "G4-01": {
+      "to": "D303",
+      "reason": "Chapter 2 is N5-level and already full; the pattern is first needed on the Fushimi Inari path."
+    },
+    "G4-02": { "to": "D305", "reason": "Same: first needed in Arashiyama, so it is taught there rather than in D213." },
+    "G4-28": {
+      "to": "D306",
+      "reason": "Keigo is first heard at the Gion tea house; the Chapter 3 spec lists it under D306 as well as D308."
+    }
+  }
+}

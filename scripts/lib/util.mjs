@@ -68,6 +68,9 @@ export async function loadContent(root = 'content') {
     images: await readJson(join(root, 'images', 'image-manifest.json'), { schemaVersion: '1.0.0', images: [] }),
     remap: await readJson(join(root, 'remap.json'), { schemaVersion: '1.0.0', remap: {} }),
     registry: await readJson(join(root, 'id-registry.json'), { schemaVersion: '1.0.0', ids: [] }),
-    reference: await readJson(join(root, 'reference', 'curriculum.json')),
+    reference: {
+      ...(await readJson(join(root, 'reference', 'curriculum.json'))),
+      amendments: await readJson(join(root, 'reference', 'amendments.json')).catch(() => ({})),
+    },
   };
 }
