@@ -5,12 +5,13 @@ export const META = {
   level: 'N5',
   packId: 'ch02-tokyo',
   version: '0.1.0',
-  title: 'Chapter 2: Discovering Tokyo (D201 to D210)',
+  title: 'Chapter 2: Discovering Tokyo (D201 to D218)',
 };
 const ADJ_I = { pos: ['adjective-i'] };
 const ADJ_NA = { pos: ['adjective-na'] };
 
 import { VOCAB2, SENT2, GRAMMAR2 } from './ch02b-data.mjs';
+import { VOCAB3 } from './ch02c-data.mjs';
 
 const VOCAB1 = {
   D201: [
@@ -253,6 +254,6 @@ const GRAMMAR1 = {
   ],
 };
 
-export const VOCAB = { ...VOCAB1, ...VOCAB2 };
+export const VOCAB = { ...VOCAB1, ...VOCAB2, ...VOCAB3 };
 export const SENT = { ...SENT1, ...SENT2 };
 export const GRAMMAR = { ...GRAMMAR1, ...GRAMMAR2 };

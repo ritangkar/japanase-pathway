@@ -112,6 +112,62 @@
       "alt": "A market stall with fish on ice, sushi and rolled omelette on skewers.",
       "source": "original",
       "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:d211-ginza",
+      "file": "images/d211-ginza.svg",
+      "alt": "A department store gift counter in Ginza with wrapped boxes and a wrapping service sign.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:d212-ueno",
+      "file": "images/d212-ueno.svg",
+      "alt": "A museum ticket window beside a park, with a sign showing adult and student prices and a no-photo symbol.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:d213-skytree",
+      "file": "images/d213-skytree.svg",
+      "alt": "An observation deck window looking over a city under a clear sky.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:d214-tower",
+      "file": "images/d214-tower.svg",
+      "alt": "A red tower lit at night with an entrance sign.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:d215-odaiba",
+      "file": "images/d215-odaiba.svg",
+      "alt": "A monorail crossing a bridge over the bay.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:d216-yamanote",
+      "file": "images/d216-yamanote.svg",
+      "alt": "A station platform board showing outer-loop and inner-loop trains and last and first train times.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:d217-izakaya",
+      "file": "images/d217-izakaya.svg",
+      "alt": "A small izakaya counter with beer glasses, skewers and a menu board.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:d218-cafe",
+      "file": "images/d218-cafe.svg",
+      "alt": "A cafe table with two cups and a poster for a film.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
     }
   ]
 }

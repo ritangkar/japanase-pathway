@@ -1,5 +1,6 @@
 // Scene data for Chapter 2 (D201 to D203). Format as in ch01-scenes.mjs.
 import { SCENES2 } from './ch02b-scenes.mjs';
+import { SCENES3 } from './ch02c-scenes.mjs';
 
 const SCENES1 = {
   D201: {
@@ -176,4 +177,4 @@ const SCENES1 = {
   },
 };
 
-export const SCENES = { ...SCENES1, ...SCENES2 };
+export const SCENES = { ...SCENES1, ...SCENES2, ...SCENES3 };
