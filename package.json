@@ -28,6 +28,7 @@
   "homepage": "https://github.com/ritangkar/japanase-pathway#readme",
   "dependencies": {
     "@preact/signals": "^2.11.4",
+    "idb": "^8.0.4",
     "preact": "^11.3.0"
   },
   "devDependencies": {
@@ -38,6 +39,8 @@
     "@preact/preset-vite": "^2.10.6",
     "eslint": "^10.16.0",
     "eslint-config-prettier": "^10.1.9",
+    "fake-indexeddb": "^6.2.9",
+    "fast-check": "^4.11.0",
     "globals": "^17.15.0",
     "jsdom": "^31.0.1",
     "prettier": "^3.10.2",

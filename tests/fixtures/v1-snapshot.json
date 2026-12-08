@@ -1,0 +1,45 @@
+{
+  "profile": [
+    {
+      "id": "me",
+      "name": "Fixture",
+      "timeBudgetMin": 60,
+      "goalDates": { "N3": "2027-07", "N2": "2027-12" },
+      "preferences": {}
+    }
+  ],
+  "settings": [{ "key": "theme", "value": "dark" }],
+  "items": [
+    {
+      "itemId": "vocab:mizu",
+      "skill": "recognise",
+      "state": "review",
+      "stability": 3.2,
+      "difficulty": 4.1,
+      "due": 1800000000000,
+      "lastReview": 1700000000000,
+      "reps": 3,
+      "lapses": 0
+    }
+  ],
+  "reviews": [
+    {
+      "id": 1,
+      "itemId": "vocab:mizu",
+      "skill": "recognise",
+      "ts": 1700000000000,
+      "rating": 3,
+      "ms": 800,
+      "scaffolds": 0,
+      "peeks": 0
+    }
+  ],
+  "mastery": [{ "id": "item:vocab:mizu", "type": "item", "score": 0.5, "state": "learning" }],
+  "progress": [
+    { "destinationId": "D101", "state": "unlocked", "mastered": false, "attempts": 1, "bestSceneScore": 70 }
+  ],
+  "sessions": [],
+  "achievements": [],
+  "journal": [{ "id": 1, "ts": 1700000000000, "kind": "entry", "text": "Landed." }],
+  "notes": []
+}
