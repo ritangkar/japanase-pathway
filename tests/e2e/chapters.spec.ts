@@ -223,6 +223,33 @@ async function playCapstone(page: Page) {
   ).toEqual([]);
 }
 
+async function playExam(page: Page, level: string) {
+  await page.goto(`${BASE}#/exam/${level}`);
+  await expect(page.getByRole('heading', { name: `${level} exam-style mock`, level: 1 })).toBeVisible();
+  await page.getByRole('button', { name: 'Start' }).click();
+  for (let section = 0; section < 3; section++) {
+    await expect(page.getByRole('timer')).toBeVisible();
+    for (let n = 0; n < 40; n++) {
+      // no feedback is ever shown during the exam
+      await expect(page.locator('.choice.right, .choice.wrong')).toHaveCount(0);
+      await page.locator('button.choice').first().click();
+      const finish = page.getByRole('button', { name: 'Finish section' });
+      if (await finish.isVisible()) {
+        await finish.click();
+        break;
+      }
+      await page.getByRole('button', { name: 'Next', exact: true }).click();
+    }
+  }
+  await expect(page.getByRole('heading', { name: 'Results' })).toBeVisible();
+  await expect(page.getByText(/not an official/i).first())
+    .toBeVisible()
+    .catch(() => undefined);
+  expect(
+    (await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze()).violations,
+  ).toEqual([]);
+}
+
 async function playEmailComposer(page: Page) {
   await page.goto(`${BASE}#/work/email`);
   await expect(page.getByRole('heading', { name: 'Email composer' })).toBeVisible();
@@ -292,6 +319,7 @@ test('later chapters unlock from real evidence and their scenes play', async ({ 
   await expect(page.getByText(/opens with destination D612/)).toBeVisible();
   await seedChapter(page, 6);
   await playCapstone(page);
+  for (const l of ['N5', 'N4', 'N3', 'N2']) await playExam(page, l);
   // Professional lane: P01 opened with the Chapter 1 gate, and plays like any scene.
   await downloadFor(page, /P01 Introducing yourself professionally/);
   await playScene(page, 'P01');

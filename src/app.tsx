@@ -6,6 +6,7 @@ import { Onboarding } from './ui/screens/Onboarding';
 import { Today } from './ui/screens/Today';
 import { Announcements } from './ui/screens/Announcements';
 import { Capstone } from './ui/screens/Capstone';
+import { Exam, ExamHub } from './ui/screens/Exam';
 import { Email } from './ui/screens/Email';
 import { Journey } from './ui/screens/Journey';
 import { Scene } from './ui/screens/Scene';
@@ -54,8 +55,8 @@ function Screen() {
   if (path === '/') return <Today />;
   if (path === '/onboarding') return <Onboarding />;
   if (a === 'journey') return <Journey />;
-  if (a === 'scene' && b) return <Scene id={b} />;
-  if (a === 'gate' && b) return <Gate gateId={b} />;
+  if (a === 'scene' && b) return <Scene key={b} id={b} />;
+  if (a === 'gate' && b) return <Gate key={b} gateId={b} />;
   if (a === 'review') return b === 'session' ? <ReviewSession /> : <ReviewHub />;
   if (a === 'kana') {
     if (b === 'moras') return <MoraTrainer />;
@@ -72,6 +73,7 @@ function Screen() {
   if (a === 'lab' && b === 'announcements') return <Announcements />;
   if (a === 'lab') return <ListeningLab />;
   if (a === 'mock') return <Mock />;
+  if (a === 'exam') return b ? <Exam key={b} level={b} /> : <ExamHub />;
   if (a === 'grammar') return <GrammarLibrary {...(b ? { id: b } : {})} />;
   if (a === 'more') {
     if (b === 'settings') return <Settings />;

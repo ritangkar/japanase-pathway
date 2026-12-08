@@ -56,8 +56,8 @@ Last updated: Chapter 2 slice (D201 to D203).
 
 Be clear about the size of the gap: the app is a working, tested framework with one real chapter. Not built or not authored:
 
-- **Content**: Depth at N3 and N2: vocabulary is 81 N3 and 73 N2 words against targets of 3,000 to 3,800 and 5,500 to 7,500; the N5/N4/N3/N2 mock tests, the announcement simulator, the email composer, and depth in the professional lane (one short scene per module). Without them the app cannot take a learner to any JLPT level; the JLPT screen says so.
-- **Features**: memories (photo/audio) in the journal, official-format mock exams for N5 to N2 (the practice mock is a small original sample), speaking exercises with recording in scenes (the recorder and mora trainer exist), sound effects, File System Access auto-save, Noto Sans JP font subsetting (system Japanese font stack is used), the sound-check demo beyond a single phrase.
+- **Content**: Depth at N3 and N2: vocabulary is 81 N3 and 73 N2 words against targets of 3,000 to 3,800 and 5,500 to 7,500; and depth in the professional lane (one short scene per module). Without them the app cannot take a learner to any JLPT level; the JLPT screen says so.
+- **Features**: memories (photo/audio) in the journal, a mock that matches the real exam's question types, scaled scoring and official timing (the exam-style mocks below are built from this app's own items), speaking exercises with recording in scenes (the recorder and mora trainer exist), sound effects, File System Access auto-save, Noto Sans JP font subsetting (system Japanese font stack is used), the sound-check demo beyond a single phrase.
 - **Verification**: nothing has run on a real iPhone or Android device (see `DEVICE-CHECKLIST.md`); GitHub Pages deployment has not run; importers have only seen fixtures.
 
 ## Content coverage
@@ -75,6 +75,10 @@ Opens after the Chapter 1 gate. Eight short public-address announcements (platfo
 ## Capstone (`#/capstone`, Journey, above Professional Japanese)
 
 Opens with destination D612. Twelve unaided conversations reused from the existing scenes (D105, D203, D205, D217, D307, D404, D504, D507, D508, D603, D604, D611: transport, food, shopping, health, phone, emergency, work, social; every chapter is covered, unevenly: one from Chapters 1, 3 and 4, three from each of 2, 5 and 6). No English lines, readings or feedback during a conversation; one try per reply (a wrong reply is counted and the conversation continues along the right path). Pass: at least 70% of replies right and at most 2 serious mistakes; the best result is stored and shown. Needs all six chapters downloaded. Limits: these are the same dialogues the learner has already played, so it tests recall and recognition of them, not fresh conversation; it is not a new 12-scenario set; the blueprint's “final gate” (N2-style mock at 70% plus capstone) is not wired to anything, so passing the capstone unlocks nothing and there is no Free Roam. It uses the device voice for audio and the Japanese is unreviewed.
+
+## Exam-style mocks (`#/exam`, Progress)
+
+One mock per level, N5 to N2. Three timed sections as in the JLPT: vocabulary and kanji (up to 20 questions, 40 s each), grammar and reading (15, 60 s each) and listening (10, 60 s each). No feedback while taking it, no returning to an earlier section, a section ends by itself when time runs out, and the result lists every mistake with the right answer. Built only from multiple-choice exercises of that level in downloaded chapters (S0 counts with N5); it refuses to start if a section has fewer than five questions. Limits: it is not an official test; question types are limited to this app's exercise types, there are no long reading passages and listening is the device voice (replayable); times are a pace I chose, not the official limits; there is no scaled score and no pass/fail claim; the pool is small at N3 and N2 so questions repeat across attempts. The last percentage per level is kept. The browser test completes all four levels (N5, N4, N3, N2) with seeded progress.
 
 ## Browser verification of later chapters
 

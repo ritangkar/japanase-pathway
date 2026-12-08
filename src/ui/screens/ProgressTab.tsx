@@ -83,6 +83,9 @@ export function ProgressTab() {
           </p>
           <a class="btn secondary" href="#/mock">
             Start a practice mock
+          </a>{' '}
+          <a class="btn secondary" href="#/exam">
+            Exam-style mock (N5 to N2)
           </a>
         </Card>
         <Card>
