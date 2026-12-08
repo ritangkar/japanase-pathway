@@ -189,7 +189,17 @@
         "ex:G5-04-1",
         "ex:G5-07-1",
         "ex:G5-26-1",
-        "ex:D101-sit1"
+        "ex:D101-sit1",
+        "ex:kanji-0624b",
+        "ex:kanji-053e3",
+        "ex:kanji-051fa",
+        "ex:kanji-05165",
+        "ex:kanji-05185",
+        "ex:kanji-06240",
+        "ex:kanji-07a7a",
+        "ex:kanji-06e2f",
+        "ex:kanji-06d17",
+        "ex:kanji-06848"
       ],
       "retain": [
         "vocab:konnichiha",
@@ -503,7 +513,26 @@
         "ex:G5-02-1",
         "ex:G5-05-1",
         "ex:D102-sit1",
-        "ex:D102-sit2"
+        "ex:D102-sit2",
+        "ex:kanji-04e00",
+        "ex:kanji-04e8c",
+        "ex:kanji-04e09",
+        "ex:kanji-056db",
+        "ex:kanji-04e94",
+        "ex:kanji-0516d",
+        "ex:kanji-04e03",
+        "ex:kanji-0516b",
+        "ex:kanji-04e5d",
+        "ex:kanji-05341",
+        "ex:kanji-065e5",
+        "ex:kanji-0672c",
+        "ex:kanji-056fd",
+        "ex:kanji-06771",
+        "ex:kanji-0524d",
+        "ex:kanji-09593",
+        "ex:kanji-0540d",
+        "ex:kanji-079c1",
+        "ex:kanji-05149"
       ],
       "retain": [
         "vocab:pasupooto",
@@ -716,7 +745,13 @@
         "ex:D103-naka",
         "ex:D103-mae",
         "ex:G5-08-1",
-        "ex:D103-sit1"
+        "ex:D103-sit1",
+        "ex:kanji-04e2d",
+        "ex:kanji-04e0a",
+        "ex:kanji-04e0b",
+        "ex:kanji-098df",
+        "ex:kanji-091d1",
+        "ex:kanji-0571f"
       ],
       "retain": ["vocab:nimotsu", "vocab:kaban", "vocab:shinkoku", "vocab:omiyage", "vocab:tabemono", "grammar:G5-08"],
       "mastery": {
@@ -921,7 +956,12 @@
         "ex:G5-03-1",
         "ex:G5-06-1",
         "ex:G5-13-1",
-        "ex:D104-sit1"
+        "ex:D104-sit1",
+        "ex:kanji-0767e",
+        "ex:kanji-05343",
+        "ex:kanji-04e07",
+        "ex:kanji-05186",
+        "ex:kanji-09031"
       ],
       "retain": [
         "vocab:en",
@@ -1132,7 +1172,11 @@
         "ex:G5-11-1",
         "ex:G5-12-1",
         "ex:D105-sit1",
-        "ex:D105-sit2"
+        "ex:D105-sit2",
+        "ex:kanji-05927",
+        "ex:kanji-065b0",
+        "ex:kanji-08eca",
+        "ex:kanji-096fb"
       ],
       "retain": [
         "vocab:kippu",
@@ -1342,7 +1386,12 @@
         "ex:D106-basho",
         "ex:D106-seki",
         "ex:G5-15-1",
-        "ex:D106-sit1"
+        "ex:D106-sit1",
+        "ex:kanji-053f3",
+        "ex:kanji-05de6",
+        "ex:kanji-099c5",
+        "ex:kanji-06b21",
+        "ex:kanji-05834"
       ],
       "retain": ["vocab:tsugi", "vocab:eki", "vocab:touchaku", "vocab:shuppatsu", "vocab:migi", "grammar:G5-15"],
       "mastery": {
@@ -3056,6 +3105,888 @@
       "targets": ["vocab:seki"],
       "feedback": {
         "wrong": "Blunt, plain speech to a stranger on a train sounds hostile."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-04e00",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "一",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["one", "part; section", "red", "earth; soil"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:一"],
+      "feedback": {
+        "wrong": "一 means \"one\". Readings: イチ、イツ、ひと."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-04e8c",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "二",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["two", "god", "harbour", "place"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:二"],
+      "feedback": {
+        "wrong": "二 means \"two\". Readings: ニ、ふた."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-04e09",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "三",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["sea", "three", "south", "east"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:三"],
+      "feedback": {
+        "wrong": "三 means \"three\". Readings: サン、み."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-056db",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "四",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["see", "one", "eat; food", "four"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:四"],
+      "feedback": {
+        "wrong": "四 means \"four\". Readings: シ、よん、よ."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-04e94",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "五",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["five", "station", "name", "day; sun"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:五"],
+      "feedback": {
+        "wrong": "五 means \"five\". Readings: ゴ、いつ."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-0516d",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "六",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["behind; after", "six", "high; expensive", "copy; photograph"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:六"],
+      "feedback": {
+        "wrong": "六 means \"six\". Readings: ロク、む."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-04e03",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "七",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["five", "floor; storey", "tea", "seven"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:七"],
+      "feedback": {
+        "wrong": "七 means \"seven\". Readings: シチ、なな."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-0516b",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "八",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["interval; between", "fish", "car; vehicle", "eight"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:八"],
+      "feedback": {
+        "wrong": "八 means \"eight\". Readings: ハチ、や."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-04e5d",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "九",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["go", "nine", "seven", "shop"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:九"],
+      "feedback": {
+        "wrong": "九 means \"nine\". Readings: キュウ、ク、ここの."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-05341",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "十",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["interval; between", "ten", "fish", "car; vehicle"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:十"],
+      "feedback": {
+        "wrong": "十 means \"ten\". Readings: ジュウ、とお."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-0767e",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "百",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["nine", "old", "hundred", "week"],
+      "answer": [2],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:百"],
+      "feedback": {
+        "wrong": "百 means \"hundred\". Readings: ヒャク."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-05343",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "千",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["exit; go out", "behind; after", "high; expensive", "thousand"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:千"],
+      "feedback": {
+        "wrong": "千 means \"thousand\". Readings: セン、ち."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-04e07",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "万",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["open", "colour", "wait", "ten thousand"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:万"],
+      "feedback": {
+        "wrong": "万 means \"ten thousand\". Readings: マン."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-05186",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "円",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["company; shrine", "six", "yen; circle", "three"],
+      "answer": [2],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:円"],
+      "feedback": {
+        "wrong": "円 means \"yen; circle\". Readings: エン、まる."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-065e5",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "日",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["two", "day; sun", "below; down", "rain"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:日"],
+      "feedback": {
+        "wrong": "日 means \"day; sun\". Readings: ニチ、ジツ、ひ、か."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-0672c",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "本",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["book; origin", "vegetable", "field", "big"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:本"],
+      "feedback": {
+        "wrong": "本 means \"book; origin\". Readings: ホン、もと."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-056fd",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "国",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["inside; middle", "country", "water", "life; raw"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:国"],
+      "feedback": {
+        "wrong": "国 means \"country\". Readings: コク、くに."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-06771",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "東",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["west", "east", "five", "floor; storey"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:東"],
+      "feedback": {
+        "wrong": "東 means \"east\". Readings: トウ、ひがし."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-04e2d",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "中",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["thousand", "inside; middle", "mouth; opening", "nine"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:中"],
+      "feedback": {
+        "wrong": "中 means \"inside; middle\". Readings: チュウ、なか."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-04e0a",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "上",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["four", "night", "above; up", "sea"],
+      "answer": [2],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:上"],
+      "feedback": {
+        "wrong": "上 means \"above; up\". Readings: ジョウ、うえ、あ."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-04e0b",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "下",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["clothes", "four", "night", "below; down"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:下"],
+      "feedback": {
+        "wrong": "下 means \"below; down\". Readings: カ、ゲ、した、さ."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-053f3",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "右",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["exit; go out", "behind; after", "high; expensive", "right"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:右"],
+      "feedback": {
+        "wrong": "右 means \"right\". Readings: ウ、ユウ、みぎ."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-05de6",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "左",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["front; before", "garden; park", "left", "god"],
+      "answer": [2],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:左"],
+      "feedback": {
+        "wrong": "左 means \"left\". Readings: サ、ひだり."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-0524d",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "前",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["gold; money", "front; before", "heaven; sky", "thousand"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:前"],
+      "feedback": {
+        "wrong": "前 means \"front; before\". Readings: ゼン、まえ."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-05927",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "大",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["mountain", "electricity", "dog", "big"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:大"],
+      "feedback": {
+        "wrong": "大 means \"big\". Readings: ダイ、タイ、おお."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-065b0",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "新",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["new", "front; before", "garden; park", "god"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:新"],
+      "feedback": {
+        "wrong": "新 means \"new\". Readings: シン、あたら、あら."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-09593",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "間",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["ten thousand", "light", "buy", "interval; between"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:間"],
+      "feedback": {
+        "wrong": "間 means \"interval; between\". Readings: カン、ケン、あいだ、ま."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-0540d",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "名",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["light", "name", "buy", "front; before"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:名"],
+      "feedback": {
+        "wrong": "名 means \"name\". Readings: メイ、な."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-079c1",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "私",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["red", "I; private", "earth; soil", "exit; go out"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:私"],
+      "feedback": {
+        "wrong": "私 means \"I; private\". Readings: シ、わたし、わたくし."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-0624b",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "手",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["go", "seven", "shop", "hand"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:手"],
+      "feedback": {
+        "wrong": "手 means \"hand\". Readings: シュ、て."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-053e3",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "口",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["mountain", "electricity", "dog", "mouth; opening"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:口"],
+      "feedback": {
+        "wrong": "口 means \"mouth; opening\". Readings: コウ、ク、くち."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-051fa",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "出",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["place", "public", "exit; go out", "meat"],
+      "answer": [2],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:出"],
+      "feedback": {
+        "wrong": "出 means \"exit; go out\". Readings: シュツ、で、だ."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-05165",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "入",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["roof; shop", "enter", "gold; money", "heaven; sky"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:入"],
+      "feedback": {
+        "wrong": "入 means \"enter\". Readings: ニュウ、はい、い."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-098df",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "食",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["roof; shop", "gold; money", "heaven; sky", "eat; food"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:食"],
+      "feedback": {
+        "wrong": "食 means \"eat; food\". Readings: ショク、た、く."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-05185",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "内",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["outside", "inside", "plan; idea", "place"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:内"],
+      "feedback": {
+        "wrong": "内 means \"inside\". Readings: ナイ、うち."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-099c5",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "駅",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["old", "station", "week", "next"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:駅"],
+      "feedback": {
+        "wrong": "駅 means \"station\". Readings: エキ."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-08eca",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "車",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["roof; shop", "gold; money", "car; vehicle", "heaven; sky"],
+      "answer": [2],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:車"],
+      "feedback": {
+        "wrong": "車 means \"car; vehicle\". Readings: シャ、くるま."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-096fb",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "電",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["seven", "shop", "sky; empty", "electricity"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:電"],
+      "feedback": {
+        "wrong": "電 means \"electricity\". Readings: デン."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-09031",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "週",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["interval; between", "week", "fish", "car; vehicle"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:週"],
+      "feedback": {
+        "wrong": "週 means \"week\". Readings: シュウ."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-091d1",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "金",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["cold", "gold; money", "part; section", "red"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:金"],
+      "feedback": {
+        "wrong": "金 means \"gold; money\". Readings: キン、コン、かね."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-0571f",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "土",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["roof; shop", "gold; money", "heaven; sky", "earth; soil"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:土"],
+      "feedback": {
+        "wrong": "土 means \"earth; soil\". Readings: ド、ト、つち."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-06b21",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "次",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["sea", "next", "south", "east"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:次"],
+      "feedback": {
+        "wrong": "次 means \"next\". Readings: ジ、シ、つぎ、つ."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-05834",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "場",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["place", "sky; empty", "time; hour", "station"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:場"],
+      "feedback": {
+        "wrong": "場 means \"place\". Readings: ジョウ、ば."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-06240",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "所",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["place", "front; before", "garden; park", "god"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:所"],
+      "feedback": {
+        "wrong": "所 means \"place\". Readings: ショ、ところ."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-07a7a",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "空",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["sea", "south", "sky; empty", "east"],
+      "answer": [2],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:空"],
+      "feedback": {
+        "wrong": "空 means \"sky; empty\". Readings: クウ、そら、あ、から."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-06e2f",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "港",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["station", "name", "day; sun", "harbour"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:港"],
+      "feedback": {
+        "wrong": "港 means \"harbour\". Readings: コウ、みなと."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-05149",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "光",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["I; private", "light", "beforehand", "hundred"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:光"],
+      "feedback": {
+        "wrong": "光 means \"light\". Readings: コウ、ひかり、ひか."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-06d17",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "洗",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["next", "mountain", "electricity", "wash"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:洗"],
+      "feedback": {
+        "wrong": "洗 means \"wash\". Readings: セン、あら."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:kanji-06848",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "案",
+        "instruction": "What does this kanji mean?"
+      },
+      "options": ["plan; idea", "week", "next", "mountain"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Meanings of other kanji taught so far, picked so none repeats the correct meaning.",
+      "targets": ["kanji:案"],
+      "feedback": {
+        "wrong": "案 means \"plan; idea\". Readings: アン."
       },
       "reviewStatus": "unreviewed"
     }

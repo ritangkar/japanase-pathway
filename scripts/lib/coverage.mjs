@@ -35,7 +35,7 @@ export function computeCoverage(c, contentVersion = '0.0.0') {
         .map((g) => g.id.replace('grammar:', '')),
     );
     const vocab = c.vocab.filter((v) => v.level === level || (level === 'N5' && v.level === 'S0'));
-    const kanji = c.kanji.filter((k) => k.level === level);
+    const kanji = c.kanji.filter((k) => k.level === level || (level === 'N5' && k.level === 'S0'));
     const [vMin, vMax] = range(info?.vocabRange);
     const [kMin, kMax] = range(info?.kanjiRange);
     const withAudio = vocab.filter((v) => v.audio?.some((a) => audioIds.has(a))).length;

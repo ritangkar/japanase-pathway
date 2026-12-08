@@ -29,6 +29,7 @@ for (const p of c.packs) {
   const text = JSON.stringify({ vocab, kanji, grammar, sentences, scenes: p.scenes, exercises: p.exercises });
   const audioIds = new Set([...text.matchAll(/"(aud:[^"]+)"/g)].map((m) => m[1]));
   const imageIds = new Set([...text.matchAll(/"(img:[^"]+)"/g)].map((m) => m[1]));
+  for (const k of kanji) if (k.strokeData) imageIds.add(`img:kvg-${k.strokeData.slice(4)}`);
   const clips = c.audio.clips.filter((a) => audioIds.has(a.id) || [...audioIds].includes(a.slowOf));
   const images = c.images.images.filter((i) => imageIds.has(i.id));
   const body = JSON.stringify(

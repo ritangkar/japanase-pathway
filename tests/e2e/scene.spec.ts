@@ -94,6 +94,14 @@ test('download Chapter 1, play scene D101 end to end, and use it offline', async
   await page.getByRole('link', { name: /X は Y です/ }).click();
   await expect(page.getByText('ここは出口です。')).toBeVisible();
 
+  // Kanji: list, detail with stroke order image, and a practice round.
+  await page.goto(`${BASE}#/kanji`);
+  await page.getByRole('link', { name: /^日, / }).click();
+  await expect(page.getByRole('heading', { name: 'Stroke order' })).toBeVisible();
+  await expect(page.getByAltText(/Stroke order of 日/)).toBeVisible();
+  await page.goto(`${BASE}#/kanji/practise`);
+  await expect(page.getByText(/Question 1 of/)).toBeVisible();
+
   // The chapter works offline once downloaded.
   await page.goto(`${BASE}#/more/about`);
   await expect(page.getByTestId('offline-status')).toContainText('ready', { timeout: 15000 });

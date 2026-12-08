@@ -4,6 +4,7 @@ import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 const ch = process.argv[2] ?? 'ch01';
 const { VOCAB, SENT, GRAMMAR, META } = await import(`./${ch}-data.mjs`);
 const { SCENES } = await import(`./${ch}-scenes.mjs`);
+const { KANJI: KANJI_DATA } = await import('./kanji-data.mjs');
 const readJson = (p, d) => {
   try {
     return JSON.parse(readFileSync(p, 'utf8'));
@@ -30,7 +31,7 @@ const exercises = [];
 const exByDest = Object.fromEntries(DESTS.map((d) => [d, []]));
 // vocab of earlier destinations and chapters, newest first
 const seenBefore = readJson('content/lexicon/vocab.json', [])
-  .filter((v) => v.trace.chapter !== META.chapter)
+  .filter((v) => v.trace.chapter < META.chapter)
   .map((v) => [v.id.slice(6), v.surface, v.reading, v.glosses[0].text, v.category])
   .reverse();
 for (const dest of DESTS) {
@@ -294,11 +295,79 @@ for (const dest of DESTS) {
   images.push({ id: imgId, file, alt, source: 'original', licence: 'LIC-ORIGINAL' });
 }
 
+// ---- kanji: taught at the first destination whose vocabulary uses them, unless an earlier chapter already taught them
+const kanjiItems = [];
+const earlierKanji = new Set(
+  readJson('content/lexicon/kanji.json', [])
+    .filter((k) => k.trace.chapter < META.chapter)
+    .map((k) => k.character),
+);
+const kanjiMeaning = (c) => KANJI_DATA[c][0][0];
+for (const [chr, [meanings, on, kun]] of Object.entries(KANJI_DATA)) {
+  if (earlierKanji.has(chr)) continue;
+  const dest = DESTS.find((d) => VOCAB[d].some((w) => w[1].includes(chr)));
+  if (!dest) continue;
+  const code = chr.codePointAt(0).toString(16).padStart(5, '0');
+  const svg = readFileSync(`content/kanji-strokes/${code}.svg`, 'utf8');
+  const strokes = (svg.match(/<path /g) ?? []).length;
+  const examples = vocab
+    .filter((v) => v.surface.includes(chr))
+    .slice(0, 3)
+    .map((v) => ({ word: v.surface, reading: v.reading, vocab: v.id }));
+  const others = Object.keys(KANJI_DATA).filter((c) => c !== chr && kanjiMeaning(c) !== kanjiMeaning(chr));
+  const pick = others
+    .map((c, i) => [c, (c.codePointAt(0) * 31 + chr.codePointAt(0) * 17 + i) % 997])
+    .sort((a, b) => a[1] - b[1])
+    .slice(0, 3)
+    .map((x) => x[0]);
+  const ansIdx = chr.codePointAt(0) % 4;
+  const opts = pick.map(kanjiMeaning);
+  opts.splice(ansIdx, 0, kanjiMeaning(chr));
+  const exId = `ex:kanji-${code}`;
+  exercises.push({
+    id: exId,
+    type: 'sign-reading',
+    skill: 'recognise',
+    prompt: { text: chr, instruction: 'What does this kanji mean?' },
+    options: opts,
+    answer: [ansIdx],
+    distractorRule: 'manual',
+    distractorNote: 'Meanings of other kanji taught so far, picked so none repeats the correct meaning.',
+    targets: [`kanji:${chr}`],
+    feedback: { wrong: `${chr} means "${meanings.join('; ')}". Readings: ${[...on, ...kun].join('、')}.` },
+    reviewStatus: 'unreviewed',
+  });
+  exByDest[dest].push(exId);
+  kanjiItems.push({
+    id: `kanji:${chr}`,
+    character: chr,
+    meanings,
+    readings: { on, kun },
+    strokeCount: strokes,
+    strokeData: `kvg:${code}`,
+    level: META.level,
+    examples,
+    trace: trace(dest, [exId]),
+    exercises: [exId],
+    source: { kanjidic2: false, kanjivg: true, licence: ['LIC-KANJIVG', 'LIC-ORIGINAL'] },
+    reviewStatus: 'unreviewed',
+  });
+  images.push({
+    id: `img:kvg-${code}`,
+    file: `kanji-strokes/${code}.svg`,
+    alt: `Stroke order of ${chr}, ${strokes} strokes`,
+    source: 'KanjiVG',
+    licence: 'LIC-KANJIVG',
+    attribution: 'KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0',
+  });
+}
+
 // ---- write (merged with other chapters' content)
 const mine = (x) => x.trace?.chapter === META.chapter;
 const merge = (path, fresh, keep) => write(path, [...readJson(path, []).filter(keep), ...fresh]);
 merge('content/lexicon/vocab.json', vocab, (x) => !mine(x));
 merge('content/lexicon/grammar.json', grammar, (x) => !mine(x));
+merge('content/lexicon/kanji.json', kanjiItems, (x) => !mine(x));
 const sentIds = new Set(sentences.map((x) => x.id));
 merge('content/lexicon/sentences.json', sentences, (x) => !sentIds.has(x.id));
 const imgIds = new Set(images.map((x) => x.id));

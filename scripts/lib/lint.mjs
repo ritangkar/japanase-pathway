@@ -389,7 +389,7 @@ export async function lintContent(c, { checkReadings = true } = {}) {
         if (/[一-鿿]/.test(x.ja)) err(x.where, 'text with kanji has no reading');
         continue;
       }
-      const pred = predictReading(tk, withDeclaredReadings(x.ja, x.override));
+      const pred = predictReading(tk, withDeclaredReadings(x.ja, x.override || x.where.startsWith('vocab:')));
       const want = normKana(x.reading);
       if (pred === null) warn(x.where, `reading could not be checked automatically for "${x.ja}"`);
       else if (pred !== want) {

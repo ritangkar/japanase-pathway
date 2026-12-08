@@ -1,6 +1,6 @@
 import type { Skill } from '../data/schema';
 import { ROWS, allKana, distractors, forScript, kanaItemId, toHiragana, type Script } from '../kana/data';
-import type { VocabItem } from '../content/types';
+import type { KanjiItem, VocabItem } from '../content/types';
 
 export interface Option {
   id: string;
@@ -164,4 +164,45 @@ export const normTyped = (s: string) => toHiragana(s.normalize('NFKC').trim().re
 export function isTypedCorrect(q: Extract<Question, { kind: 'type' }>, typed: string): boolean {
   const t = normTyped(typed);
   return q.accepted.some((a) => normTyped(a) === t || a === typed.trim());
+}
+
+/** Meaning question for a kanji, with distractors from other taught kanji. */
+export function kanjiQuestion(
+  k: KanjiItem,
+  others: KanjiItem[],
+  skill: Skill,
+  rng: Rng = Math.random,
+): Question | null {
+  const meaning = k.meanings[0] ?? '';
+  const wrongs = shuffle(
+    others.filter((o) => o.id !== k.id && o.meanings[0] !== meaning),
+    rng,
+  ).slice(0, 3);
+  const reading = [...k.readings.on, ...k.readings.kun].join('、');
+  const explain = `${k.character} means “${k.meanings.join('; ')}”. Readings: ${reading}.`;
+  if (skill === 'recognise' && wrongs.length >= 1) {
+    const opts = shuffle([k, ...wrongs], rng).map((x) => ({ id: x.id, label: x.meanings[0] ?? '' }));
+    return {
+      kind: 'choice',
+      itemId: k.id,
+      skill,
+      prompt: { big: k.character, instruction: 'What does this kanji mean?' },
+      options: opts,
+      answerId: k.id,
+      explain,
+    };
+  }
+  if (skill === 'recall' && wrongs.length >= 1) {
+    const opts = shuffle([k, ...wrongs], rng).map((x) => ({ id: x.id, label: x.character, ja: true }));
+    return {
+      kind: 'choice',
+      itemId: k.id,
+      skill,
+      prompt: { text: meaning, instruction: 'Which kanji means this?' },
+      options: opts,
+      answerId: k.id,
+      explain,
+    };
+  }
+  return null;
 }

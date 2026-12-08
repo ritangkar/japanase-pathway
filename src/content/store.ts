@@ -9,7 +9,17 @@ import {
   PackMissingError,
   type DownloadProgress,
 } from './loader';
-import type { PackData, PackIndex, PackIndexEntry, Scene, VocabItem, Exercise, GrammarItem, Sentence } from './types';
+import type {
+  PackData,
+  PackIndex,
+  PackIndexEntry,
+  Scene,
+  VocabItem,
+  Exercise,
+  GrammarItem,
+  Sentence,
+  KanjiItem,
+} from './types';
 
 export const packIndex = signal<PackIndex | null>(null);
 export const indexError = signal<string | null>(null);
@@ -70,13 +80,15 @@ export function lookup() {
   const exercises = new Map<string, Exercise>();
   const grammar = new Map<string, GrammarItem>();
   const sentences = new Map<string, Sentence>();
+  const kanji = new Map<string, KanjiItem>();
   for (const p of Object.values(loadedPacks.value)) {
     p.vocab.forEach((v) => vocab.set(v.id, v));
     p.exercises.forEach((e) => exercises.set(e.id, e));
     p.grammar.forEach((g) => grammar.set(g.id, g));
     p.sentences.forEach((s) => sentences.set(s.id, s));
+    p.kanji.forEach((k) => kanji.set(k.id, k));
   }
-  return { vocab, exercises, grammar, sentences };
+  return { vocab, exercises, grammar, sentences, kanji };
 }
 
 const urlCache = new Map<string, string | undefined>();

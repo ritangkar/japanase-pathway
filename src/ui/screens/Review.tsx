@@ -5,7 +5,7 @@ import { db } from '../../state/app';
 import { dueItems } from '../../data';
 import { lookup, loadedPacks } from '../../content/store';
 import { allKana } from '../../kana/data';
-import { kanaQuestion, parseKanaId, shuffle, vocabQuestion, type Question } from '../../quiz/build';
+import { kanaQuestion, kanjiQuestion, parseKanaId, shuffle, vocabQuestion, type Question } from '../../quiz/build';
 import { due, refreshAll } from '../../state/progress';
 import { logActiveMinutes } from '../../state/activity';
 
@@ -13,7 +13,8 @@ const MAX_PER_SESSION = 30;
 
 async function buildQueue(): Promise<{ questions: Question[]; total: number; skipped: number }> {
   const items = await dueItems(db(), Date.now());
-  const { vocab } = lookup();
+  const { vocab, kanji } = lookup();
+  const knownKanji = [...kanji.values()];
   const pool = allKana().map((k) => k.hira);
   const known = [...vocab.values()];
   const qs: Question[] = [];
@@ -22,6 +23,13 @@ async function buildQueue(): Promise<{ questions: Question[]; total: number; ski
     const k = parseKanaId(it.itemId);
     if (k) {
       qs.push(kanaQuestion(k.hira, k.script, it.skill, pool));
+      continue;
+    }
+    if (it.itemId.startsWith('kanji:')) {
+      const k = kanji.get(it.itemId);
+      const kq = k ? kanjiQuestion(k, knownKanji, it.skill) : null;
+      if (kq) qs.push(kq);
+      else skipped++;
       continue;
     }
     const v = vocab.get(it.itemId);
@@ -53,6 +61,13 @@ export function ReviewHub() {
           <p class="muted">Every grammar point from the chapters you have downloaded, with examples.</p>
           <Button kind="secondary" href="#/grammar">
             Grammar library
+          </Button>
+        </Card>
+        <Card>
+          <h2>Kanji</h2>
+          <p class="muted">Meanings, readings and stroke order for the kanji in your downloaded chapters.</p>
+          <Button kind="secondary" href="#/kanji">
+            Kanji
           </Button>
         </Card>
         <Card>

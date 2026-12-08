@@ -66,6 +66,11 @@
       "path": "content/images/**",
       "licence": "LIC-ORIGINAL",
       "author": "project"
+    },
+    {
+      "path": "content/kanji-strokes/**",
+      "licence": "LIC-KANJIVG",
+      "author": "KanjiVG, Ulrich Apel and contributors"
     }
   ]
 }

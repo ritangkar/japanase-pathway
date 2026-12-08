@@ -11,6 +11,7 @@ const SCREENS = [
   '#/progress',
   '#/progress/jlpt',
   '#/grammar',
+  '#/kanji',
   '#/more',
   '#/more/settings',
   '#/more/about',
