@@ -44,7 +44,7 @@ Last updated: Chapter 2 slice (D201 to D203).
 
 Be clear about the size of the gap: the app is a working, tested framework with one real chapter. Not built or not authored:
 
-- **Content**: Chapters 2 to 6 (60 of 66 destinations), N5 grammar G5-09, 10, 14, 16 to 25, 27 to 30, all N4/N3/N2 grammar, kanji items and stroke-order data, the N5/N4/N3/N2 mock tests, the professional lane (P01 to P14), the announcement simulator, email composer. Without them the app cannot take a learner to any JLPT level; the JLPT screen says so.
+- **Content**: Chapters 2 to 6 (57 of 66 destinations; D204 to D218 remain in Chapter 2), N5 grammar G5-17, 18, 20 to 23, 25 (7 of 30 N5 points), all N4/N3/N2 grammar, kanji items and stroke-order data, the N5/N4/N3/N2 mock tests, the professional lane (P01 to P14), the announcement simulator, email composer. Without them the app cannot take a learner to any JLPT level; the JLPT screen says so.
 - **Features**: achievements, stamps, memories and journal, listening lab with minimal pairs, kanji screens, mock-exam runner, speaking exercises with recording in scenes (the recorder and mora trainer exist), sound effects, File System Access auto-save, Noto Sans JP font subsetting (system Japanese font stack is used), the sound-check demo beyond a single phrase.
 - **Verification**: nothing has run on a real iPhone or Android device (see `DEVICE-CHECKLIST.md`); GitHub Pages deployment has not run; importers have only seen fixtures.
 
