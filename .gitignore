@@ -2,3 +2,6 @@ node_modules/
 dist/
 *backup*.json
 .DS_Store
+playwright-report/
+test-results/
+.lighthouseci/

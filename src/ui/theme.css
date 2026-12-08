@@ -1,0 +1,107 @@
+:root {
+  --paper: #ffffff;
+  --blossom-50: #fff5f8;
+  --ink: #2b2b3a;
+  --ink-soft: #5b5b6e;
+  --sakura-700: #b23a5a;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #1b1b26;
+    --blossom-50: #262634;
+    --ink: #f2f2f7;
+    --ink-soft: #c9c9d6;
+    --sakura-700: #f5b8cb;
+  }
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font:
+    16px/1.4 system-ui,
+    -apple-system,
+    'Segoe UI',
+    Roboto,
+    sans-serif;
+}
+main {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+}
+main:focus {
+  outline: none;
+}
+h1 {
+  color: var(--sakura-700);
+  margin: 0 0 0.25rem;
+}
+.ja {
+  font-size: 1.125rem;
+  line-height: 1.6;
+  margin: 0 0 1rem;
+}
+.status {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.25rem 1rem;
+  background: var(--blossom-50);
+  padding: 1rem;
+  border-radius: 0.75rem;
+}
+.status dt {
+  color: var(--ink-soft);
+}
+.status dd {
+  margin: 0;
+}
+a {
+  color: var(--sakura-700);
+}
+.skip {
+  position: absolute;
+  left: -999px;
+}
+.skip:focus {
+  left: 0.5rem;
+  top: 0.5rem;
+  background: var(--paper);
+  padding: 0.5rem;
+  z-index: 10;
+}
+.toast {
+  position: fixed;
+  left: 1rem;
+  right: 1rem;
+  bottom: calc(1rem + env(safe-area-inset-bottom));
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--ink);
+  color: var(--paper);
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+}
+.toast button {
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0 1rem;
+  border: 0;
+  border-radius: 0.5rem;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 600;
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

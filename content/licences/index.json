@@ -1,0 +1,45 @@
+{
+  "schemaVersion": "1.0.0",
+  "licences": [
+    { "id": "LIC-ORIGINAL", "name": "Original content, CC BY-SA 4.0", "text": "LICENSE-CONTENT" },
+    {
+      "id": "LIC-JMDICT",
+      "name": "JMdict/EDRDG licence",
+      "text": "https://www.edrdg.org/edrdg/licence.html",
+      "textInRepo": false
+    },
+    {
+      "id": "LIC-KANJIDIC2",
+      "name": "KANJIDIC2/EDRDG licence",
+      "text": "https://www.edrdg.org/edrdg/licence.html",
+      "textInRepo": false
+    },
+    {
+      "id": "LIC-KANJIVG",
+      "name": "KanjiVG, CC BY-SA 3.0",
+      "text": "https://kanjivg.tagaini.net/",
+      "textInRepo": false
+    },
+    {
+      "id": "LIC-KANJIALIVE",
+      "name": "Kanji alive, CC BY 4.0",
+      "text": "https://kanjialive.com/",
+      "textInRepo": false
+    },
+    {
+      "id": "LIC-TATOEBA-TEXT",
+      "name": "Tatoeba sentences, CC BY 2.0 FR",
+      "text": "https://tatoeba.org/",
+      "textInRepo": false
+    },
+    { "id": "LIC-AUDIO-GEN", "name": "Generated audio (source undecided, OQ-01)", "text": "TBD", "textInRepo": false },
+    { "id": "LIC-MIT", "name": "MIT", "text": "LICENSE" },
+    {
+      "id": "LIC-OFL",
+      "name": "SIL Open Font Licence 1.1",
+      "text": "https://openfontlicense.org/",
+      "textInRepo": false
+    },
+    { "id": "LIC-NONE", "name": "No licence: forbidden in content/", "text": "", "forbidden": true }
+  ]
+}

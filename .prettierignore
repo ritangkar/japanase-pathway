@@ -1,0 +1,14 @@
+dist
+node_modules
+handoff
+docs/A-*.md
+docs/B-*.md
+docs/C-*.md
+docs/D-*.md
+docs/E-*.md
+docs/F-*.md
+docs/H-*.md
+package-lock.json
+playwright-report
+test-results
+.lighthouseci
