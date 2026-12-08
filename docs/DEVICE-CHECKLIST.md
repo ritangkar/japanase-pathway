@@ -34,3 +34,6 @@ Things that cannot be verified from the build environment (a headless Linux Chro
 ## Content
 
 - [ ] A Japanese speaker reads every sign, dialogue and example in Chapter 1 and flags errors. Until someone does, everything stays `unreviewed` (see OQ-06).
+
+- [ ] Announcements (Review > Listening lab > Announcements): in Live mode the button plays once and then reads “Played once”; Practice mode replays and slows; the voice is Japanese; questions appear after playing.
+- [ ] Email composer on a phone: long Japanese lines wrap inside the cards and Copy email puts the text on the clipboard.

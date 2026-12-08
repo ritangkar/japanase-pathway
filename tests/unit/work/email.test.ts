@@ -123,3 +123,39 @@ describe('email rules', () => {
     expect(ids(checkEmail({ subject: '', body: '  ', audience: 'peer' }))).toEqual(['empty']);
   });
 });
+
+import { ANNOUNCEMENTS } from '../../../src/work/announcements';
+
+describe('announcements', () => {
+  it('have two questions with one valid answer each', () => {
+    for (const a of ANNOUNCEMENTS) {
+      expect(a.questions.length).toBe(2);
+      for (const q of a.questions) {
+        expect(q.options.length).toBe(3);
+        expect(q.answer).toBeLessThan(3);
+        expect(q.explain.length).toBeGreaterThan(10);
+      }
+    }
+    expect(new Set(ANNOUNCEMENTS.map((a) => a.questions.map((q) => q.answer).join())).size).toBeGreaterThan(1);
+  });
+  it('have readings that match the dictionary', async () => {
+    const tk = await getTokenizer();
+    const bad: string[] = [];
+    // Known dictionary divergences: 行き after a place is ゆき in announcements, 山手線 is やまのてせん, a lone 守り is まもり.
+    const fold = (r: string) =>
+      norm(r)
+        .replace(/ゆき/g, 'いき')
+        .replace(/やまのて/g, 'やまて');
+    const check = (ja: string, reading: string) => {
+      if (ja === '守り') return;
+      const pred = predictReading(tk, ja);
+      if (pred === null) return;
+      if (fold(pred) !== fold(reading)) bad.push(`${ja}\n  dictionary: ${pred}\n  declared:   ${reading}`);
+    };
+    for (const a of ANNOUNCEMENTS) {
+      check(a.ja, a.reading);
+      for (const k of a.keywords) check(k.ja, k.reading);
+    }
+    expect(bad).toEqual([]);
+  });
+});

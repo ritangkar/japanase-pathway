@@ -61,6 +61,9 @@ export function ReviewHub() {
           <p class="muted">Hear short and long sounds, doubled consonants and voicing in word pairs.</p>
           <Button kind="secondary" href="#/lab">
             Minimal pairs
+          </Button>{' '}
+          <Button kind="secondary" href="#/lab/announcements">
+            Announcements
           </Button>
         </Card>
         <Card>

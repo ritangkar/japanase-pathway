@@ -4,6 +4,7 @@ import { test, expect, type Page } from '@playwright/test';
 import { readFileSync } from 'node:fs';
 import AxeBuilder from '@axe-core/playwright';
 import { BASE, onboard } from './helpers';
+import { ANNOUNCEMENTS } from '../../src/work/announcements';
 import { SCENARIOS } from '../../src/work/emailScenarios';
 
 test.use({ viewport: { width: 390, height: 844 } });
@@ -164,6 +165,31 @@ async function playScene(page: Page, id: string) {
   await expect(page.getByText('Scene recorded.')).toBeVisible();
 }
 
+async function playAnnouncements(page: Page) {
+  await page.goto(`${BASE}#/lab/announcements`);
+  await expect(page.getByRole('heading', { name: 'Announcements' })).toBeVisible();
+  const axe = async () =>
+    expect(
+      (await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze()).violations,
+    ).toEqual([]);
+  await axe();
+  for (const a of ANNOUNCEMENTS) {
+    await page.getByRole('button', { name: new RegExp(a.title) }).click();
+    // Headless Chromium has no Japanese voice, so the text fallback is shown and the questions are available.
+    for (const [n, q] of a.questions.entries()) {
+      await page
+        .getByRole('group', { name: q.q })
+        .getByRole('button', { name: q.options[q.answer]!, exact: true })
+        .click();
+      await expect(page.getByText(/^Correct\. /)).toHaveCount(n + 1);
+    }
+    await expect(page.getByRole('heading', { name: 'What it said' })).toBeVisible();
+    await axe();
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+    await page.getByRole('button', { name: 'Another announcement', exact: true }).click();
+  }
+}
+
 async function playEmailComposer(page: Page) {
   await page.goto(`${BASE}#/work/email`);
   await expect(page.getByRole('heading', { name: 'Email composer' })).toBeVisible();
@@ -224,6 +250,7 @@ test('later chapters unlock from real evidence and their scenes play', async ({ 
   await downloadFor(page, /Neighbourhood meeting/);
   await playScene(page, 'D601');
   await playEmailComposer(page);
+  await playAnnouncements(page);
   // Professional lane: P01 opened with the Chapter 1 gate, and plays like any scene.
   await downloadFor(page, /P01 Introducing yourself professionally/);
   await playScene(page, 'P01');

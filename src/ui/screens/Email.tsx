@@ -1,7 +1,7 @@
-import { useMemo, useState } from 'preact/hooks';
+import { useEffect, useMemo, useState } from 'preact/hooks';
 import { Banner, Button, Card, Chip, Segmented, TopBar } from '../components';
 import { settings } from '../../state/app';
-import { states } from '../../state/progress';
+import { refreshAll, states } from '../../state/progress';
 import { chapters, destById } from '../../journey/ref';
 import { shuffle } from '../../quiz/build';
 import { checkEmail, NOT_CHECKED, type Audience, type CheckResult } from '../../work/emailRules';
@@ -231,6 +231,7 @@ function Check() {
 
 /** Business email practice. Opens with module P09 (Business email); it is rule-based and never changes mastery. */
 export function Email() {
+  useEffect(() => void refreshAll(), []);
   const mod = destById('P09');
   const open = states.value['P09'] !== undefined && states.value['P09'] !== 'locked';
   const [mode, setMode] = useState<'build' | 'check'>('build');
