@@ -78,8 +78,8 @@ export function ProgressTab() {
           <h2>JLPT levels</h2>
           <p class="muted">
             Study-hour figures below are third-party estimates for learners starting from zero, not predictions for you.
-            Your own hours logged: {s ? (s.minutes / 60).toFixed(1) : '…'}. A projected date and level status arrive
-            with the JLPT screen in a later phase.
+            Your own hours logged: {s ? (s.minutes / 60).toFixed(1) : '…'}. Projected dates and your goal status are on
+            the <a href="#/progress/jlpt">JLPT screen</a>.
           </p>
           <ul>
             {levels.map((l) => (

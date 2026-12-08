@@ -50,6 +50,7 @@ export interface GrammarItem {
   recycledIn?: string[];
   exercises: string[];
   trace: Trace;
+  reviewStatus: 'unreviewed' | 'reviewed';
 }
 export interface Sentence {
   id: string;

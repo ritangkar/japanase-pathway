@@ -49,6 +49,13 @@ export function ReviewHub() {
           </Button>
         </Card>
         <Card>
+          <h2>Grammar</h2>
+          <p class="muted">Every grammar point from the chapters you have downloaded, with examples.</p>
+          <Button kind="secondary" href="#/grammar">
+            Grammar library
+          </Button>
+        </Card>
+        <Card>
           <h2>Kana</h2>
           <p class="muted">Learn hiragana and katakana row by row, and train the beat of Japanese.</p>
           <div class="row">

@@ -88,6 +88,12 @@ test('download Chapter 1, play scene D101 end to end, and use it offline', async
   await page.goto(`${BASE}#/review`);
   await expect(page.getByRole('heading', { name: /due now/ })).toBeVisible();
 
+  // The grammar library lists what the downloaded chapter taught.
+  await page.goto(`${BASE}#/grammar`);
+  await expect(page.getByText('G5-01').first()).toBeVisible();
+  await page.getByRole('link', { name: /X は Y です/ }).click();
+  await expect(page.getByText('ここは出口です。')).toBeVisible();
+
   // The chapter works offline once downloaded.
   await page.goto(`${BASE}#/more/about`);
   await expect(page.getByTestId('offline-status')).toContainText('ready', { timeout: 15000 });

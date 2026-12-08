@@ -9,6 +9,8 @@ const SCREENS = [
   '#/kana',
   '#/kana/moras',
   '#/progress',
+  '#/progress/jlpt',
+  '#/grammar',
   '#/more',
   '#/more/settings',
   '#/more/about',

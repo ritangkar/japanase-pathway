@@ -7,6 +7,8 @@ import { Today } from './ui/screens/Today';
 import { Journey } from './ui/screens/Journey';
 import { Scene } from './ui/screens/Scene';
 import { Gate } from './ui/screens/Gate';
+import { Jlpt } from './ui/screens/Jlpt';
+import { GrammarLibrary } from './ui/screens/Grammar';
 import { ReviewHub, ReviewSession } from './ui/screens/Review';
 import { ProgressTab } from './ui/screens/ProgressTab';
 import { KanaHub, KanaLearn, MoraTrainer } from './ui/screens/Kana';
@@ -54,7 +56,8 @@ function Screen() {
     if (isScript(b) && c) return <KanaLearn script={b} rowId={c} />;
     return <KanaHub {...(isScript(b) ? { script: b } : {})} />;
   }
-  if (a === 'progress') return <ProgressTab />;
+  if (a === 'progress') return b === 'jlpt' ? <Jlpt /> : <ProgressTab />;
+  if (a === 'grammar') return <GrammarLibrary {...(b ? { id: b } : {})} />;
   if (a === 'more') {
     if (b === 'settings') return <Settings />;
     if (b === 'backup') return <Backup />;
