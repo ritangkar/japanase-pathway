@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nihon-journey/schema/sentence.json",
+  "type": "object",
+  "required": ["id", "ja", "reading", "register", "en", "source", "reviewStatus"],
+  "properties": {
+    "id": { "$ref": "defs.json#/$defs/sentenceId" },
+    "ja": { "type": "string", "minLength": 1 },
+    "reading": { "$ref": "defs.json#/$defs/kana" },
+    "register": { "$ref": "defs.json#/$defs/register" },
+    "en": { "type": "string", "minLength": 1 },
+    "audio": { "$ref": "defs.json#/$defs/audioId" },
+    "source": {
+      "type": "object",
+      "required": ["licence"],
+      "properties": { "licence": { "type": "string" }, "tatoebaId": { "type": "string" } }
+    },
+    "reviewStatus": { "$ref": "defs.json#/$defs/reviewStatus" },
+    "reviewedBy": { "$ref": "defs.json#/$defs/reviewer" }
+  },
+  "additionalProperties": false
+}

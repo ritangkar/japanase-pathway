@@ -39,6 +39,17 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   const manifest = JSON.parse(await readFile(`${root}/licences/manifest.json`, 'utf8'));
   const licences = JSON.parse(await readFile(`${root}/licences/index.json`, 'utf8'));
   const errors = check(files, manifest, licences);
+  const ok = new Map(licences.licences.map((l) => [l.id, l]));
+  for (const [file, key] of [
+    ['audio/audio-manifest.json', 'clips'],
+    ['images/image-manifest.json', 'images'],
+  ]) {
+    const m = JSON.parse(await readFile(`${root}/${file}`, 'utf8').catch(() => '{}'));
+    for (const r of m[key] ?? []) {
+      const l = ok.get(r.licence);
+      if (!l || l.forbidden) errors.push(`${file}: ${r.id} has missing, unknown or forbidden licence "${r.licence}"`);
+    }
+  }
   if (errors.length) {
     console.error(`Licence guard FAILED:\n - ${errors.join('\n - ')}`);
     process.exit(1);

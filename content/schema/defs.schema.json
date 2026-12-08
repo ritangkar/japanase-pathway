@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nihon-journey/schema/defs.json",
+  "$defs": {
+    "semver": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+    "level": { "enum": ["S0", "N5", "N4", "N3", "N2"] },
+    "skill": { "enum": ["recognise", "recall", "listen", "produce"] },
+    "register": { "enum": ["casual", "polite", "honorific", "humble", "neutral", "written"] },
+    "kana": { "type": "string", "pattern": "^[\\u3040-\\u309F\\u30A0-\\u30FFー・、。？！ ]+$" },
+    "imageId": { "type": "string", "pattern": "^img:[a-z0-9_-]+$" },
+    "audioId": { "type": "string", "pattern": "^aud:[A-Za-z0-9_.-]+$" },
+    "exerciseId": { "type": "string", "pattern": "^ex:[A-Za-z0-9_.\\-\\u4e00-\\u9fff]+$" },
+    "vocabId": { "type": "string", "pattern": "^vocab:[a-z0-9_-]+$" },
+    "kanjiId": { "type": "string", "pattern": "^kanji:[\\u4e00-\\u9fff々]$" },
+    "grammarId": { "type": "string", "pattern": "^grammar:G[2-5]-\\d{2}$" },
+    "sentenceId": { "type": "string", "pattern": "^sent:[A-Za-z0-9_.-]+$" },
+    "itemId": {
+      "type": "string",
+      "pattern": "^(vocab:[a-z0-9_-]+|kanji:[\\u4e00-\\u9fff々]|grammar:G[2-5]-\\d{2}|kana:[\\u3040-\\u30FF]+)$"
+    },
+    "destinationId": { "type": "string", "pattern": "^D[1-6]\\d{2}$" },
+    "chapterId": { "type": "string", "pattern": "^CH0[1-6]$" },
+    "reviewStatus": { "enum": ["unreviewed", "reviewed"] },
+    "reviewer": {
+      "type": "object",
+      "required": ["name", "date"],
+      "properties": { "name": { "type": "string", "minLength": 1 }, "date": { "type": "string", "format": "date" } },
+      "additionalProperties": false
+    },
+    "trace": {
+      "type": "object",
+      "required": ["stage", "chapter", "destination", "scenarios", "exercises"],
+      "properties": {
+        "stage": { "enum": ["S0", "S1", "S2", "S3", "S4"] },
+        "chapter": { "$ref": "#/$defs/chapterId" },
+        "destination": { "$ref": "#/$defs/destinationId" },
+        "scenarios": { "type": "array", "minItems": 1, "items": { "type": "string", "pattern": "^sc:D\\d{3}$" } },
+        "exercises": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/exerciseId" } }
+      },
+      "additionalProperties": false
+    }
+  }
+}

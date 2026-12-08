@@ -1,0 +1,2895 @@
+{
+  "schemaVersion": "1.0.0",
+  "source": "handoff/handoff.json (extracted; edit the handoff, then re-run scripts/extract-reference.py)",
+  "chapters": [
+    {
+      "id": "CH01",
+      "title": "Landing in Japan",
+      "stage": "S0-S1",
+      "destinations": ["D101", "D102", "D103", "D104", "D105", "D106"],
+      "gate": "CH01-GATE",
+      "gateRule": "Mixed scene of 20 to 30 earlier items plus a level-appropriate mock section (original items); thresholds in journey blueprint."
+    },
+    {
+      "id": "CH02",
+      "title": "Discovering Tokyo",
+      "stage": "S1-S2",
+      "destinations": [
+        "D201",
+        "D202",
+        "D203",
+        "D204",
+        "D205",
+        "D206",
+        "D207",
+        "D208",
+        "D209",
+        "D210",
+        "D211",
+        "D212",
+        "D213",
+        "D214",
+        "D215",
+        "D216",
+        "D217",
+        "D218"
+      ],
+      "gate": "CH02-GATE",
+      "gateRule": "Mixed scene of 20 to 30 earlier items plus a level-appropriate mock section (original items); thresholds in journey blueprint."
+    },
+    {
+      "id": "CH03",
+      "title": "Kyoto",
+      "stage": "S2",
+      "destinations": ["D301", "D302", "D303", "D304", "D305", "D306", "D307", "D308", "D309", "D310"],
+      "gate": "CH03-GATE",
+      "gateRule": "Mixed scene of 20 to 30 earlier items plus a level-appropriate mock section (original items); thresholds in journey blueprint."
+    },
+    {
+      "id": "CH04",
+      "title": "Osaka",
+      "stage": "S2-S3",
+      "destinations": ["D401", "D402", "D403", "D404", "D405", "D406", "D407"],
+      "gate": "CH04-GATE",
+      "gateRule": "Mixed scene of 20 to 30 earlier items plus a level-appropriate mock section (original items); thresholds in journey blueprint."
+    },
+    {
+      "id": "CH05",
+      "title": "Beyond the Tourist Experience",
+      "stage": "S3",
+      "destinations": [
+        "D501",
+        "D502",
+        "D503",
+        "D504",
+        "D505",
+        "D506",
+        "D507",
+        "D508",
+        "D509",
+        "D510",
+        "D511",
+        "D512",
+        "D513"
+      ],
+      "gate": "CH05-GATE",
+      "gateRule": "Mixed scene of 20 to 30 earlier items plus a level-appropriate mock section (original items); thresholds in journey blueprint."
+    },
+    {
+      "id": "CH06",
+      "title": "Living in Japan (added by design decision)",
+      "stage": "S3-S4",
+      "destinations": ["D601", "D602", "D603", "D604", "D605", "D606", "D607", "D608", "D609", "D610", "D611", "D612"],
+      "gate": "CH06-GATE",
+      "gateRule": "Mixed scene of 20 to 30 earlier items plus a level-appropriate mock section (original items); thresholds in journey blueprint."
+    }
+  ],
+  "stages": [
+    {
+      "id": "S0",
+      "jlpt": "pre-N5",
+      "cefr": "pre-A1",
+      "chapters": ["CH01"],
+      "vocab": "0-60 survival words",
+      "kanji": "0"
+    },
+    {
+      "id": "S1",
+      "jlpt": "N5",
+      "cefr": "A1-A2",
+      "chapters": ["CH01", "CH02"],
+      "vocab": "700-1000",
+      "kanji": "80-110",
+      "grammar": "G5-01..G5-30"
+    },
+    {
+      "id": "S2",
+      "jlpt": "N4",
+      "cefr": "A2",
+      "chapters": ["CH02", "CH03", "CH04"],
+      "vocab": "1500-1900",
+      "kanji": "280-350",
+      "grammar": "G4-01..G4-30"
+    },
+    {
+      "id": "S3",
+      "jlpt": "N3",
+      "cefr": "B1",
+      "chapters": ["CH04", "CH05"],
+      "vocab": "3000-3800",
+      "kanji": "600-700",
+      "grammar": "G3-01..G3-34"
+    },
+    {
+      "id": "S4",
+      "jlpt": "N2",
+      "cefr": "B1-B2",
+      "chapters": ["CH05", "CH06"],
+      "vocab": "5500-7500",
+      "kanji": "950-1100",
+      "grammar": "G2-01..G2-40"
+    }
+  ],
+  "grammarPoints": [
+    {
+      "id": "G5-01",
+      "level": "N5",
+      "pattern": "X は Y です (polite copula), か questions",
+      "register": "P",
+      "firstScene": "D101",
+      "recycledIn": ["D102", "D104"]
+    },
+    {
+      "id": "G5-02",
+      "level": "N5",
+      "pattern": "じゃありません / でした / ではありませんでした",
+      "register": "P",
+      "firstScene": "D102",
+      "recycledIn": ["D201"]
+    },
+    {
+      "id": "G5-03",
+      "level": "N5",
+      "pattern": "これ それ あれ どれ; この その あの どの",
+      "register": "P",
+      "firstScene": "D104",
+      "recycledIn": ["D202"]
+    },
+    {
+      "id": "G5-04",
+      "level": "N5",
+      "pattern": "ここ そこ あそこ どこ; こちら",
+      "register": "P",
+      "firstScene": "D101",
+      "recycledIn": ["D105", "D203"]
+    },
+    {
+      "id": "G5-05",
+      "level": "N5",
+      "pattern": "の (possession, modification)",
+      "register": "P",
+      "firstScene": "D102",
+      "recycledIn": ["D201"]
+    },
+    {
+      "id": "G5-06",
+      "level": "N5",
+      "pattern": "も と や (and, also)",
+      "register": "P",
+      "firstScene": "D104",
+      "recycledIn": ["D205"]
+    },
+    {
+      "id": "G5-07",
+      "level": "N5",
+      "pattern": "ある・いる existence; に あります/います location",
+      "register": "P",
+      "firstScene": "D101",
+      "recycledIn": ["D203", "D204"]
+    },
+    {
+      "id": "G5-08",
+      "level": "N5",
+      "pattern": "Position words (上 下 中 前 後ろ 隣 横)",
+      "register": "P",
+      "firstScene": "D103",
+      "recycledIn": ["D203"]
+    },
+    {
+      "id": "G5-09",
+      "level": "N5",
+      "pattern": "い-adjectives (present, negative, past)",
+      "register": "P",
+      "firstScene": "D202",
+      "recycledIn": ["D205", "D210"]
+    },
+    {
+      "id": "G5-10",
+      "level": "N5",
+      "pattern": "な-adjectives (present, negative, past)",
+      "register": "P",
+      "firstScene": "D202",
+      "recycledIn": ["D209"]
+    },
+    {
+      "id": "G5-11",
+      "level": "N5",
+      "pattern": "Polite verbs ます (present, negative, past, past negative)",
+      "register": "P",
+      "firstScene": "D105",
+      "recycledIn": ["D201"]
+    },
+    {
+      "id": "G5-12",
+      "level": "N5",
+      "pattern": "Particles を に で へ から まで と (per function)",
+      "register": "P",
+      "firstScene": "D105",
+      "recycledIn": ["all"]
+    },
+    {
+      "id": "G5-13",
+      "level": "N5",
+      "pattern": "Numbers, time, dates, days of the week",
+      "register": "P",
+      "firstScene": "D104",
+      "recycledIn": ["D105", "D201"]
+    },
+    {
+      "id": "G5-14",
+      "level": "N5",
+      "pattern": "Counters (つ 個 人 枚 本 杯 台 冊 歳 階)",
+      "register": "P",
+      "firstScene": "D202",
+      "recycledIn": ["D205", "D210"]
+    },
+    {
+      "id": "G5-15",
+      "level": "N5",
+      "pattern": "てください / て-form (groups 1, 2, 3)",
+      "register": "P",
+      "firstScene": "D106",
+      "recycledIn": ["D201"]
+    },
+    {
+      "id": "G5-16",
+      "level": "N5",
+      "pattern": "ています (progressive, state)",
+      "register": "P",
+      "firstScene": "D203",
+      "recycledIn": ["D207"]
+    },
+    {
+      "id": "G5-17",
+      "level": "N5",
+      "pattern": "たいです / がほしいです",
+      "register": "P",
+      "firstScene": "D205",
+      "recycledIn": ["D209"]
+    },
+    {
+      "id": "G5-18",
+      "level": "N5",
+      "pattern": "ませんか / ましょう (invitations)",
+      "register": "P",
+      "firstScene": "D206",
+      "recycledIn": ["D218"]
+    },
+    {
+      "id": "G5-19",
+      "level": "N5",
+      "pattern": "Dictionary form, ない-form, ないでください",
+      "register": "P/C",
+      "firstScene": "D203",
+      "recycledIn": ["D207"]
+    },
+    {
+      "id": "G5-20",
+      "level": "N5",
+      "pattern": "てもいいです / てはいけません",
+      "register": "P",
+      "firstScene": "D209",
+      "recycledIn": ["D212"]
+    },
+    {
+      "id": "G5-21",
+      "level": "N5",
+      "pattern": "に行く/来る (purpose of movement)",
+      "register": "P",
+      "firstScene": "D206",
+      "recycledIn": ["D212"]
+    },
+    {
+      "id": "G5-22",
+      "level": "N5",
+      "pattern": "より / のほうが / いちばん (comparison)",
+      "register": "P",
+      "firstScene": "D210",
+      "recycledIn": ["D211"]
+    },
+    {
+      "id": "G5-23",
+      "level": "N5",
+      "pattern": "が (subject marker), が (but), から (reason)",
+      "register": "P",
+      "firstScene": "D205",
+      "recycledIn": ["D217"]
+    },
+    {
+      "id": "G5-24",
+      "level": "N5",
+      "pattern": "てから / まえに / あとで (sequence)",
+      "register": "P",
+      "firstScene": "D201",
+      "recycledIn": ["D216"]
+    },
+    {
+      "id": "G5-25",
+      "level": "N5",
+      "pattern": "と思います, でしょう",
+      "register": "P",
+      "firstScene": "D209",
+      "recycledIn": ["D213"]
+    },
+    {
+      "id": "G5-26",
+      "level": "N5",
+      "pattern": "Question words (いつ 何 だれ いくら どう なぜ どうして)",
+      "register": "P",
+      "firstScene": "D101",
+      "recycledIn": ["all"]
+    },
+    {
+      "id": "G5-27",
+      "level": "N5",
+      "pattern": "ね / よ sentence-final particles",
+      "register": "P/C",
+      "firstScene": "D202",
+      "recycledIn": ["D218"]
+    },
+    {
+      "id": "G5-28",
+      "level": "N5",
+      "pattern": "Casual-polite contrast, 敬語 greetings (いらっしゃいませ)",
+      "register": "P/H",
+      "firstScene": "D202",
+      "recycledIn": ["D308"]
+    },
+    {
+      "id": "G5-29",
+      "level": "N5",
+      "pattern": "Asking, refusing, and offering with はい/いいえ/大丈夫です",
+      "register": "P",
+      "firstScene": "D202",
+      "recycledIn": ["D205"]
+    },
+    {
+      "id": "G5-30",
+      "level": "N5",
+      "pattern": "Existence of people vs things (います/あります), ありません",
+      "register": "P",
+      "firstScene": "D201",
+      "recycledIn": ["D203"]
+    },
+    {
+      "id": "G4-01",
+      "level": "N4",
+      "pattern": "たことがある (experience)",
+      "register": "P",
+      "firstScene": "D212",
+      "recycledIn": ["D303"]
+    },
+    {
+      "id": "G4-02",
+      "level": "N4",
+      "pattern": "たり～たりする",
+      "register": "P",
+      "firstScene": "D213",
+      "recycledIn": ["D305"]
+    },
+    {
+      "id": "G4-03",
+      "level": "N4",
+      "pattern": "Plain form and casual speech",
+      "register": "C",
+      "firstScene": "D218",
+      "recycledIn": ["D407"]
+    },
+    {
+      "id": "G4-04",
+      "level": "N4",
+      "pattern": "と思う / と言う (quotation)",
+      "register": "C/P",
+      "firstScene": "D218",
+      "recycledIn": ["D407"]
+    },
+    {
+      "id": "G4-05",
+      "level": "N4",
+      "pattern": "つもり / 予定 (intention, plan)",
+      "register": "P",
+      "firstScene": "D301",
+      "recycledIn": ["D309"]
+    },
+    {
+      "id": "G4-06",
+      "level": "N4",
+      "pattern": "なければならない / なくてもいい",
+      "register": "P",
+      "firstScene": "D302",
+      "recycledIn": ["D503"]
+    },
+    {
+      "id": "G4-07",
+      "level": "N4",
+      "pattern": "Potential form (verbs)",
+      "register": "P",
+      "firstScene": "D303",
+      "recycledIn": ["D308"]
+    },
+    {
+      "id": "G4-08",
+      "level": "N4",
+      "pattern": "ことができる",
+      "register": "P",
+      "firstScene": "D303",
+      "recycledIn": ["D501"]
+    },
+    {
+      "id": "G4-09",
+      "level": "N4",
+      "pattern": "ようになる / ことになる / ことにする",
+      "register": "P",
+      "firstScene": "D309",
+      "recycledIn": ["D502"]
+    },
+    {
+      "id": "G4-10",
+      "level": "N4",
+      "pattern": "ている (habit, result state)",
+      "register": "P",
+      "firstScene": "D304",
+      "recycledIn": ["D509"]
+    },
+    {
+      "id": "G4-11",
+      "level": "N4",
+      "pattern": "てあげる / てもらう / てくれる",
+      "register": "P/C",
+      "firstScene": "D306",
+      "recycledIn": ["D509"]
+    },
+    {
+      "id": "G4-12",
+      "level": "N4",
+      "pattern": "Volitional form (よう) と思う",
+      "register": "C/P",
+      "firstScene": "D304",
+      "recycledIn": ["D406"]
+    },
+    {
+      "id": "G4-13",
+      "level": "N4",
+      "pattern": "Conditionals: たら, ば, と, なら",
+      "register": "P",
+      "firstScene": "D305",
+      "recycledIn": ["D406"]
+    },
+    {
+      "id": "G4-14",
+      "level": "N4",
+      "pattern": "そうだ (appearance, hearsay), ようだ, みたい, らしい",
+      "register": "P/C",
+      "firstScene": "D307",
+      "recycledIn": ["D404"]
+    },
+    {
+      "id": "G4-15",
+      "level": "N4",
+      "pattern": "すぎる, やすい / にくい",
+      "register": "P",
+      "firstScene": "D307",
+      "recycledIn": ["D404"]
+    },
+    {
+      "id": "G4-16",
+      "level": "N4",
+      "pattern": "Passive (受身) basics",
+      "register": "P",
+      "firstScene": "D308",
+      "recycledIn": ["D503"]
+    },
+    {
+      "id": "G4-17",
+      "level": "N4",
+      "pattern": "Causative (使役) basics",
+      "register": "P",
+      "firstScene": "D308",
+      "recycledIn": ["D504"]
+    },
+    {
+      "id": "G4-18",
+      "level": "N4",
+      "pattern": "てしまう / ておく / てみる",
+      "register": "P/C",
+      "firstScene": "D309",
+      "recycledIn": ["D405"]
+    },
+    {
+      "id": "G4-19",
+      "level": "N4",
+      "pattern": "ために / ように (purpose)",
+      "register": "P",
+      "firstScene": "D309",
+      "recycledIn": ["D502"]
+    },
+    {
+      "id": "G4-20",
+      "level": "N4",
+      "pattern": "ので / のに / ても",
+      "register": "P",
+      "firstScene": "D310",
+      "recycledIn": ["D504"]
+    },
+    {
+      "id": "G4-21",
+      "level": "N4",
+      "pattern": "かもしれない / はずだ / でしょう",
+      "register": "P",
+      "firstScene": "D310",
+      "recycledIn": ["D405"]
+    },
+    {
+      "id": "G4-22",
+      "level": "N4",
+      "pattern": "場合は / 間に / ながら / とき",
+      "register": "P",
+      "firstScene": "D401",
+      "recycledIn": ["D508"]
+    },
+    {
+      "id": "G4-23",
+      "level": "N4",
+      "pattern": "てほしい / ほうがいい",
+      "register": "P",
+      "firstScene": "D402",
+      "recycledIn": ["D504"]
+    },
+    {
+      "id": "G4-24",
+      "level": "N4",
+      "pattern": "Relative clauses",
+      "register": "P",
+      "firstScene": "D402",
+      "recycledIn": ["D510"]
+    },
+    {
+      "id": "G4-25",
+      "level": "N4",
+      "pattern": "という, こと / の nominalisation",
+      "register": "P",
+      "firstScene": "D403",
+      "recycledIn": ["D510"]
+    },
+    {
+      "id": "G4-26",
+      "level": "N4",
+      "pattern": "Imperative and prohibition (しろ, するな)",
+      "register": "C",
+      "firstScene": "D406",
+      "recycledIn": ["signs", "D508"]
+    },
+    {
+      "id": "G4-27",
+      "level": "N4",
+      "pattern": "かどうか, でも",
+      "register": "P",
+      "firstScene": "D403",
+      "recycledIn": ["D507"]
+    },
+    {
+      "id": "G4-28",
+      "level": "N4",
+      "pattern": "Basic keigo: いらっしゃる, ございます, ご覧になる, 参る, 申す, いたす",
+      "register": "H/Hu",
+      "firstScene": "D308",
+      "recycledIn": ["D309", "D507"]
+    },
+    {
+      "id": "G4-29",
+      "level": "N4",
+      "pattern": "お/ご + noun (honorific prefix)",
+      "register": "H",
+      "firstScene": "D309",
+      "recycledIn": ["D503"]
+    },
+    {
+      "id": "G4-30",
+      "level": "N4",
+      "pattern": "Giving and receiving (あげる くれる もらう) summary",
+      "register": "P",
+      "firstScene": "D306",
+      "recycledIn": ["D509"]
+    },
+    {
+      "id": "G3-01",
+      "level": "N3",
+      "pattern": "ことになっている / ことにしている",
+      "register": "",
+      "firstScene": "D501",
+      "recycledIn": ["D503"]
+    },
+    {
+      "id": "G3-02",
+      "level": "N3",
+      "pattern": "わけだ / わけではない",
+      "register": "",
+      "firstScene": "D502",
+      "recycledIn": ["D510"]
+    },
+    {
+      "id": "G3-03",
+      "level": "N3",
+      "pattern": "はずがない / はずだ (stronger)",
+      "register": "",
+      "firstScene": "D502",
+      "recycledIn": ["D509"]
+    },
+    {
+      "id": "G3-04",
+      "level": "N3",
+      "pattern": "ばかり (just done, only) / ところだ / たところだ",
+      "register": "",
+      "firstScene": "D501",
+      "recycledIn": ["D507"]
+    },
+    {
+      "id": "G3-05",
+      "level": "N3",
+      "pattern": "ついでに / うちに / たびに",
+      "register": "",
+      "firstScene": "D511",
+      "recycledIn": ["D512"]
+    },
+    {
+      "id": "G3-06",
+      "level": "N3",
+      "pattern": "として / によって / に対して / について / にとって",
+      "register": "",
+      "firstScene": "D503",
+      "recycledIn": ["D510"]
+    },
+    {
+      "id": "G3-07",
+      "level": "N3",
+      "pattern": "だけでなく / ばかりでなく / というより",
+      "register": "",
+      "firstScene": "D510",
+      "recycledIn": ["D511"]
+    },
+    {
+      "id": "G3-08",
+      "level": "N3",
+      "pattern": "において / に関して (formal beginnings)",
+      "register": "",
+      "firstScene": "D503",
+      "recycledIn": ["P06"]
+    },
+    {
+      "id": "G3-09",
+      "level": "N3",
+      "pattern": "ようにする / ようになる (habit and change)",
+      "register": "",
+      "firstScene": "D512",
+      "recycledIn": ["D513"]
+    },
+    {
+      "id": "G3-10",
+      "level": "N3",
+      "pattern": "てくる / ていく (direction in time)",
+      "register": "",
+      "firstScene": "D510",
+      "recycledIn": ["D511"]
+    },
+    {
+      "id": "G3-11",
+      "level": "N3",
+      "pattern": "ずに / ないで / ずに済む",
+      "register": "",
+      "firstScene": "D504",
+      "recycledIn": ["D505"]
+    },
+    {
+      "id": "G3-12",
+      "level": "N3",
+      "pattern": "しかない / ほかない / に違いない",
+      "register": "",
+      "firstScene": "D504",
+      "recycledIn": ["D508"]
+    },
+    {
+      "id": "G3-13",
+      "level": "N3",
+      "pattern": "Causative-passive (させられる)",
+      "register": "",
+      "firstScene": "D501",
+      "recycledIn": ["D503"]
+    },
+    {
+      "id": "G3-14",
+      "level": "N3",
+      "pattern": "させていただく / ていただく (humble requests)",
+      "register": "",
+      "firstScene": "D507",
+      "recycledIn": ["P03"]
+    },
+    {
+      "id": "G3-15",
+      "level": "N3",
+      "pattern": "くらい / ほど / さえ / だけ / しか",
+      "register": "",
+      "firstScene": "D509",
+      "recycledIn": ["D510"]
+    },
+    {
+      "id": "G3-16",
+      "level": "N3",
+      "pattern": "ものだ / ことだ / ものか (advice, emotion)",
+      "register": "",
+      "firstScene": "D509",
+      "recycledIn": ["D510"]
+    },
+    {
+      "id": "G3-17",
+      "level": "N3",
+      "pattern": "まま / っぱなし / がち / 気味",
+      "register": "",
+      "firstScene": "D512",
+      "recycledIn": ["D513"]
+    },
+    {
+      "id": "G3-18",
+      "level": "N3",
+      "pattern": "てたまらない / てならない / ずにはいられない",
+      "register": "",
+      "firstScene": "D509",
+      "recycledIn": ["D510"]
+    },
+    {
+      "id": "G3-19",
+      "level": "N3",
+      "pattern": "によると / らしい / とのことだ (reported)",
+      "register": "",
+      "firstScene": "D510",
+      "recycledIn": ["D511"]
+    },
+    {
+      "id": "G3-20",
+      "level": "N3",
+      "pattern": "Conjunctions: しかし ところが したがって そのため それに",
+      "register": "",
+      "firstScene": "D510",
+      "recycledIn": ["D511"]
+    },
+    {
+      "id": "G3-21",
+      "level": "N3",
+      "pattern": "Formal vs casual noun-ending (だ・である style)",
+      "register": "",
+      "firstScene": "D511",
+      "recycledIn": ["D510"]
+    },
+    {
+      "id": "G3-22",
+      "level": "N3",
+      "pattern": "ように (indirect request, wish)",
+      "register": "",
+      "firstScene": "D507",
+      "recycledIn": ["D509"]
+    },
+    {
+      "id": "G3-23",
+      "level": "N3",
+      "pattern": "〜た上で / 〜てからでないと",
+      "register": "",
+      "firstScene": "D503",
+      "recycledIn": ["P08"]
+    },
+    {
+      "id": "G3-24",
+      "level": "N3",
+      "pattern": "かわりに / どころか",
+      "register": "",
+      "firstScene": "D509",
+      "recycledIn": ["D510"]
+    },
+    {
+      "id": "G3-25",
+      "level": "N3",
+      "pattern": "Numbers and counters, advanced (回, 倍, 割, 度)",
+      "register": "",
+      "firstScene": "D506",
+      "recycledIn": ["D510"]
+    },
+    {
+      "id": "G3-26",
+      "level": "N3",
+      "pattern": "Keigo review (sonkeigo/kenjougo verb pairs)",
+      "register": "",
+      "firstScene": "D507",
+      "recycledIn": ["P03"]
+    },
+    {
+      "id": "G3-27",
+      "level": "N3",
+      "pattern": "Conditional nuance: ば / たら / と / なら contrast",
+      "register": "",
+      "firstScene": "D509",
+      "recycledIn": ["D511"]
+    },
+    {
+      "id": "G3-28",
+      "level": "N3",
+      "pattern": "Emphasis and softening: ちょっと, なかなか, まるで, ぜひ",
+      "register": "",
+      "firstScene": "D509",
+      "recycledIn": ["D511"]
+    },
+    {
+      "id": "G3-29",
+      "level": "N3",
+      "pattern": "〜つもりだった / 〜はずだった (past expectation)",
+      "register": "",
+      "firstScene": "D509",
+      "recycledIn": ["D511"]
+    },
+    {
+      "id": "G3-30",
+      "level": "N3",
+      "pattern": "Giving and receiving (advanced) てくださる, ていただく",
+      "register": "",
+      "firstScene": "D507",
+      "recycledIn": ["P03"]
+    },
+    {
+      "id": "G3-31",
+      "level": "N3",
+      "pattern": "〜ことから / 〜ために (cause, reason)",
+      "register": "",
+      "firstScene": "D510",
+      "recycledIn": ["D511"]
+    },
+    {
+      "id": "G3-32",
+      "level": "N3",
+      "pattern": "〜に比べて / 〜のに対して",
+      "register": "",
+      "firstScene": "D510",
+      "recycledIn": ["D511"]
+    },
+    {
+      "id": "G3-33",
+      "level": "N3",
+      "pattern": "〜かのようだ / 〜そうにない",
+      "register": "",
+      "firstScene": "D511",
+      "recycledIn": ["D513"]
+    },
+    {
+      "id": "G3-34",
+      "level": "N3",
+      "pattern": "〜どころではない / 〜わけにはいかない (intro)",
+      "register": "",
+      "firstScene": "D511",
+      "recycledIn": ["D513"]
+    },
+    {
+      "id": "G2-01",
+      "level": "N2",
+      "pattern": "にわたって / をはじめ / をめぐって / を通じて",
+      "register": "",
+      "firstScene": "D601",
+      "recycledIn": ["D605"]
+    },
+    {
+      "id": "G2-02",
+      "level": "N2",
+      "pattern": "に応じて / に基づいて / にしたがって / につれて",
+      "register": "",
+      "firstScene": "D601",
+      "recycledIn": ["D606"]
+    },
+    {
+      "id": "G2-03",
+      "level": "N2",
+      "pattern": "に関して / に際して / に先立って / にあたって",
+      "register": "",
+      "firstScene": "D602",
+      "recycledIn": ["P08"]
+    },
+    {
+      "id": "G2-04",
+      "level": "N2",
+      "pattern": "わけにはいかない / ざるを得ない / ないではいられない",
+      "register": "",
+      "firstScene": "D602",
+      "recycledIn": ["D609"]
+    },
+    {
+      "id": "G2-05",
+      "level": "N2",
+      "pattern": "ものの / にもかかわらず / くせに / ながらも / とはいえ",
+      "register": "",
+      "firstScene": "D603",
+      "recycledIn": ["D610"]
+    },
+    {
+      "id": "G2-06",
+      "level": "N2",
+      "pattern": "かねない / かねる / がたい / 得る / きる / ぬく",
+      "register": "",
+      "firstScene": "D603",
+      "recycledIn": ["D610"]
+    },
+    {
+      "id": "G2-07",
+      "level": "N2",
+      "pattern": "つつ / つつある / つつも",
+      "register": "",
+      "firstScene": "D603",
+      "recycledIn": ["D610"]
+    },
+    {
+      "id": "G2-08",
+      "level": "N2",
+      "pattern": "あげく / 末に / 次第 / とたん / か〜ないかのうちに",
+      "register": "",
+      "firstScene": "D604",
+      "recycledIn": ["D610"]
+    },
+    {
+      "id": "G2-09",
+      "level": "N2",
+      "pattern": "ばかりに / だけに / からこそ / ものか",
+      "register": "",
+      "firstScene": "D604",
+      "recycledIn": ["D611"]
+    },
+    {
+      "id": "G2-10",
+      "level": "N2",
+      "pattern": "ようがない / に限って / にかけては",
+      "register": "",
+      "firstScene": "D605",
+      "recycledIn": ["D611"]
+    },
+    {
+      "id": "G2-11",
+      "level": "N2",
+      "pattern": "に相違ない / にほかならない / に違いない",
+      "register": "",
+      "firstScene": "D605",
+      "recycledIn": ["D612"]
+    },
+    {
+      "id": "G2-12",
+      "level": "N2",
+      "pattern": "ことはない / までもない / かいがある",
+      "register": "",
+      "firstScene": "D606",
+      "recycledIn": ["D612"]
+    },
+    {
+      "id": "G2-13",
+      "level": "N2",
+      "pattern": "ずくめ / まみれ / だらけ / っぽい / めく",
+      "register": "",
+      "firstScene": "D606",
+      "recycledIn": ["D612"]
+    },
+    {
+      "id": "G2-14",
+      "level": "N2",
+      "pattern": "上で / 上に / 上は / うえからは",
+      "register": "",
+      "firstScene": "D607",
+      "recycledIn": ["P09"]
+    },
+    {
+      "id": "G2-15",
+      "level": "N2",
+      "pattern": "がてら / かたがた / 上で (dual purpose)",
+      "register": "",
+      "firstScene": "D607",
+      "recycledIn": ["P05"]
+    },
+    {
+      "id": "G2-16",
+      "level": "N2",
+      "pattern": "ともなると / ともなれば / にもなると",
+      "register": "",
+      "firstScene": "D608",
+      "recycledIn": ["D612"]
+    },
+    {
+      "id": "G2-17",
+      "level": "N2",
+      "pattern": "さえ〜ば / たら最後 / ようものなら",
+      "register": "",
+      "firstScene": "D608",
+      "recycledIn": ["D612"]
+    },
+    {
+      "id": "G2-18",
+      "level": "N2",
+      "pattern": "ながら / つつ (simultaneity, concession)",
+      "register": "",
+      "firstScene": "D608",
+      "recycledIn": ["D612"]
+    },
+    {
+      "id": "G2-19",
+      "level": "N2",
+      "pattern": "をきっかけに / を契機に / を機に",
+      "register": "",
+      "firstScene": "D609",
+      "recycledIn": ["D612"]
+    },
+    {
+      "id": "G2-20",
+      "level": "N2",
+      "pattern": "に伴って / とともに / 一方 / 反面",
+      "register": "",
+      "firstScene": "D609",
+      "recycledIn": ["D612"]
+    },
+    {
+      "id": "G2-21",
+      "level": "N2",
+      "pattern": "ものがある / というものだ / とは限らない",
+      "register": "",
+      "firstScene": "D609",
+      "recycledIn": ["D612"]
+    },
+    {
+      "id": "G2-22",
+      "level": "N2",
+      "pattern": "Formal written style (である, ではなかろうか)",
+      "register": "",
+      "firstScene": "D610",
+      "recycledIn": ["D612"]
+    },
+    {
+      "id": "G2-23",
+      "level": "N2",
+      "pattern": "keigo mastery (ご〜いただく, お〜いただく, 〜でいらっしゃる)",
+      "register": "",
+      "firstScene": "D611",
+      "recycledIn": ["P09"]
+    },
+    {
+      "id": "G2-24",
+      "level": "N2",
+      "pattern": "Business formulae (拝啓/敬具 avoided; modern email forms)",
+      "register": "",
+      "firstScene": "D611",
+      "recycledIn": ["P09"]
+    },
+    {
+      "id": "G2-25",
+      "level": "N2",
+      "pattern": "Passive in news, indirect passive, 受け身 complex",
+      "register": "",
+      "firstScene": "D610",
+      "recycledIn": ["D612"]
+    },
+    {
+      "id": "G2-26",
+      "level": "N2",
+      "pattern": "Nominalisation and noun phrases (こと/の/という/ということ)",
+      "register": "",
+      "firstScene": "D610",
+      "recycledIn": ["D612"]
+    },
+    {
+      "id": "G2-27",
+      "level": "N2",
+      "pattern": "Hedging and softening in meetings (〜かと存じます, 〜かもしれません)",
+      "register": "",
+      "firstScene": "D611",
+      "recycledIn": ["P09"]
+    },
+    {
+      "id": "G2-28",
+      "level": "N2",
+      "pattern": "Evaluation expressions (〜べき, 〜べきではない, 〜に値する)",
+      "register": "",
+      "firstScene": "D610",
+      "recycledIn": ["D612"]
+    },
+    {
+      "id": "G2-29",
+      "level": "N2",
+      "pattern": "〜にしろ / 〜にせよ / 〜にしても",
+      "register": "",
+      "firstScene": "D610",
+      "recycledIn": ["D612"]
+    },
+    {
+      "id": "G2-30",
+      "level": "N2",
+      "pattern": "〜ようでは / 〜ことには / 〜ないことには",
+      "register": "",
+      "firstScene": "D610",
+      "recycledIn": ["D612"]
+    },
+    {
+      "id": "G2-31",
+      "level": "N2",
+      "pattern": "〜に限らず / 〜のみならず / 〜はもとより",
+      "register": "",
+      "firstScene": "D610",
+      "recycledIn": ["D612"]
+    },
+    {
+      "id": "G2-32",
+      "level": "N2",
+      "pattern": "〜かたわら / 〜一方で",
+      "register": "",
+      "firstScene": "D610",
+      "recycledIn": ["D612"]
+    },
+    {
+      "id": "G2-33",
+      "level": "N2",
+      "pattern": "〜をものともせず / 〜をよそに",
+      "register": "",
+      "firstScene": "D610",
+      "recycledIn": ["D612"]
+    },
+    {
+      "id": "G2-34",
+      "level": "N2",
+      "pattern": "〜ずにはおかない / 〜ずにはすまない",
+      "register": "",
+      "firstScene": "D610",
+      "recycledIn": ["D612"]
+    },
+    {
+      "id": "G2-35",
+      "level": "N2",
+      "pattern": "〜といえども / 〜とはいえ",
+      "register": "",
+      "firstScene": "D610",
+      "recycledIn": ["D612"]
+    },
+    {
+      "id": "G2-36",
+      "level": "N2",
+      "pattern": "〜に至るまで / 〜にいたって",
+      "register": "",
+      "firstScene": "D610",
+      "recycledIn": ["D612"]
+    },
+    {
+      "id": "G2-37",
+      "level": "N2",
+      "pattern": "〜ところを / 〜ところで (set expressions)",
+      "register": "",
+      "firstScene": "D610",
+      "recycledIn": ["D612"]
+    },
+    {
+      "id": "G2-38",
+      "level": "N2",
+      "pattern": "〜わけがない / 〜どころか",
+      "register": "",
+      "firstScene": "D610",
+      "recycledIn": ["D612"]
+    },
+    {
+      "id": "G2-39",
+      "level": "N2",
+      "pattern": "〜ものだから / 〜ことだから",
+      "register": "",
+      "firstScene": "D610",
+      "recycledIn": ["D612"]
+    },
+    {
+      "id": "G2-40",
+      "level": "N2",
+      "pattern": "〜際 / 〜にあたって / 〜に際して",
+      "register": "",
+      "firstScene": "D610",
+      "recycledIn": ["D612"]
+    }
+  ],
+  "destinations": [
+    {
+      "id": "D101",
+      "chapter": "CH01",
+      "chapterTitle": "Landing in Japan",
+      "city": "Narita and Chiba",
+      "title": "Arrival hall and signs",
+      "stage": "S0-S1",
+      "grammar": ["G5-01", "G5-04", "G5-07", "G5-26"],
+      "unlock": {
+        "type": "chapter-gate",
+        "requires": null
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D101"]
+    },
+    {
+      "id": "D102",
+      "chapter": "CH01",
+      "chapterTitle": "Landing in Japan",
+      "city": "Narita and Chiba",
+      "title": "Immigration",
+      "stage": "S0-S1",
+      "grammar": ["G5-01", "G5-02", "G5-05", "G5-13"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D101",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D102"]
+    },
+    {
+      "id": "D103",
+      "chapter": "CH01",
+      "chapterTitle": "Landing in Japan",
+      "city": "Narita and Chiba",
+      "title": "Baggage claim and customs",
+      "stage": "S0-S1",
+      "grammar": ["G5-07", "G5-08", "G5-30"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D102",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D103"]
+    },
+    {
+      "id": "D104",
+      "chapter": "CH01",
+      "chapterTitle": "Landing in Japan",
+      "city": "Narita and Chiba",
+      "title": "SIM card and currency exchange",
+      "stage": "S0-S1",
+      "grammar": ["G5-03", "G5-06", "G5-13", "G5-14", "G4-07"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D103",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D104"]
+    },
+    {
+      "id": "D105",
+      "chapter": "CH01",
+      "chapterTitle": "Landing in Japan",
+      "city": "Narita and Chiba",
+      "title": "Train ticket and Narita Express",
+      "stage": "S0-S1",
+      "grammar": ["G5-11", "G5-12", "G5-24"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D104",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D105"]
+    },
+    {
+      "id": "D106",
+      "chapter": "CH01",
+      "chapterTitle": "Landing in Japan",
+      "city": "Narita and Chiba",
+      "title": "The train ride to Tokyo",
+      "stage": "S0-S1",
+      "grammar": ["G5-15", "G5-19"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D105",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D106"]
+    },
+    {
+      "id": "D201",
+      "chapter": "CH02",
+      "chapterTitle": "Discovering Tokyo",
+      "city": "Tokyo",
+      "title": "Hotel check-in (Shinjuku)",
+      "stage": "S1-S2",
+      "grammar": ["G5-02", "G5-11", "G5-24", "G5-30", "G4-28"],
+      "unlock": {
+        "type": "chapter-gate",
+        "requires": "CH01-GATE"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D201"]
+    },
+    {
+      "id": "D202",
+      "chapter": "CH02",
+      "chapterTitle": "Discovering Tokyo",
+      "city": "Tokyo",
+      "title": "Convenience store (7-Eleven, FamilyMart, Lawson)",
+      "stage": "S1-S2",
+      "grammar": ["G5-03", "G5-09", "G5-10", "G5-14", "G5-27", "G5-28", "G5-29"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D201",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D202"]
+    },
+    {
+      "id": "D203",
+      "chapter": "CH02",
+      "chapterTitle": "Discovering Tokyo",
+      "city": "Tokyo",
+      "title": "Shinjuku Station",
+      "stage": "S1-S2",
+      "grammar": ["G5-07", "G5-08", "G5-16", "G5-19", "G5-17"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D202",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D203"]
+    },
+    {
+      "id": "D204",
+      "chapter": "CH02",
+      "chapterTitle": "Discovering Tokyo",
+      "city": "Tokyo",
+      "title": "Shibuya and Hachiko",
+      "stage": "S1-S2",
+      "grammar": ["G5-04", "G5-07", "G5-08", "G5-18"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D203",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D204"]
+    },
+    {
+      "id": "D205",
+      "chapter": "CH02",
+      "chapterTitle": "Discovering Tokyo",
+      "city": "Tokyo",
+      "title": "Ramen shop and ticket machine",
+      "stage": "S1-S2",
+      "grammar": ["G5-09", "G5-17", "G5-23"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D204",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D205"]
+    },
+    {
+      "id": "D206",
+      "chapter": "CH02",
+      "chapterTitle": "Discovering Tokyo",
+      "city": "Tokyo",
+      "title": "Harajuku and Takeshita Street",
+      "stage": "S1-S2",
+      "grammar": ["G5-18", "G5-21", "G5-22"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D205",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D206"]
+    },
+    {
+      "id": "D207",
+      "chapter": "CH02",
+      "chapterTitle": "Discovering Tokyo",
+      "city": "Tokyo",
+      "title": "Akihabara arcade",
+      "stage": "S1-S2",
+      "grammar": ["G5-16", "G5-19", "G5-20", "G4-15"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D206",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D207"]
+    },
+    {
+      "id": "D208",
+      "chapter": "CH02",
+      "chapterTitle": "Discovering Tokyo",
+      "city": "Tokyo",
+      "title": "Akihabara electronics store",
+      "stage": "S1-S2",
+      "grammar": ["G5-03", "G5-22", "G4-14"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D207",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D208"]
+    },
+    {
+      "id": "D209",
+      "chapter": "CH02",
+      "chapterTitle": "Discovering Tokyo",
+      "city": "Tokyo",
+      "title": "Asakusa and Senso-ji",
+      "stage": "S1-S2",
+      "grammar": ["G5-20", "G5-25"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D208",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D209"]
+    },
+    {
+      "id": "D210",
+      "chapter": "CH02",
+      "chapterTitle": "Discovering Tokyo",
+      "city": "Tokyo",
+      "title": "Tsukiji Outer Market",
+      "stage": "S1-S2",
+      "grammar": ["G5-14", "G5-22"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D209",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D210"]
+    },
+    {
+      "id": "D211",
+      "chapter": "CH02",
+      "chapterTitle": "Discovering Tokyo",
+      "city": "Tokyo",
+      "title": "Ginza",
+      "stage": "S1-S2",
+      "grammar": ["G5-22", "G4-28"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D210",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D211"]
+    },
+    {
+      "id": "D212",
+      "chapter": "CH02",
+      "chapterTitle": "Discovering Tokyo",
+      "city": "Tokyo",
+      "title": "Ueno Park and museum",
+      "stage": "S1-S2",
+      "grammar": ["G5-20", "G5-21", "G4-01"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D211",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D212"]
+    },
+    {
+      "id": "D213",
+      "chapter": "CH02",
+      "chapterTitle": "Discovering Tokyo",
+      "city": "Tokyo",
+      "title": "Tokyo Skytree",
+      "stage": "S1-S2",
+      "grammar": ["G5-25", "G4-02"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D212",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D213"]
+    },
+    {
+      "id": "D214",
+      "chapter": "CH02",
+      "chapterTitle": "Discovering Tokyo",
+      "city": "Tokyo",
+      "title": "Tokyo Tower",
+      "stage": "S1-S2",
+      "grammar": ["G4-02", "G4-22"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D213",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D214"]
+    },
+    {
+      "id": "D215",
+      "chapter": "CH02",
+      "chapterTitle": "Discovering Tokyo",
+      "city": "Tokyo",
+      "title": "Odaiba",
+      "stage": "S1-S2",
+      "grammar": ["G5-24", "G4-05"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D214",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D215"]
+    },
+    {
+      "id": "D216",
+      "chapter": "CH02",
+      "chapterTitle": "Discovering Tokyo",
+      "city": "Tokyo",
+      "title": "Yamanote Line loop",
+      "stage": "S1-S2",
+      "grammar": ["G5-24", "G4-13"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D215",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D216"]
+    },
+    {
+      "id": "D217",
+      "chapter": "CH02",
+      "chapterTitle": "Discovering Tokyo",
+      "city": "Tokyo",
+      "title": "Izakaya evening",
+      "stage": "S1-S2",
+      "grammar": ["G5-17", "G5-23", "G4-03"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D216",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D217"]
+    },
+    {
+      "id": "D218",
+      "chapter": "CH02",
+      "chapterTitle": "Discovering Tokyo",
+      "city": "Tokyo",
+      "title": "Making plans in Shibuya cafe",
+      "stage": "S1-S2",
+      "grammar": ["G5-18", "G5-27", "G4-03", "G4-04"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D217",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D218"]
+    },
+    {
+      "id": "D301",
+      "chapter": "CH03",
+      "chapterTitle": "Kyoto",
+      "city": "Kyoto",
+      "title": "Shinkansen to Kyoto",
+      "stage": "S2",
+      "grammar": ["G4-05"],
+      "unlock": {
+        "type": "chapter-gate",
+        "requires": "CH02-GATE"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D301"]
+    },
+    {
+      "id": "D302",
+      "chapter": "CH03",
+      "chapterTitle": "Kyoto",
+      "city": "Kyoto",
+      "title": "Kyoto Station and buses",
+      "stage": "S2",
+      "grammar": ["G4-06", "G5-24"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D301",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D302"]
+    },
+    {
+      "id": "D303",
+      "chapter": "CH03",
+      "chapterTitle": "Kyoto",
+      "city": "Kyoto",
+      "title": "Fushimi Inari",
+      "stage": "S2",
+      "grammar": ["G4-01", "G4-07", "G4-08"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D302",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D303"]
+    },
+    {
+      "id": "D304",
+      "chapter": "CH03",
+      "chapterTitle": "Kyoto",
+      "city": "Kyoto",
+      "title": "Kiyomizu-dera",
+      "stage": "S2",
+      "grammar": ["G4-10", "G4-12"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D303",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D304"]
+    },
+    {
+      "id": "D305",
+      "chapter": "CH03",
+      "chapterTitle": "Kyoto",
+      "city": "Kyoto",
+      "title": "Arashiyama Bamboo Grove",
+      "stage": "S2",
+      "grammar": ["G4-02", "G4-13"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D304",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D305"]
+    },
+    {
+      "id": "D306",
+      "chapter": "CH03",
+      "chapterTitle": "Kyoto",
+      "city": "Kyoto",
+      "title": "Gion and a tea house",
+      "stage": "S2",
+      "grammar": ["G4-11", "G4-30", "G4-28"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D305",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D306"]
+    },
+    {
+      "id": "D307",
+      "chapter": "CH03",
+      "chapterTitle": "Kyoto",
+      "city": "Kyoto",
+      "title": "Nishiki Market",
+      "stage": "S2",
+      "grammar": ["G4-14", "G4-15"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D306",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D307"]
+    },
+    {
+      "id": "D308",
+      "chapter": "CH03",
+      "chapterTitle": "Kyoto",
+      "city": "Kyoto",
+      "title": "Kaiseki restaurant",
+      "stage": "S2",
+      "grammar": ["G4-07", "G4-16", "G4-17", "G4-28"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D307",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D308"]
+    },
+    {
+      "id": "D309",
+      "chapter": "CH03",
+      "chapterTitle": "Kyoto",
+      "city": "Kyoto",
+      "title": "Ryokan stay",
+      "stage": "S2",
+      "grammar": ["G4-05", "G4-09", "G4-18", "G4-19", "G4-29"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D308",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D309"]
+    },
+    {
+      "id": "D310",
+      "chapter": "CH03",
+      "chapterTitle": "Kyoto",
+      "city": "Nara",
+      "title": "Nara day trip",
+      "stage": "S2",
+      "grammar": ["G4-20", "G4-21"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D309",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D310"]
+    },
+    {
+      "id": "D401",
+      "chapter": "CH04",
+      "chapterTitle": "Osaka",
+      "city": "Osaka",
+      "title": "Dotonbori street food",
+      "stage": "S2-S3",
+      "grammar": ["G4-22"],
+      "unlock": {
+        "type": "chapter-gate",
+        "requires": "CH03-GATE"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D401"]
+    },
+    {
+      "id": "D402",
+      "chapter": "CH04",
+      "chapterTitle": "Osaka",
+      "city": "Osaka",
+      "title": "Osaka Castle",
+      "stage": "S2-S3",
+      "grammar": ["G4-23", "G4-24"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D401",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D402"]
+    },
+    {
+      "id": "D403",
+      "chapter": "CH04",
+      "chapterTitle": "Osaka",
+      "city": "Osaka",
+      "title": "Shinsekai and kushikatsu",
+      "stage": "S2-S3",
+      "grammar": ["G4-25", "G4-27"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D402",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D403"]
+    },
+    {
+      "id": "D404",
+      "chapter": "CH04",
+      "chapterTitle": "Osaka",
+      "city": "Osaka",
+      "title": "Kuromon Market",
+      "stage": "S2-S3",
+      "grammar": ["G4-14", "G4-15"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D403",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D404"]
+    },
+    {
+      "id": "D405",
+      "chapter": "CH04",
+      "chapterTitle": "Osaka",
+      "city": "Osaka",
+      "title": "Universal Studios Japan",
+      "stage": "S2-S3",
+      "grammar": ["G4-18", "G4-21"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D404",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D405"]
+    },
+    {
+      "id": "D406",
+      "chapter": "CH04",
+      "chapterTitle": "Osaka",
+      "city": "Osaka",
+      "title": "Shinsaibashi and Den Den Town",
+      "stage": "S2-S3",
+      "grammar": ["G4-12", "G4-13", "G4-26"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D405",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D406"]
+    },
+    {
+      "id": "D407",
+      "chapter": "CH04",
+      "chapterTitle": "Osaka",
+      "city": "Osaka",
+      "title": "Kansai-ben with locals (Obaachan Fumi)",
+      "stage": "S2-S3",
+      "grammar": ["G4-03", "G4-04"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D406",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D407"]
+    },
+    {
+      "id": "D501",
+      "chapter": "CH05",
+      "chapterTitle": "Beyond the Tourist Experience",
+      "city": "Tokyo",
+      "title": "Language school (Haruka)",
+      "stage": "S3",
+      "grammar": ["G3-01", "G3-04", "G3-13"],
+      "unlock": {
+        "type": "chapter-gate",
+        "requires": "CH04-GATE"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D501"]
+    },
+    {
+      "id": "D502",
+      "chapter": "CH05",
+      "chapterTitle": "Beyond the Tourist Experience",
+      "city": "Tokyo",
+      "title": "Real estate agency",
+      "stage": "S3",
+      "grammar": ["G3-02", "G3-03", "G4-09"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D501",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D502"]
+    },
+    {
+      "id": "D503",
+      "chapter": "CH05",
+      "chapterTitle": "Beyond the Tourist Experience",
+      "city": "Tokyo",
+      "title": "Ward office",
+      "stage": "S3",
+      "grammar": ["G3-01", "G3-06", "G3-08", "G3-23"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D502",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D503"]
+    },
+    {
+      "id": "D504",
+      "chapter": "CH05",
+      "chapterTitle": "Beyond the Tourist Experience",
+      "city": "Tokyo",
+      "title": "Clinic",
+      "stage": "S3",
+      "grammar": ["G3-11", "G3-12", "G4-17", "G4-23"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D503",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D504"]
+    },
+    {
+      "id": "D505",
+      "chapter": "CH05",
+      "chapterTitle": "Beyond the Tourist Experience",
+      "city": "Tokyo",
+      "title": "Pharmacy",
+      "stage": "S3",
+      "grammar": ["G3-11", "G3-12"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D504",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D505"]
+    },
+    {
+      "id": "D506",
+      "chapter": "CH05",
+      "chapterTitle": "Beyond the Tourist Experience",
+      "city": "Tokyo",
+      "title": "Bank and post office",
+      "stage": "S3",
+      "grammar": ["G3-25"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D505",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D506"]
+    },
+    {
+      "id": "D507",
+      "chapter": "CH05",
+      "chapterTitle": "Beyond the Tourist Experience",
+      "city": "Tokyo",
+      "title": "Phone calls and reservations",
+      "stage": "S3",
+      "grammar": ["G3-14", "G3-22", "G3-26", "G3-30"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D506",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D507"]
+    },
+    {
+      "id": "D508",
+      "chapter": "CH05",
+      "chapterTitle": "Beyond the Tourist Experience",
+      "city": "Tokyo",
+      "title": "Emergency and earthquake",
+      "stage": "S3",
+      "grammar": ["G3-12", "G4-22", "G4-26"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D507",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D508"]
+    },
+    {
+      "id": "D509",
+      "chapter": "CH05",
+      "chapterTitle": "Beyond the Tourist Experience",
+      "city": "Tokyo",
+      "title": "Making friends",
+      "stage": "S3",
+      "grammar": ["G3-15", "G3-16", "G3-17", "G3-18", "G3-24", "G3-27", "G3-28", "G3-29", "G3-30"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D508",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D509"]
+    },
+    {
+      "id": "D510",
+      "chapter": "CH05",
+      "chapterTitle": "Beyond the Tourist Experience",
+      "city": "Tokyo",
+      "title": "News Desk",
+      "stage": "S3",
+      "grammar": ["G3-06", "G3-07", "G3-10", "G3-19", "G3-20", "G3-31", "G3-32"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D509",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D510"]
+    },
+    {
+      "id": "D511",
+      "chapter": "CH05",
+      "chapterTitle": "Beyond the Tourist Experience",
+      "city": "Tokyo",
+      "title": "Library and bookshop (Reading Room)",
+      "stage": "S3",
+      "grammar": ["G3-05", "G3-21", "G3-33", "G3-34"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D510",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D511"]
+    },
+    {
+      "id": "D512",
+      "chapter": "CH05",
+      "chapterTitle": "Beyond the Tourist Experience",
+      "city": "Hakone",
+      "title": "Hakone onsen trip",
+      "stage": "S3",
+      "grammar": ["G3-05", "G3-09", "G3-17"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D511",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D512"]
+    },
+    {
+      "id": "D513",
+      "chapter": "CH05",
+      "chapterTitle": "Beyond the Tourist Experience",
+      "city": "Sapporo",
+      "title": "Sapporo in winter",
+      "stage": "S3",
+      "grammar": ["G3-09", "G3-17"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D512",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D513"]
+    },
+    {
+      "id": "D601",
+      "chapter": "CH06",
+      "chapterTitle": "Living in Japan (added by design decision)",
+      "city": "Tokyo",
+      "title": "Neighbourhood meeting",
+      "stage": "S3-S4",
+      "grammar": ["G2-01", "G2-02"],
+      "unlock": {
+        "type": "chapter-gate",
+        "requires": "CH05-GATE"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D601"]
+    },
+    {
+      "id": "D602",
+      "chapter": "CH06",
+      "chapterTitle": "Living in Japan (added by design decision)",
+      "city": "Tokyo",
+      "title": "Job onboarding",
+      "stage": "S3-S4",
+      "grammar": ["G2-03", "G2-04"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D601",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D602"]
+    },
+    {
+      "id": "D603",
+      "chapter": "CH06",
+      "chapterTitle": "Living in Japan (added by design decision)",
+      "city": "Tokyo",
+      "title": "Weekly team meeting (Office lane)",
+      "stage": "S3-S4",
+      "grammar": ["G2-05", "G2-06", "G2-07"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D602",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D603"]
+    },
+    {
+      "id": "D604",
+      "chapter": "CH06",
+      "chapterTitle": "Living in Japan (added by design decision)",
+      "city": "Tokyo",
+      "title": "Customer service",
+      "stage": "S3-S4",
+      "grammar": ["G2-08", "G2-09"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D603",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D604"]
+    },
+    {
+      "id": "D605",
+      "chapter": "CH06",
+      "chapterTitle": "Living in Japan (added by design decision)",
+      "city": "Tokyo",
+      "title": "Mobile phone contract",
+      "stage": "S3-S4",
+      "grammar": ["G2-10", "G2-11"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D604",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D605"]
+    },
+    {
+      "id": "D606",
+      "chapter": "CH06",
+      "chapterTitle": "Living in Japan (added by design decision)",
+      "city": "Tokyo",
+      "title": "Local festival committee",
+      "stage": "S3-S4",
+      "grammar": ["G2-12", "G2-13"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D605",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D606"]
+    },
+    {
+      "id": "D607",
+      "chapter": "CH06",
+      "chapterTitle": "Living in Japan (added by design decision)",
+      "city": "Tokyo",
+      "title": "Theatre and museum",
+      "stage": "S3-S4",
+      "grammar": ["G2-14", "G2-15"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D606",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D607"]
+    },
+    {
+      "id": "D608",
+      "chapter": "CH06",
+      "chapterTitle": "Living in Japan (added by design decision)",
+      "city": "Hiroshima",
+      "title": "Business trip: Hiroshima",
+      "stage": "S3-S4",
+      "grammar": ["G2-16", "G2-17", "G2-18"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D607",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D608"]
+    },
+    {
+      "id": "D609",
+      "chapter": "CH06",
+      "chapterTitle": "Living in Japan (added by design decision)",
+      "city": "Tokyo",
+      "title": "Tax and pension",
+      "stage": "S3-S4",
+      "grammar": ["G2-19", "G2-20", "G2-21"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D608",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D609"]
+    },
+    {
+      "id": "D610",
+      "chapter": "CH06",
+      "chapterTitle": "Living in Japan (added by design decision)",
+      "city": "Tokyo",
+      "title": "Editorial study group",
+      "stage": "S3-S4",
+      "grammar": [
+        "G2-22",
+        "G2-25",
+        "G2-26",
+        "G2-27",
+        "G2-28",
+        "G2-29",
+        "G2-30",
+        "G2-31",
+        "G2-32",
+        "G2-33",
+        "G2-34",
+        "G2-35",
+        "G2-36",
+        "G2-37",
+        "G2-38",
+        "G2-39",
+        "G2-40"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D609",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D610"]
+    },
+    {
+      "id": "D611",
+      "chapter": "CH06",
+      "chapterTitle": "Living in Japan (added by design decision)",
+      "city": "Tokyo",
+      "title": "Business dinner",
+      "stage": "S3-S4",
+      "grammar": ["G2-23", "G2-24", "G2-27"],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D610",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D611"]
+    },
+    {
+      "id": "D612",
+      "chapter": "CH06",
+      "chapterTitle": "Living in Japan (added by design decision)",
+      "city": "Tokyo",
+      "title": "Capstone: a week in Japan",
+      "stage": "S3-S4",
+      "grammar": [],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D611",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "scenarioIds": ["sc:D612"]
+    }
+  ],
+  "levels": [
+    {
+      "level": "N5",
+      "cefr": "A1-A2",
+      "kanjiRange": "80-110",
+      "vocabRange": "700-1000",
+      "hoursThirdParty": "150-300",
+      "stage": "S1"
+    },
+    {
+      "level": "N4",
+      "cefr": "A2",
+      "kanjiRange": "280-350",
+      "vocabRange": "1500-1900",
+      "hoursThirdParty": "575-1000",
+      "stage": "S2"
+    },
+    {
+      "level": "N3",
+      "cefr": "B1",
+      "kanjiRange": "600-700",
+      "vocabRange": "3000-3800",
+      "hoursThirdParty": "950-1700",
+      "stage": "S3"
+    },
+    {
+      "level": "N2",
+      "cefr": "B1-B2",
+      "kanjiRange": "950-1100",
+      "vocabRange": "5500-7500",
+      "hoursThirdParty": "1600-2800",
+      "stage": "S4"
+    }
+  ],
+  "unlockRule": {
+    "id": "REQ-GAM-001",
+    "minLearnedPct": 80,
+    "minSuccessfulReviews": 2,
+    "maxCriticalErrors": 2
+  },
+  "adaptiveDifficulty": {
+    "scaffoldAfterMisses": 3,
+    "removeScaffoldAfterFirstTryCorrect": 5,
+    "reintroduceForgotten": true,
+    "weaknessRemedialWithinSessions": 2
+  },
+  "professional": {
+    "modules": [
+      {
+        "id": "P01",
+        "module": "Introducing yourself professionally",
+        "languageFocus": "はじめまして、〜と申します、〜の担当をしております",
+        "requires": "S1 early"
+      },
+      {
+        "id": "P02",
+        "module": "Explaining your role",
+        "languageFocus": "SAP Commerceアーキテクト, 設計 開発 運用, 役割",
+        "requires": "S1"
+      },
+      {
+        "id": "P03",
+        "module": "Basic business politeness",
+        "languageFocus": "ありがとうございます、お願いいたします、少々お待ちください",
+        "requires": "S1"
+      },
+      {
+        "id": "P04",
+        "module": "Project discussion basics",
+        "languageFocus": "案件, 要件, 仕様, スケジュール",
+        "requires": "S2"
+      },
+      {
+        "id": "P05",
+        "module": "Meeting participation",
+        "languageFocus": "確認させてください、〜について質問があります、〜でよろしいでしょうか",
+        "requires": "S2"
+      },
+      {
+        "id": "P06",
+        "module": "Technical questions",
+        "languageFocus": "仕様の確認, エラーの再現手順, 環境 (本番/検証)",
+        "requires": "S2 end"
+      },
+      {
+        "id": "P07",
+        "module": "Explaining technical problems",
+        "languageFocus": "〜が発生しています、原因は〜と考えられます、対応方針",
+        "requires": "S3"
+      },
+      {
+        "id": "P08",
+        "module": "Requirements and estimates",
+        "languageFocus": "要件定義, 見積もり, 工数, 納期",
+        "requires": "S3"
+      },
+      {
+        "id": "P09",
+        "module": "Business email",
+        "languageFocus": "件名, 挨拶, 依頼, お詫び, 結び; templates and checks",
+        "requires": "S3"
+      },
+      {
+        "id": "P10",
+        "module": "Status updates",
+        "languageFocus": "進捗, 完了, 遅延, リスク, 課題",
+        "requires": "S3"
+      },
+      {
+        "id": "P11",
+        "module": "Client communication",
+        "languageFocus": "敬語, クッション言葉, 断り方",
+        "requires": "S3-S4"
+      },
+      {
+        "id": "P12",
+        "module": "Architecture discussion",
+        "languageFocus": "構成, 拡張性, 可用性, 連携, 移行",
+        "requires": "S4"
+      },
+      {
+        "id": "P13",
+        "module": "Timelines and negotiation",
+        "languageFocus": "前倒し, 後ろ倒し, 調整, 合意",
+        "requires": "S4"
+      },
+      {
+        "id": "P14",
+        "module": "Presenting and Q&A",
+        "languageFocus": "本日は〜についてご説明します",
+        "requires": "S4"
+      }
+    ],
+    "unlockRules": {
+      "P01": "after S1 kana mastery and 100 words",
+      "P06": "after N4-level mastery",
+      "P09": "after N3-level mastery"
+    },
+    "glossarySeed": [
+      "EC",
+      "カート",
+      "在庫",
+      "注文",
+      "決済",
+      "配送",
+      "商品マスタ",
+      "価格",
+      "カタログ",
+      "API連携",
+      "本番環境",
+      "検証環境",
+      "リリース",
+      "不具合"
+    ],
+    "p01Sample": "はじめまして。田中商事のアルジュンと申します。SAP Commerceのアーキテクトをしております。どうぞよろしくお願いいたします。"
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nihon-journey/schema/scene.json",
+  "type": "object",
+  "required": [
+    "id",
+    "destination",
+    "title",
+    "objectives",
+    "stages",
+    "explore",
+    "observe",
+    "dialogues",
+    "practise",
+    "mastery",
+    "reviewStatus"
+  ],
+  "properties": {
+    "id": { "type": "string", "pattern": "^sc:D\\d{3}$" },
+    "destination": { "$ref": "defs.json#/$defs/destinationId" },
+    "title": { "type": "string" },
+    "objectives": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "text"],
+        "properties": { "id": { "type": "string", "pattern": "^obj:D\\d{3}-\\d+$" }, "text": { "type": "string" } },
+        "additionalProperties": false
+      }
+    },
+    "stages": { "const": ["explore", "observe", "listen", "understand", "interact", "practise", "retain", "progress"] },
+    "explore": {
+      "type": "object",
+      "required": ["image", "hotspots"],
+      "properties": {
+        "image": { "$ref": "defs.json#/$defs/imageId" },
+        "narration": { "type": "string" },
+        "hotspots": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "vocab", "x", "y"],
+            "properties": {
+              "id": { "type": "string" },
+              "vocab": { "$ref": "defs.json#/$defs/vocabId" },
+              "x": { "type": "number", "minimum": 0, "maximum": 100 },
+              "y": { "type": "number", "minimum": 0, "maximum": 100 }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "observe": { "type": "array", "minItems": 1, "items": { "$ref": "defs.json#/$defs/vocabId" } },
+    "listen": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "ja"],
+        "properties": {
+          "id": { "type": "string" },
+          "ja": { "type": "string" },
+          "reading": { "type": "string" },
+          "audio": { "$ref": "defs.json#/$defs/audioId" },
+          "gist": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "dialogues": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "start", "turns"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^dlg:[A-Za-z0-9_.-]+$" },
+          "start": { "type": "string" },
+          "turns": {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "type": "object",
+              "required": ["id", "speaker"],
+              "properties": {
+                "id": { "type": "string" },
+                "speaker": { "type": "string" },
+                "ja": { "type": "string" },
+                "reading": { "type": "string" },
+                "en": { "type": "string" },
+                "register": { "$ref": "defs.json#/$defs/register" },
+                "audio": { "$ref": "defs.json#/$defs/audioId" },
+                "next": { "type": "string" },
+                "end": { "type": "boolean" },
+                "choices": {
+                  "type": "array",
+                  "minItems": 2,
+                  "items": {
+                    "type": "object",
+                    "required": ["id", "ja", "reading", "correct", "next", "consequence"],
+                    "properties": {
+                      "id": { "type": "string" },
+                      "ja": { "type": "string" },
+                      "reading": { "type": "string" },
+                      "register": { "$ref": "defs.json#/$defs/register" },
+                      "correct": { "type": "boolean" },
+                      "next": { "type": "string" },
+                      "consequence": { "type": "string" },
+                      "critical": { "type": "boolean" }
+                    },
+                    "additionalProperties": false
+                  }
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "practise": { "type": "array", "minItems": 1, "items": { "$ref": "defs.json#/$defs/exerciseId" } },
+    "retain": { "type": "array", "items": { "$ref": "defs.json#/$defs/itemId" } },
+    "culture": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["text", "source"],
+        "properties": { "text": { "type": "string" }, "source": { "type": "string" } },
+        "additionalProperties": false
+      }
+    },
+    "mastery": {
+      "type": "object",
+      "required": ["requiredItems", "minLearnedPct", "maxCriticalErrors", "minSuccessfulReviews"],
+      "properties": {
+        "requiredItems": { "type": "array", "minItems": 1, "items": { "$ref": "defs.json#/$defs/itemId" } },
+        "minLearnedPct": { "type": "number" },
+        "minSuccessfulReviews": { "type": "integer" },
+        "maxCriticalErrors": { "type": "integer" }
+      },
+      "additionalProperties": false
+    },
+    "reviewStatus": { "$ref": "defs.json#/$defs/reviewStatus" },
+    "reviewedBy": { "$ref": "defs.json#/$defs/reviewer" }
+  },
+  "additionalProperties": false
+}

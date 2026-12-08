@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nihon-journey/schema/manifests.json",
+  "$defs": {
+    "audioEntry": {
+      "type": "object",
+      "required": ["id", "textHash", "file", "speaker", "source", "licence"],
+      "properties": {
+        "id": { "$ref": "defs.json#/$defs/audioId" },
+        "textHash": { "type": "string", "pattern": "^sha256:[0-9a-f]{64}$" },
+        "file": { "type": "string" },
+        "durationMs": { "type": "integer", "minimum": 1 },
+        "speaker": { "type": "string" },
+        "source": { "type": "string" },
+        "licence": { "type": "string" },
+        "attribution": { "type": "string" },
+        "slowOf": { "$ref": "defs.json#/$defs/audioId" }
+      },
+      "additionalProperties": false
+    },
+    "imageEntry": {
+      "type": "object",
+      "required": ["id", "file", "alt", "source", "licence"],
+      "properties": {
+        "id": { "$ref": "defs.json#/$defs/imageId" },
+        "file": { "type": "string" },
+        "alt": { "type": "string", "minLength": 1 },
+        "source": { "type": "string" },
+        "licence": { "type": "string" },
+        "attribution": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "audioManifest": {
+      "type": "object",
+      "required": ["schemaVersion", "clips"],
+      "properties": {
+        "schemaVersion": { "$ref": "defs.json#/$defs/semver" },
+        "clips": { "type": "array", "items": { "$ref": "#/$defs/audioEntry" } }
+      },
+      "additionalProperties": false
+    },
+    "imageManifest": {
+      "type": "object",
+      "required": ["schemaVersion", "images"],
+      "properties": {
+        "schemaVersion": { "$ref": "defs.json#/$defs/semver" },
+        "images": { "type": "array", "items": { "$ref": "#/$defs/imageEntry" } }
+      },
+      "additionalProperties": false
+    },
+    "remap": {
+      "type": "object",
+      "required": ["schemaVersion", "remap"],
+      "properties": {
+        "schemaVersion": { "$ref": "defs.json#/$defs/semver" },
+        "remap": { "type": "object", "additionalProperties": { "type": "string" } }
+      },
+      "additionalProperties": false
+    },
+    "packSource": {
+      "type": "object",
+      "required": ["schemaVersion", "packId", "version", "title", "destinations", "scenes", "exercises"],
+      "properties": {
+        "schemaVersion": { "$ref": "defs.json#/$defs/semver" },
+        "packId": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+        "version": { "$ref": "defs.json#/$defs/semver" },
+        "title": { "type": "string" },
+        "destinations": { "type": "array", "items": { "$ref": "defs.json#/$defs/destinationId" } },
+        "requires": { "type": "array", "items": { "type": "string" } },
+        "scenes": { "type": "array", "items": { "type": "object" } },
+        "exercises": { "type": "array", "items": { "type": "object" } }
+      },
+      "additionalProperties": false
+    }
+  }
+}

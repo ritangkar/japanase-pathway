@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nihon-journey/schema/vocabulary.json",
+  "type": "object",
+  "required": [
+    "id",
+    "schemaVersion",
+    "surface",
+    "reading",
+    "pos",
+    "level",
+    "category",
+    "glosses",
+    "register",
+    "trace",
+    "review",
+    "reviewStatus"
+  ],
+  "properties": {
+    "id": { "$ref": "defs.json#/$defs/vocabId" },
+    "schemaVersion": { "$ref": "defs.json#/$defs/semver" },
+    "surface": { "type": "string", "minLength": 1 },
+    "reading": { "$ref": "defs.json#/$defs/kana" },
+    "readingOverride": {
+      "type": "object",
+      "description": "Documents a known analyser error: the declared reading is correct although the build-time analyser predicts something else.",
+      "required": ["analyser", "reason"],
+      "properties": { "analyser": { "$ref": "defs.json#/$defs/kana" }, "reason": { "type": "string", "minLength": 1 } },
+      "additionalProperties": false
+    },
+    "kanjiForms": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["text", "kanji"],
+        "properties": { "text": { "type": "string" }, "kanji": { "type": "array", "items": { "type": "string" } } }
+      }
+    },
+    "pos": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "register": { "$ref": "defs.json#/$defs/register" },
+    "level": { "$ref": "defs.json#/$defs/level" },
+    "category": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Semantic category used for same-category distractors."
+    },
+    "glosses": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["lang", "text"],
+        "properties": { "lang": { "const": "en" }, "text": { "type": "string", "minLength": 1 } }
+      }
+    },
+    "image": { "$ref": "defs.json#/$defs/imageId" },
+    "audio": { "type": "array", "items": { "$ref": "defs.json#/$defs/audioId" } },
+    "trace": { "$ref": "defs.json#/$defs/trace" },
+    "source": {
+      "type": "object",
+      "properties": { "jmdictSeq": { "type": "string" }, "licence": { "type": "string" } }
+    },
+    "confusables": { "type": "array", "items": { "$ref": "defs.json#/$defs/vocabId" } },
+    "review": {
+      "type": "object",
+      "required": ["skills"],
+      "properties": { "skills": { "type": "array", "minItems": 1, "items": { "$ref": "defs.json#/$defs/skill" } } }
+    },
+    "reviewStatus": { "$ref": "defs.json#/$defs/reviewStatus" },
+    "reviewedBy": { "$ref": "defs.json#/$defs/reviewer" }
+  },
+  "additionalProperties": false
+}

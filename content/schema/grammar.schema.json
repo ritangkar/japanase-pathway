@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nihon-journey/schema/grammar.json",
+  "type": "object",
+  "required": [
+    "id",
+    "pattern",
+    "level",
+    "register",
+    "summary",
+    "notes",
+    "examples",
+    "firstScene",
+    "exercises",
+    "trace",
+    "reviewStatus"
+  ],
+  "properties": {
+    "id": { "$ref": "defs.json#/$defs/grammarId" },
+    "pattern": { "type": "string", "minLength": 1 },
+    "level": { "$ref": "defs.json#/$defs/level" },
+    "register": { "$ref": "defs.json#/$defs/register" },
+    "summary": { "type": "string", "minLength": 1 },
+    "notes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["lang", "text"],
+        "properties": { "lang": { "const": "en" }, "text": { "type": "string" } }
+      }
+    },
+    "examples": { "type": "array", "minItems": 2, "items": { "$ref": "defs.json#/$defs/sentenceId" } },
+    "firstScene": { "$ref": "defs.json#/$defs/destinationId" },
+    "recycledIn": { "type": "array", "items": { "type": "string" } },
+    "exercises": { "type": "array", "minItems": 1, "items": { "$ref": "defs.json#/$defs/exerciseId" } },
+    "trace": { "$ref": "defs.json#/$defs/trace" },
+    "reviewStatus": { "$ref": "defs.json#/$defs/reviewStatus" },
+    "reviewedBy": { "$ref": "defs.json#/$defs/reviewer" }
+  },
+  "additionalProperties": false
+}

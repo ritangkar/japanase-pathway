@@ -1,0 +1,293 @@
+{
+  "schemaVersion": "1.0.0",
+  "blueprints": {
+    "D101": [
+      "- **Narrative:** the plane lands; the first signs and announcements.",
+      "- **Activities:** read signs (出口 入口 手荷物 税関 乗り換え); listen to a recorded announcement; find the restroom (お手洗い) and information desk (案内所).",
+      "- **Objectives:** greetings; basic questions; first kana; sign recognition.",
+      "- **Vocabulary:** こんにちは, すみません, ありがとう, はい, いいえ, ここ, どこ, トイレ, 出口, 入口, 案内所, 空港.",
+      "- **Grammar:** G5-01, G5-04, G5-07, G5-26.",
+      "- **Dialogue (D101-DLG-1):** You: すみません、お手洗いはどこですか。 Staff: あちらです。 You: ありがとうございます。",
+      "- **Tasks:** tap-the-sign, announcement gist, kana reading of three signs.",
+      "- **Mastery:** kana set A (あ か さ た な) read at 90%; M-DEFAULT.",
+      "- **Unlock:** first scene, always open."
+    ],
+    "D102": [
+      "- **Narrative:** the booth; an officer asks routine questions.",
+      "- **Language:** self-introduction, purpose, length of stay, lodging.",
+      "- **Vocabulary:** パスポート, 観光, 日間, 泊まる (introduced as ホテルです pattern first), 名前, 国.",
+      "- **Grammar:** G5-01, G5-02, G5-05, G5-13.",
+      "- **Dialogue (D102-DLG-1):**",
+      "  - 係官: パスポートを見せてください。",
+      "  - You: はい、どうぞ。",
+      "  - 係官: 日本へ来た目的は何ですか。",
+      "  - You: 観光です。",
+      "  - 係官: 何日間いますか。",
+      "  - You: 十四日間です。",
+      "  - 係官: どこに泊まりますか。",
+      "  - You: 東京のホテルです。",
+      "- **Branching:** answering with the wrong purpose word triggers a clarifying question; silence triggers the officer's slower repeat.",
+      "- **Mastery:** numbers 1 to 20 recall at 80%; self-introduction produced from a choice set; M-DEFAULT."
+    ],
+    "D103": [
+      "- **Activities:** find your belt (荷物受取所), declare items (申告するものはありますか。 いいえ、ありません。), fill a customs form (kana and block-letter name, address).",
+      "- **Vocabulary:** 荷物, かばん, 申告, お土産, 食べ物, 現金.",
+      "- **Grammar:** G5-07, G5-08, G5-30.",
+      "- **Tasks:** form completion in Japanese kana; sort items into 申告 / 申告なし."
+    ],
+    "D104": [
+      "- **Activities:** buy a SIM or eSIM at a counter; exchange money; read prices.",
+      "- **Vocabulary:** SIMカード, 両替, 円, いくら, 一日, 一週間, データ, パスポート, 現金, カード.",
+      "- **Grammar:** G5-03, G5-06, G5-13, G5-14.",
+      "- **Dialogue (D104-DLG-1):** You: すみません、このSIMカードはいくらですか。 Staff: 三千円です。 You: カードで払えますか。 Staff: はい、大丈夫です。 (Note: 払えます is potential; shown as a set phrase, G4-07 formally later.)",
+      "- **Mastery:** numbers to 10,000; price reading at 85%."
+    ],
+    "D105": [
+      "- **Activities:** use the ticket machine or counter; choose Narita Express (N'EX) to Shinjuku; platform and seat.",
+      "- **Vocabulary:** 切符, 電車, ホーム, 番線, 新宿, 東京, 片道, 往復, 指定席, 自由席.",
+      "- **Grammar:** G5-11, G5-12, G5-24.",
+      "- **Dialogue:** You: 新宿まで、片道、大人一枚、お願いします。 Staff: 指定席ですか、自由席ですか。 You: 指定席をお願いします。",
+      "- **Tasks:** ticket machine simulation; read a ticket; platform sign reading."
+    ],
+    "D106": [
+      "- **Activities:** listen to announcements (next stop, doors, caution), find your seat, ask a neighbour.",
+      "- **Vocabulary:** 次, 駅, 到着, 出発, 右側, 左側, ドア, 注意.",
+      "- **Grammar:** G5-15, G5-19.",
+      "- **Mastery (Chapter 1 gate):** gate scene mixing 25 items from D101 to D106; kana A to N read at 90%; unlock Chapter 2."
+    ],
+    "D201": [
+      "- **Narrative:** Mizuki checks you in; you meet her again later.",
+      "- **Activities:** reservation check, check-in card, breakfast times, request (towel, late checkout), problem (booking not found).",
+      "- **Vocabulary:** 予約, 名前, 部屋, 鍵, 朝食, 時, 階, タオル, エレベーター.",
+      "- **Grammar:** G5-02, G5-11, G5-24, G5-30, G4-28 (set phrases like かしこまりました).",
+      "- **Dialogue (D201-DLG-1):** 受付: ご予約のお名前をお願いします。 You: アルジュンです。 受付: はい、お待ちしておりました。 朝食は七時から十時までです。",
+      "- **Branching:** booking-not-found path teaches clarifying and requesting a check."
+    ],
+    "D202": [
+      "- **Activities:** pick food and drinks, bags, heating, payment (cash, card, IC card, QR), points card, quantities.",
+      "- **Vocabulary:** お水, お茶, おにぎり, お弁当, 袋, 温める, 箸, 現金, カード, ポイントカード, 〜円, 〜個.",
+      "- **Grammar:** G5-03, G5-09, G5-10, G5-14, G5-27, G5-28, G5-29.",
+      "- **Dialogue (D202-DLG-1):**",
+      "  - 店員: いらっしゃいませ。袋はいりますか。",
+      "  - You: はい、お願いします。",
+      "  - 店員: お弁当は温めますか。",
+      "  - You: はい、お願いします。",
+      "  - 店員: お支払いはどうしますか。",
+      "  - You: 現金でお願いします。",
+      "- **Image-first vocabulary example:** photo of bottled water → お水 / おみず (English \"water\" only after a tap).",
+      "- **Tasks:** label reading (賞味期限, 要冷蔵), basket building with spoken quantity."
+    ],
+    "D203": [
+      "- **Activities:** read line boards, exits (東口, 西口, 南口), buy an IC card, ask for directions, announcements.",
+      "- **Vocabulary:** 線, 〜行き, 乗り換え, 改札, 出口, 東口, 西口, 南口, 階段, エスカレーター, 次の電車.",
+      "- **Grammar:** G5-07, G5-08, G5-16, G5-19.",
+      "- **Dialogue:** You: すみません、渋谷へ行きたいです。 駅員: 山手線の外回りです。 三番線です。 You: ありがとうございます。(Uses G5-17 as a set pattern.)",
+      "- **Mastery:** read 10 station boards at 85%; announcement gist at 75%."
+    ],
+    "D204": [
+      "- **Activities:** meet someone at the Hachiko statue; give and follow directions; talk about location.",
+      "- **Vocabulary:** 交差点, 銅像, 待ち合わせ, 前, 後ろ, 隣, 向こう, 渡る.",
+      "- **Grammar:** G5-04, G5-07, G5-08, G5-18."
+    ],
+    "D205": [
+      "- **Activities:** order via a ticket machine, choose noodles firmness, ask what's in it, special requests, allergy statement.",
+      "- **Vocabulary:** ラーメン, 醤油, 味噌, 塩, 大盛り, 替え玉, 食券, 水, 辛い, 肉, 野菜, アレルギー.",
+      "- **Grammar:** G5-09, G5-17, G5-23.",
+      "- **Dialogue:** 店員: いらっしゃいませ。食券をお願いします。 You: 醤油ラーメンを一つお願いします。 店員: 麺の硬さはどうしますか。 You: 普通でお願いします。"
+    ],
+    "D206": [
+      "- **Activities:** crepes, clothes shopping, compliments, inviting a friend.",
+      "- **Vocabulary:** 服, 靴, サイズ, 試着, かわいい, 高い, 安い, 色.",
+      "- **Grammar:** G5-18, G5-21, G5-22."
+    ],
+    "D207": [
+      "- **Activities:** change money into tokens, ask staff how a machine works, read instructions, play a prize game, handle a stuck machine.",
+      "- **Vocabulary:** ゲームセンター, クレーンゲーム, 百円玉, 両替機, 景品, 取る, 押す, 動かない, 店員さん.",
+      "- **Grammar:** G5-16, G5-19, G5-20, G4-15 (preview).",
+      "- **Dialogue:** You: すみません、このゲームはどうやって遊びますか。 店員: 百円を入れて、ボタンを押してください。 You: 機械が動きません。 店員: 少々お待ちください。"
+    ],
+    "D208": [
+      "- **Activities:** ask about products, tax-free shopping, compare models, warranty.",
+      "- **Vocabulary:** カメラ, パソコン, 充電器, 在庫, 免税, 保証, 新しい, 古い.",
+      "- **Grammar:** G5-03, G5-22, G4-14."
+    ],
+    "D209": [
+      "- **Activities:** purify at the temizuya, offering, omikuji, photo etiquette, ask permission.",
+      "- **Vocabulary:** 神社, お寺, 手水舎, お賽銭, おみくじ, 写真, 入る, 触る.",
+      "- **Grammar:** G5-20, G5-25.",
+      "- **Cultural note cards:** shrine versus temple etiquette (original text, checked against a reputable source before release [U])."
+    ],
+    "D210": [
+      "- **Activities:** sample food, ask what something is, buy by weight and count.",
+      "- **Vocabulary:** 魚, 寿司, 卵焼き, 〜個, 〜本, 〜パック, おすすめ, 新鮮.",
+      "- **Grammar:** G5-14, G5-22."
+    ],
+    "D211": [
+      "- **Activities:** department store, gift wrapping, polite service language.",
+      "- **Vocabulary:** 贈り物, 包装, 袋, 化粧品, 免税, ご自宅用.",
+      "- **Grammar:** G5-22, G4-28 (receiving keigo)."
+    ],
+    "D212": [
+      "- **Activities:** tickets, \"may I take photos,\" plans for the day; first past-experience sentences.",
+      "- **Vocabulary:** 公園, 美術館, 入場料, 学生, 大人, 撮影禁止, 動物園.",
+      "- **Grammar:** G5-20, G5-21, G4-01."
+    ],
+    "D213": [
+      "- **Activities:** reserve a time, describe the view, weather.",
+      "- **Vocabulary:** 展望台, 高い, 天気, 晴れ, 曇り, 雨, 見える.",
+      "- **Grammar:** G5-25, G4-02."
+    ],
+    "D214": [
+      "- **Activities:** history in simple sentences, buying souvenirs.",
+      "- **Vocabulary:** 建てる (passive-free), 昔, 夜, ライトアップ, お土産.",
+      "- **Grammar:** G4-02, G4-22."
+    ],
+    "D215": [
+      "- **Activities:** monorail (ゆりかもめ), shopping mall, plan a day trip.",
+      "- **Vocabulary:** 海, 橋, モノレール, 乗り物, 時間がかかる.",
+      "- **Grammar:** G5-24, G4-05."
+    ],
+    "D216": [
+      "- **Activities:** read the full loop, plan stops, recover from going the wrong way.",
+      "- **Vocabulary:** 外回り, 内回り, 一周, 〜駅, 終電, 始発.",
+      "- **Grammar:** G5-24, G4-13 (preview with たら)."
+    ],
+    "D217": [
+      "- **Activities:** group order, sharing plates, 乾杯, splitting the bill.",
+      "- **Vocabulary:** 居酒屋, 飲み物, ビール, 焼き鳥, お通し, 割り勘, お会計.",
+      "- **Grammar:** G5-17, G5-23, G4-03 (casual speech exposure)."
+    ],
+    "D218": [
+      "- **Activities:** casual conversation with Mizuki: hobbies, weekend plans, politely declining.",
+      "- **Vocabulary:** 趣味, 週末, 映画, 忙しい, 暇, 一緒に.",
+      "- **Grammar:** G5-18, G5-27, G4-03, G4-04.",
+      "- **Chapter 2 gate:** simulated day in Tokyo with 12 branching decisions; N5 mock (original items) at 70%; unlock Chapter 3."
+    ],
+    "D301": [
+      "- Reserved and unreserved seats, ekiben, announcements. Vocab: 新幹線, 指定席, 弁当, 窓側, 通路側, 遅れ. Grammar: G4-05."
+    ],
+    "D302": [
+      "- Bus lines, IC cards on buses, asking drivers. Grammar: G4-06 (なければならない, e.g. 降りる前に), G5-24."
+    ],
+    "D303": ["- Hiking, time and distance, vows and offerings, \"have you been?\" Grammar: G4-01, G4-07, G4-08."],
+    "D304": ["- Describing views, seasons, intention. Grammar: G4-10, G4-12."],
+    "D305": ["- Descriptive language, nature vocabulary, conditionals for weather. Grammar: G4-02, G4-13."],
+    "D306": ["- Tea ceremony etiquette, giving and receiving, polite requests. Grammar: G4-11, G4-30, G4-28."],
+    "D307": ["- Tasting, describing flavours, \"looks tasty,\" \"too salty.\" Grammar: G4-14, G4-15."],
+    "D308": ["- Reservation, set course, allergies, polite keigo at table. Grammar: G4-07, G4-16, G4-17, G4-28."],
+    "D309": ["- Check-in, futon, bath rules, meal times, requests. Grammar: G4-05, G4-09, G4-18, G4-19, G4-29."],
+    "D310": [
+      "- Deer feeding rules, temple history, reasons and consequences. Grammar: G4-20, G4-21.",
+      "- **Chapter 3 gate:** N4 mock sections at 70%; full dialogue with Mizuki by phone; unlock Chapter 4."
+    ],
+    "D401": [
+      "- Queueing, ordering takoyaki, handling a wait. Grammar: G4-22. Vocabulary: たこ焼き, 並ぶ, 熱い, 爪楊枝."
+    ],
+    "D402": ["- History in simple relative clauses, opening hours, rules. Grammar: G4-23, G4-24."],
+    "D403": ["- Local etiquette (no double-dipping rule shown on signs), casual conversation. Grammar: G4-25, G4-27."],
+    "D404": ["- Bargaining language, comparing, recommendations. Grammar: G4-14, G4-15."],
+    "D405": ["- Queues, attractions, rules, lost items, regrets (てしまう). Grammar: G4-18, G4-21."],
+    "D406": ["- Shopping with conditions, technology vocabulary. Grammar: G4-12, G4-13, G4-26."],
+    "D407": [
+      "- Recognition of common Kansai forms (おおきに, ほんま, ええ, あかん, 〜やん, 〜へん) with standard equivalents; exposure not production. Grammar: G4-03, G4-04.",
+      "- **Chapter 4 gate:** N4 full mock at 75% and N3 preview items; unlock Chapter 5. (D408 removed; Hiroshima appears in Chapter 6.)"
+    ],
+    "D501": [
+      "Narrative: Placement chat, class rules, homework",
+      "Key tasks: Self-introduction, schedule, asking about homework",
+      "Grammar: G3-01, G3-04, G3-13"
+    ],
+    "D502": [
+      "Narrative: Renting a room",
+      "Key tasks: Requirements, budget, contract terms, deposit (敷金, 礼金)",
+      "Grammar: G3-02, G3-03, G4-09"
+    ],
+    "D503": [
+      "Narrative: Resident registration (住民登録), health insurance",
+      "Key tasks: Forms, queue ticket, documents needed",
+      "Grammar: G3-01, G3-06, G3-08, G3-23"
+    ],
+    "D504": [
+      "Narrative: Fever, describing symptoms",
+      "Key tasks: Reception, symptoms, instructions, prescription",
+      "Grammar: G3-11, G3-12, G4-17, G4-23"
+    ],
+    "D505": [
+      "Narrative: Dosing instructions",
+      "Key tasks: Reading labels, asking about side effects",
+      "Grammar: G3-11, G3-12"
+    ],
+    "D506": [
+      "Narrative: Opening an account, sending a parcel",
+      "Key tasks: Forms, ID, fees, delivery options",
+      "Grammar: G3-25"
+    ],
+    "D507": [
+      "Narrative: Booking an appointment by phone",
+      "Key tasks: Business-light keigo, repeating info",
+      "Grammar: G3-14, G3-22, G3-26, G3-30"
+    ],
+    "D508": [
+      "Narrative: Earthquake drill, calling 119/110",
+      "Key tasks: Short clear statements, evacuation signs",
+      "Grammar: G3-12, G4-22, G4-26"
+    ],
+    "D509": [
+      "Narrative: Hobby circle and home visit",
+      "Key tasks: Opinions, feelings, small talk, invitations",
+      "Grammar: G3-15 to G3-18, G3-24, G3-27 to G3-30"
+    ],
+    "D510": [
+      "Narrative: News broadcast in simplified original text",
+      "Key tasks: Gist, numbers, cause and effect",
+      "Grammar: G3-06, G3-07, G3-10, G3-19, G3-20, G3-31, G3-32"
+    ],
+    "D511": [
+      "Narrative: Graded reading",
+      "Key tasks: Articles, essays, notices",
+      "Grammar: G3-05, G3-21, G3-33, G3-34"
+    ],
+    "D512": ["Narrative: Weekend away", "Key tasks: Bathing rules, travel plans", "Grammar: G3-05, G3-09, G3-17"],
+    "D513": ["Narrative: Weather, snow festival", "Key tasks: Descriptions and preferences", "Grammar: G3-09, G3-17"],
+    "D601": [
+      "Narrative: Discussing garbage rules and noise",
+      "Key tasks: Opinions, agreement, polite disagreement",
+      "Grammar: G2-01, G2-02"
+    ],
+    "D602": [
+      "Narrative: First day, rules, introductions",
+      "Key tasks: Formal introductions, instructions",
+      "Grammar: G2-03, G2-04"
+    ],
+    "D603": ["Narrative: Status and questions", "Key tasks: Reporting, asking, hedging", "Grammar: G2-05 to G2-07"],
+    "D604": [
+      "Narrative: A complaint or return",
+      "Key tasks: Explain a problem, request action",
+      "Grammar: G2-08, G2-09"
+    ],
+    "D605": ["Narrative: Plans and fine print", "Key tasks: Reading terms", "Grammar: G2-10, G2-11"],
+    "D606": ["Narrative: Planning and roles", "Key tasks: Delegating, scheduling", "Grammar: G2-12, G2-13"],
+    "D607": ["Narrative: Reviews and critique", "Key tasks: Describing and evaluating", "Grammar: G2-14, G2-15"],
+    "D608": [
+      "Narrative: Shinkansen, hotel, client dinner",
+      "Key tasks: Travel keigo, Miyajima outing",
+      "Grammar: G2-16 to G2-18"
+    ],
+    "D609": ["Narrative: Letters and forms", "Key tasks: Reading official letters", "Grammar: G2-19 to G2-21"],
+    "D610": [
+      "Narrative: Newspaper-style reading and debate",
+      "Key tasks: Argument structure",
+      "Grammar: G2-22, G2-25 to G2-40"
+    ],
+    "D611": [
+      "Narrative: Etiquette, keigo, small talk",
+      "Key tasks: Toasts, refusals, hierarchy",
+      "Grammar: G2-23, G2-24, G2-27"
+    ],
+    "D612": [
+      "Narrative: Integrated week mixing all skills",
+      "Key tasks: 12 scenarios, no hints, mixed review",
+      "Grammar: all stages"
+    ]
+  }
+}

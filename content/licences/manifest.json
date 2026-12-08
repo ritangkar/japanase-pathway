@@ -1,5 +1,61 @@
 {
   "schemaVersion": "1.0.0",
-  "note": "Every file under content/ (except this licences folder's own files) needs an entry here. Globs allowed: a trailing /** covers a folder.",
-  "entries": [{ "path": "content/licences/**", "licence": "LIC-ORIGINAL", "author": "project" }]
+  "note": "Every file under content/ needs an entry here. A trailing /** covers a folder. Audio and image ASSET files must be listed individually (or by a folder entry whose licence genuinely applies to all of them) and each clip/image record also carries its own licence id, which the guard checks.",
+  "entries": [
+    {
+      "path": "content/schema/**",
+      "licence": "LIC-ORIGINAL",
+      "author": "project"
+    },
+    {
+      "path": "content/licences/**",
+      "licence": "LIC-ORIGINAL",
+      "author": "project"
+    },
+    {
+      "path": "content/reference/**",
+      "licence": "LIC-ORIGINAL",
+      "author": "project (extracted from the project spec)"
+    },
+    {
+      "path": "content/lexicon/vocab.json",
+      "licence": "LIC-ORIGINAL",
+      "author": "project"
+    },
+    {
+      "path": "content/lexicon/kanji.json",
+      "licence": "LIC-ORIGINAL",
+      "author": "project"
+    },
+    {
+      "path": "content/lexicon/grammar.json",
+      "licence": "LIC-ORIGINAL",
+      "author": "project"
+    },
+    {
+      "path": "content/lexicon/sentences.json",
+      "licence": "LIC-ORIGINAL",
+      "author": "project"
+    },
+    {
+      "path": "content/audio/audio-manifest.json",
+      "licence": "LIC-ORIGINAL",
+      "author": "project"
+    },
+    {
+      "path": "content/images/image-manifest.json",
+      "licence": "LIC-ORIGINAL",
+      "author": "project"
+    },
+    {
+      "path": "content/remap.json",
+      "licence": "LIC-ORIGINAL",
+      "author": "project"
+    },
+    {
+      "path": "content/id-registry.json",
+      "licence": "LIC-ORIGINAL",
+      "author": "project"
+    }
+  ]
 }

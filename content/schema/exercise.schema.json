@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nihon-journey/schema/exercise.json",
+  "type": "object",
+  "required": ["id", "type", "skill", "prompt", "answer", "targets", "feedback", "reviewStatus"],
+  "properties": {
+    "id": { "$ref": "defs.json#/$defs/exerciseId" },
+    "type": {
+      "enum": [
+        "image-recognition",
+        "audio-recognition",
+        "matching",
+        "sentence-building",
+        "listening-discrimination",
+        "cloze",
+        "sign-reading",
+        "response-selection",
+        "shadowing",
+        "speaking",
+        "recall",
+        "kana-input",
+        "typing"
+      ]
+    },
+    "skill": { "$ref": "defs.json#/$defs/skill" },
+    "prompt": {
+      "type": "object",
+      "properties": {
+        "text": { "type": "string" },
+        "image": { "$ref": "defs.json#/$defs/imageId" },
+        "audio": { "$ref": "defs.json#/$defs/audioId" },
+        "tts": { "type": "string", "description": "Japanese text to speak with device TTS when no clip exists." },
+        "instruction": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "options": { "type": "array", "minItems": 2, "maxItems": 8, "items": { "type": "string", "minLength": 1 } },
+    "answer": { "type": "array", "minItems": 1, "items": { "type": ["integer", "string"] } },
+    "acceptedAnswers": { "type": "array", "items": { "type": "string" } },
+    "distractorRule": { "enum": ["same-category", "similar-sound", "similar-shape", "manual"] },
+    "distractorNote": { "type": "string" },
+    "targets": { "type": "array", "minItems": 1, "items": { "$ref": "defs.json#/$defs/itemId" } },
+    "feedback": {
+      "type": "object",
+      "required": ["wrong"],
+      "properties": { "wrong": { "type": "string", "minLength": 1 }, "right": { "type": "string" } },
+      "additionalProperties": false
+    },
+    "critical": { "type": "boolean", "description": "A wrong answer counts as a critical error for mastery." },
+    "reviewStatus": { "$ref": "defs.json#/$defs/reviewStatus" },
+    "reviewedBy": { "$ref": "defs.json#/$defs/reviewer" }
+  },
+  "additionalProperties": false
+}
