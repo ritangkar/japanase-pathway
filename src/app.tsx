@@ -1,36 +1,26 @@
 import { route } from './router';
-import { needRefresh, offlineReady, applyUpdate } from './sw-register';
-import { APP_VERSION } from './util/version';
-
-function Shell() {
-  return (
-    <main id="main" tabIndex={-1}>
-      <h1>Nihon Journey</h1>
-      <p lang="ja" class="ja">
-        日本の旅
-      </p>
-      <p>
-        The app shell is installed. Lessons, the journey map and reviews arrive in later phases; nothing here is a
-        placeholder for them yet.
-      </p>
-      <dl class="status">
-        <dt>Version</dt>
-        <dd>{APP_VERSION}</dd>
-        <dt>Offline</dt>
-        <dd>{offlineReady.value ? 'Ready: the app opens without a connection.' : 'Preparing offline copy…'}</dd>
-      </dl>
-    </main>
-  );
-}
+import { needRefresh, applyUpdate } from './sw-register';
+import { dbError, onboarded, ready } from './state/app';
+import { TabBar, Toast } from './ui/components';
+import { Onboarding } from './ui/screens/Onboarding';
+import { Today } from './ui/screens/Today';
+import { Journey } from './ui/screens/Journey';
+import { Scene } from './ui/screens/Scene';
+import { ReviewHub, ReviewSession } from './ui/screens/Review';
+import { ProgressTab } from './ui/screens/ProgressTab';
+import { KanaHub, KanaLearn, MoraTrainer } from './ui/screens/Kana';
+import { About, More, Settings } from './ui/screens/More';
+import { Backup } from './ui/screens/Backup';
+import type { Script } from './kana/data';
 
 function NotFound({ path }: { path: string }) {
   return (
-    <main id="main" tabIndex={-1}>
+    <main id="main" tabIndex={-1} class="page">
       <h1>Page not found</h1>
       <p>
         There is no page at <code>{path}</code>.
       </p>
-      <a href="#/">Back to start</a>
+      <a href="#/">Back to today</a>
     </main>
   );
 }
@@ -47,14 +37,72 @@ function UpdatePrompt() {
   );
 }
 
+const isScript = (s: string | undefined): s is Script => s === 'hiragana' || s === 'katakana';
+
+function Screen() {
+  const { path, segments: s } = route.value;
+  const [a, b, c] = s;
+  if (path === '/') return <Today />;
+  if (path === '/onboarding') return <Onboarding />;
+  if (a === 'journey') return <Journey />;
+  if (a === 'scene' && b) return <Scene id={b} />;
+  if (a === 'review') return b === 'session' ? <ReviewSession /> : <ReviewHub />;
+  if (a === 'kana') {
+    if (b === 'moras') return <MoraTrainer />;
+    if (isScript(b) && c) return <KanaLearn script={b} rowId={c} />;
+    return <KanaHub {...(isScript(b) ? { script: b } : {})} />;
+  }
+  if (a === 'progress') return <ProgressTab />;
+  if (a === 'more') {
+    if (b === 'settings') return <Settings />;
+    if (b === 'backup') return <Backup />;
+    if (b === 'about') return <About />;
+    return <More />;
+  }
+  return <NotFound path={path} />;
+}
+
 export function App() {
-  const { path } = route.value;
+  const { path, segments } = route.value;
+  const skip = (
+    <a class="skip" href="#main" onClick={(e) => (e.preventDefault(), document.getElementById('main')?.focus())}>
+      Skip to content
+    </a>
+  );
+  if (dbError.value)
+    return (
+      <>
+        {skip}
+        <main id="main" tabIndex={-1} class="page">
+          <h1>Storage unavailable</h1>
+          <p>
+            Nihon Journey keeps your progress in this browser’s storage, which could not be opened: {dbError.value}.
+            Private browsing modes often block it. Try a normal window.
+          </p>
+        </main>
+      </>
+    );
+  if (!ready.value)
+    return (
+      <>
+        {skip}
+        <main id="main" tabIndex={-1} class="page">
+          <p class="muted">Loading…</p>
+        </main>
+      </>
+    );
+  // First run: everything leads to onboarding until it is finished.
+  if (onboarded.value === false && path !== '/onboarding') {
+    location.replace('#/onboarding');
+    return null;
+  }
+  const hideTabs = path === '/onboarding' || segments[0] === 'scene';
   return (
     <>
-      <a class="skip" href="#main" onClick={(e) => (e.preventDefault(), document.getElementById('main')?.focus())}>
-        Skip to content
-      </a>
-      {path === '/' ? <Shell /> : <NotFound path={path} />}
+      {skip}
+      <Screen />
+      {!hideTabs && <TabBar />}
+      <Toast />
       <UpdatePrompt />
     </>
   );

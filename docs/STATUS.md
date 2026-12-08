@@ -1,6 +1,6 @@
 # Status
 
-Last updated: end of PH3.
+Last updated: end of PH4.
 
 ## Implemented
 
@@ -15,13 +15,19 @@ Last updated: end of PH3.
 
 - PH3 learning engine (no UI yet): FSRS scheduler per item and skill (`ts-fsrs` behind a pure adapter), mastery (item learned, M-DEFAULT destination rule), unlock chain and chapter-gate thresholds, adaptive scaffolding, weakness and remedial selection, daily session planner (time-budget aware, new-item budget 12/1/3, backlog protection, interleaving), streaks with rest days and freezes, XP constants, and IndexedDB glue (`submitReview`, `refreshProgress`, scene and gate results). 45 more unit tests including the properties "review never yields a past due date" and "unlock never occurs when mastery rules fail".
 
+- PH4 app shell and S0: first-run onboarding (daily time, goal dates, sound check, storage persistence, install help), tab bar, Today (daily plan from the planner, due count, streak, backup reminder), Journey map of all 66 destinations with lock reasons and per-chapter explicit download, scene player (explore, observe, listen, branching dialogue with critical-error tracking, scored practice, retain, culture) driven by pack content, review centre and review session (kana and vocabulary questions from due items), Progress (real counts only; JLPT hour ranges labelled as third-party estimates), kana trainer (hiragana and katakana by row, mora-beat trainer, romaji IME input), settings, backup and restore UI, About. Audio: bundled clip, then device Japanese TTS, then text with a notice; 0.7× speed; recorder for self-listening. Checked: 139 unit tests, 17 Playwright tests (first run, kana quiz at 390 px with persistence across reload, offline, axe on 10 screens), JS 49 KB gzip.
+
 ## Partial
+
+- The scene player and exercise runner are covered by unit tests of their mapping logic only. No chapter content exists yet, so they have never run against a real scene in a browser; PH5 is where they get end-to-end coverage.
+- Shadowing and speaking exercise types are not scored (the app does not grade pronunciation); the scene player skips them.
+- Review sessions rate answers Good/Again only; peeks and scaffolds are not yet surfaced in the question UI.
 
 - Deployment: workflows are written but have not run on GitHub yet; Pages must be enabled (see `DEPLOYMENT.md`).
 
 ## Not yet implemented
 
-Everything user-facing beyond the shell: backup/restore screen and settings (data layer exists, no UI; PH4), onboarding, tabs, dashboard, journey map, scenes, kana trainer, SRS, review centre, listening lab, grammar and kanji screens, JLPT progress, achievements, journal, professional lane, content packs, audio. Phases PH1 to PH10.
+Listening lab, grammar library and kanji screens, JLPT progress screen with projected dates, achievements, journal, professional lane, mock exams, announcement simulator (PH5 to PH9). Also not implemented: Noto Sans JP font subsetting (system Japanese font stack is used), the sound-check demo of REQ-ONB-002 beyond a single TTS test phrase, File System Access auto-save, sound effects.
 
 ## Content coverage
 

@@ -108,3 +108,11 @@ export function formatBytes(n: number): string {
   if (n < 1024 * 1024) return `${(n / 1024).toFixed(0)} KB`;
   return `${(n / 1024 / 1024).toFixed(1)} MB`;
 }
+
+/** Object URL for a downloaded asset (image or audio) so media works offline without extra service-worker routes. */
+export async function assetUrl(env: LoaderEnv, entry: PackIndexEntry, assetPath: string): Promise<string | undefined> {
+  const file = entry.files.find((f) => f.path.endsWith(`/${assetPath}`));
+  if (!file) return undefined;
+  const hit = await (await env.caches.open(PACK_CACHE)).match(packUrl(env, file.path));
+  return hit ? URL.createObjectURL(await hit.blob()) : undefined;
+}

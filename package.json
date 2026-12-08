@@ -7,7 +7,7 @@
   },
   "scripts": {
     "dev": "vite",
-    "build": "tsc --noEmit && vite build && node scripts/build-packs.mjs && node scripts/coverage.mjs",
+    "build": "npm run journey:ref && tsc --noEmit && vite build && node scripts/build-packs.mjs && node scripts/coverage.mjs",
     "preview": "vite preview --port 4173",
     "lint": "eslint . && prettier --check . && tsc --noEmit",
     "format": "prettier --write .",
@@ -18,7 +18,8 @@
     "lhci": "lhci autorun",
     "content:audio": "node scripts/build-audio.mjs",
     "content:registry": "node scripts/update-registry.mjs",
-    "content:coverage": "node scripts/coverage.mjs"
+    "content:coverage": "node scripts/coverage.mjs",
+    "journey:ref": "node scripts/make-journey-ref.mjs"
   },
   "repository": {
     "type": "git",

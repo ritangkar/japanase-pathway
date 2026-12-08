@@ -10,6 +10,8 @@ export interface PlanInput {
   budgetMin: number;
   dueReviews: number;
   weakItemCount: number;
+  /** Next kana row to learn, if the kana are not finished. */
+  kanaRow?: { id: string; label: string; script: string };
   nextScene?: { id: string; estMinutes: number; newVocab: number; newGrammar: number };
   newKanjiAvailable: number;
   listeningAvailable: boolean;
@@ -20,7 +22,7 @@ export interface PlanInput {
   maxReviewShare?: number;
 }
 
-export type SegmentKind = 'reviews' | 'remedial' | 'new-scene' | 'kanji' | 'listening' | 'free';
+export type SegmentKind = 'reviews' | 'remedial' | 'kana' | 'new-scene' | 'kanji' | 'listening' | 'free';
 export interface Segment {
   kind: SegmentKind;
   minutes: number;
@@ -71,7 +73,14 @@ export function planSession(i: PlanInput): Plan {
   const newItems: NewItemBudget = { vocab: 0, grammar: 0, kanji: 0 };
   if (backlogBlocksNew) {
     if (i.nextScene) notes.push('New content waits until the review backlog is smaller');
+  } else if (i.kanaRow && left(budget, used) >= 15) {
+    push({ kind: 'kana', minutes: 15, ref: `${i.kanaRow.script}/${i.kanaRow.id}`, note: i.kanaRow.label });
+    if (i.nextScene && left(budget, used) >= 15) planScene();
   } else if (i.nextScene && left(budget, used) >= 15) {
+    planScene();
+  }
+  function planScene() {
+    if (!i.nextScene) return;
     const room = Math.max(0, left(budget, used) - (i.newKanjiAvailable > 0 ? 8 : 0) - 5);
     const minutes = Math.min(i.nextScene.estMinutes, room);
     if (minutes >= 10) {
