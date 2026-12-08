@@ -31,7 +31,9 @@ export function ProgressTab() {
     })();
   }, []);
   const mastered = destinations.filter((d) => states.value[d.id] === 'mastered').length;
-  const authored = new Set((packIndex.value?.packs ?? []).flatMap((p) => p.destinations));
+  const authored = new Set(
+    (packIndex.value?.packs ?? []).flatMap((p) => p.destinations).filter((d) => d.startsWith('D')),
+  );
   return (
     <main class="page" id="main" tabIndex={-1}>
       <TopBar title="Progress" />

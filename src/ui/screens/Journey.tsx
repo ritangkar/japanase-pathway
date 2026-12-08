@@ -1,6 +1,6 @@
 import { useState } from 'preact/hooks';
 import { Banner, Button, Chip, Progress, Sheet, TopBar } from '../components';
-import { chapters, destById, destinations, type JourneyDestination } from '../../journey/ref';
+import { chapters, destById, destinations, modules, type JourneyDestination } from '../../journey/ref';
 import { states } from '../../state/progress';
 import {
   downloadChapter,
@@ -134,6 +134,34 @@ export function Journey() {
             </a>
           </section>
         ))}
+        <section aria-labelledby="h-prof">
+          <h2 id="h-prof">Professional Japanese</h2>
+          <p class="muted small">
+            A separate lane of 14 workplace modules. Each opens when the chapter gate named in its lock message is
+            passed, and it counts for its own mastery, not for the 66 journey destinations.
+          </p>
+          <ul class="stack" style={{ listStyle: 'none', padding: 0 }}>
+            {modules.map((d) => {
+              const st = states.value[d.id] ?? 'locked';
+              return (
+                <li key={d.id}>
+                  <button
+                    class="choice"
+                    onClick={() => setSel(d)}
+                    aria-label={`${d.id} ${d.title}, ${STATE_LABEL[st]}`}
+                  >
+                    <span>
+                      <strong>
+                        {d.id} · {d.title}
+                      </strong>
+                    </span>
+                    <Chip kind={st === 'mastered' ? 'ok' : 'info'}>{STATE_LABEL[st]}</Chip>
+                  </button>
+                </li>
+              );
+            })}
+          </ul>
+        </section>
       </div>
       <Sheet open={sel !== null} onClose={() => setSel(null)} title={sel?.title ?? ''}>
         {sel && <DestinationCard d={sel} onClose={() => setSel(null)} />}

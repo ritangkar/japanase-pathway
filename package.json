@@ -25,7 +25,8 @@
     "author:ch03": "node scripts/author/build-chapter.mjs ch03 && prettier --write content",
     "author:ch04": "node scripts/author/build-chapter.mjs ch04 && prettier --write content",
     "author:ch05": "node scripts/author/build-chapter.mjs ch05 && prettier --write content",
-    "author:ch06": "node scripts/author/build-chapter.mjs ch06 && prettier --write content"
+    "author:ch06": "node scripts/author/build-chapter.mjs ch06 && prettier --write content",
+    "author:ch07": "node scripts/author/build-chapter.mjs ch07 && prettier --write content"
   },
   "repository": {
     "type": "git",

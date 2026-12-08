@@ -2638,6 +2638,104 @@
       "source": "KanjiVG",
       "licence": "LIC-KANJIVG",
       "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:p01-intro",
+      "file": "images/p01-intro.svg",
+      "alt": "Two people exchanging greetings at a meeting room door.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:p02-role",
+      "file": "images/p02-role.svg",
+      "alt": "A whiteboard with boxes for design, development and operations.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:p03-politeness",
+      "file": "images/p03-politeness.svg",
+      "alt": "A reception desk with a bowing receptionist and a waiting visitor.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:p04-project",
+      "file": "images/p04-project.svg",
+      "alt": "A project plan on a screen with requirements and a timeline.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:p05-meeting",
+      "file": "images/p05-meeting.svg",
+      "alt": "A meeting table with materials and an agenda on the wall.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:p06-technical",
+      "file": "images/p06-technical.svg",
+      "alt": "A screen showing an error and two environment labels.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:p07-incident",
+      "file": "images/p07-incident.svg",
+      "alt": "A dashboard showing an outage warning and a status note.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:p08-estimate",
+      "file": "images/p08-estimate.svg",
+      "alt": "A spreadsheet with person-hours, delivery date and costs.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:p09-email",
+      "file": "images/p09-email.svg",
+      "alt": "An email window with subject, recipient and attachment fields.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:p10-status",
+      "file": "images/p10-status.svg",
+      "alt": "A task board with completed, delayed and risky items.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:p11-client",
+      "file": "images/p11-client.svg",
+      "alt": "A client and a consultant at a table, with a polite refusal on paper.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:p12-architecture",
+      "file": "images/p12-architecture.svg",
+      "alt": "A diagram of connected systems with arrows for migration.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:p13-negotiation",
+      "file": "images/p13-negotiation.svg",
+      "alt": "A calendar with a release date moved forward and back.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:p14-presentation",
+      "file": "images/p14-presentation.svg",
+      "alt": "A presenter at a screen with a slide titled overview.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
     }
   ]
 }

@@ -13,6 +13,15 @@ const out = {
     mastery: d.mastery,
   })),
   levels: c.levels,
+  modules: JSON.parse(readFileSync('content/reference/professional.json', 'utf8')).modules.map((m) => ({
+    id: m.id,
+    chapter: 'CHP',
+    city: 'Work',
+    title: m.title,
+    stage: m.stage,
+    unlock: { type: 'chapter-gate', requires: m.gate },
+    mastery: { minLearnedPct: 80, minSuccessfulReviews: 2, maxCriticalErrors: 2 },
+  })),
 };
 mkdirSync('src/journey', { recursive: true });
 writeFileSync('src/journey/ref.json', JSON.stringify(out) + '\n');

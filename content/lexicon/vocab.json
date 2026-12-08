@@ -12852,5 +12852,2115 @@
       "skills": ["recognise", "recall"]
     },
     "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:hajimemashite",
+    "schemaVersion": "1.0.0",
+    "surface": "はじめまして",
+    "reading": "はじめまして",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "greeting",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "nice to meet you"
+      }
+    ],
+    "trace": {
+      "stage": "S1",
+      "chapter": "CHP",
+      "destination": "P01",
+      "scenarios": ["sc:P01"],
+      "exercises": ["ex:P01-hajimemashite"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:moushi",
+    "schemaVersion": "1.0.0",
+    "surface": "申す",
+    "reading": "もうす",
+    "pos": ["verb"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "keigo",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "to say (humble)"
+      }
+    ],
+    "trace": {
+      "stage": "S1",
+      "chapter": "CHP",
+      "destination": "P01",
+      "scenarios": ["sc:P01"],
+      "exercises": ["ex:P01-moushi"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:aisatsu",
+    "schemaVersion": "1.0.0",
+    "surface": "挨拶",
+    "reading": "あいさつ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "greeting",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "greeting"
+      }
+    ],
+    "trace": {
+      "stage": "S1",
+      "chapter": "CHP",
+      "destination": "P01",
+      "scenarios": ["sc:P01"],
+      "exercises": ["ex:P01-aisatsu"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kinmu",
+    "schemaVersion": "1.0.0",
+    "surface": "勤務",
+    "reading": "きんむ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "greeting",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "working (at a company)"
+      }
+    ],
+    "trace": {
+      "stage": "S1",
+      "chapter": "CHP",
+      "destination": "P01",
+      "scenarios": ["sc:P01"],
+      "exercises": ["ex:P01-kinmu"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:shokugyou",
+    "schemaVersion": "1.0.0",
+    "surface": "職業",
+    "reading": "しょくぎょう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "greeting",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "occupation"
+      }
+    ],
+    "trace": {
+      "stage": "S1",
+      "chapter": "CHP",
+      "destination": "P01",
+      "scenarios": ["sc:P01"],
+      "exercises": ["ex:P01-shokugyou"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:sekkei",
+    "schemaVersion": "1.0.0",
+    "surface": "設計",
+    "reading": "せっけい",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "role",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "design"
+      }
+    ],
+    "trace": {
+      "stage": "S1",
+      "chapter": "CHP",
+      "destination": "P02",
+      "scenarios": ["sc:P02"],
+      "exercises": ["ex:P02-sekkei"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kaihatsu",
+    "schemaVersion": "1.0.0",
+    "surface": "開発",
+    "reading": "かいはつ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "role",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "development"
+      }
+    ],
+    "trace": {
+      "stage": "S1",
+      "chapter": "CHP",
+      "destination": "P02",
+      "scenarios": ["sc:P02"],
+      "exercises": ["ex:P02-kaihatsu"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:unyou",
+    "schemaVersion": "1.0.0",
+    "surface": "運用",
+    "reading": "うんよう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "role",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "operations"
+      }
+    ],
+    "trace": {
+      "stage": "S1",
+      "chapter": "CHP",
+      "destination": "P02",
+      "scenarios": ["sc:P02"],
+      "exercises": ["ex:P02-unyou"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:sekinin",
+    "schemaVersion": "1.0.0",
+    "surface": "責任",
+    "reading": "せきにん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "role",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "responsibility"
+      }
+    ],
+    "trace": {
+      "stage": "S1",
+      "chapter": "CHP",
+      "destination": "P02",
+      "scenarios": ["sc:P02"],
+      "exercises": ["ex:P02-sekinin"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:shigoto",
+    "schemaVersion": "1.0.0",
+    "surface": "仕事",
+    "reading": "しごと",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "role",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "work; job"
+      }
+    ],
+    "trace": {
+      "stage": "S1",
+      "chapter": "CHP",
+      "destination": "P02",
+      "scenarios": ["sc:P02"],
+      "exercises": ["ex:P02-shigoto"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:shoushou",
+    "schemaVersion": "1.0.0",
+    "surface": "少々",
+    "reading": "しょうしょう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "politeness",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "a little while"
+      }
+    ],
+    "trace": {
+      "stage": "S1",
+      "chapter": "CHP",
+      "destination": "P03",
+      "scenarios": ["sc:P03"],
+      "exercises": ["ex:P03-shoushou"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:omatase",
+    "schemaVersion": "1.0.0",
+    "surface": "お待たせ",
+    "reading": "おまたせ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "politeness",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "keeping someone waiting"
+      }
+    ],
+    "trace": {
+      "stage": "S1",
+      "chapter": "CHP",
+      "destination": "P03",
+      "scenarios": ["sc:P03"],
+      "exercises": ["ex:P03-omatase"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:osoreirimasu",
+    "schemaVersion": "1.0.0",
+    "surface": "恐れ入ります",
+    "reading": "おそれいります",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "politeness",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "excuse me; I am grateful"
+      }
+    ],
+    "trace": {
+      "stage": "S1",
+      "chapter": "CHP",
+      "destination": "P03",
+      "scenarios": ["sc:P03"],
+      "exercises": ["ex:P03-osoreirimasu"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:shouchi",
+    "schemaVersion": "1.0.0",
+    "surface": "承知",
+    "reading": "しょうち",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "politeness",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "understanding; consent"
+      }
+    ],
+    "trace": {
+      "stage": "S1",
+      "chapter": "CHP",
+      "destination": "P03",
+      "scenarios": ["sc:P03"],
+      "exercises": ["ex:P03-shouchi"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kashikomarimashita",
+    "schemaVersion": "1.0.0",
+    "surface": "かしこまりました",
+    "reading": "かしこまりました",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "politeness",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "certainly (humble)"
+      }
+    ],
+    "trace": {
+      "stage": "S1",
+      "chapter": "CHP",
+      "destination": "P03",
+      "scenarios": ["sc:P03"],
+      "exercises": ["ex:P03-kashikomarimashita"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:anken",
+    "schemaVersion": "1.0.0",
+    "surface": "案件",
+    "reading": "あんけん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "project",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "project; matter"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CHP",
+      "destination": "P04",
+      "scenarios": ["sc:P04"],
+      "exercises": ["ex:P04-anken"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:youken",
+    "schemaVersion": "1.0.0",
+    "surface": "要件",
+    "reading": "ようけん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "project",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "requirements"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CHP",
+      "destination": "P04",
+      "scenarios": ["sc:P04"],
+      "exercises": ["ex:P04-youken"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:shiyou",
+    "schemaVersion": "1.0.0",
+    "surface": "仕様",
+    "reading": "しよう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "project",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "specification"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CHP",
+      "destination": "P04",
+      "scenarios": ["sc:P04"],
+      "exercises": ["ex:P04-shiyou"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:sukejuuru",
+    "schemaVersion": "1.0.0",
+    "surface": "スケジュール",
+    "reading": "スケジュール",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "project",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "schedule"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CHP",
+      "destination": "P04",
+      "scenarios": ["sc:P04"],
+      "exercises": ["ex:P04-sukejuuru"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:yuusen",
+    "schemaVersion": "1.0.0",
+    "surface": "優先",
+    "reading": "ゆうせん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "project",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "priority"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CHP",
+      "destination": "P04",
+      "scenarios": ["sc:P04"],
+      "exercises": ["ex:P04-yuusen"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:shitsumon",
+    "schemaVersion": "1.0.0",
+    "surface": "質問",
+    "reading": "しつもん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "meeting",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "question"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CHP",
+      "destination": "P05",
+      "scenarios": ["sc:P05"],
+      "exercises": ["ex:P05-shitsumon"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:shiryou",
+    "schemaVersion": "1.0.0",
+    "surface": "資料",
+    "reading": "しりょう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "meeting",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "materials"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CHP",
+      "destination": "P05",
+      "scenarios": ["sc:P05"],
+      "exercises": ["ex:P05-shiryou"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kyouyuu",
+    "schemaVersion": "1.0.0",
+    "surface": "共有",
+    "reading": "きょうゆう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "meeting",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "sharing"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CHP",
+      "destination": "P05",
+      "scenarios": ["sc:P05"],
+      "exercises": ["ex:P05-kyouyuu"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:hatsugen",
+    "schemaVersion": "1.0.0",
+    "surface": "発言",
+    "reading": "はつげん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "meeting",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "remark"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CHP",
+      "destination": "P05",
+      "scenarios": ["sc:P05"],
+      "exercises": ["ex:P05-hatsugen"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:gidai",
+    "schemaVersion": "1.0.0",
+    "surface": "議題",
+    "reading": "ぎだい",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "meeting",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "agenda item"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CHP",
+      "destination": "P05",
+      "scenarios": ["sc:P05"],
+      "exercises": ["ex:P05-gidai"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:saigen",
+    "schemaVersion": "1.0.0",
+    "surface": "再現",
+    "reading": "さいげん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "technical",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "reproduction"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CHP",
+      "destination": "P06",
+      "scenarios": ["sc:P06"],
+      "exercises": ["ex:P06-saigen"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:tejun",
+    "schemaVersion": "1.0.0",
+    "surface": "手順",
+    "reading": "てじゅん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "technical",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "steps; procedure"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CHP",
+      "destination": "P06",
+      "scenarios": ["sc:P06"],
+      "exercises": ["ex:P06-tejun"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kankyou",
+    "schemaVersion": "1.0.0",
+    "surface": "環境",
+    "reading": "かんきょう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "technical",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "environment"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CHP",
+      "destination": "P06",
+      "scenarios": ["sc:P06"],
+      "exercises": ["ex:P06-kankyou"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:honban",
+    "schemaVersion": "1.0.0",
+    "surface": "本番",
+    "reading": "ほんばん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "technical",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "production"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CHP",
+      "destination": "P06",
+      "scenarios": ["sc:P06"],
+      "exercises": ["ex:P06-honban"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kenshou",
+    "schemaVersion": "1.0.0",
+    "surface": "検証",
+    "reading": "けんしょう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "technical",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "testing environment; verification"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CHP",
+      "destination": "P06",
+      "scenarios": ["sc:P06"],
+      "exercises": ["ex:P06-kenshou"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:settei",
+    "schemaVersion": "1.0.0",
+    "surface": "設定",
+    "reading": "せってい",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "technical",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "settings"
+      }
+    ],
+    "trace": {
+      "stage": "S2",
+      "chapter": "CHP",
+      "destination": "P06",
+      "scenarios": ["sc:P06"],
+      "exercises": ["ex:P06-settei"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:hassei",
+    "schemaVersion": "1.0.0",
+    "surface": "発生",
+    "reading": "はっせい",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "incident",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "occurrence"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CHP",
+      "destination": "P07",
+      "scenarios": ["sc:P07"],
+      "exercises": ["ex:P07-hassei"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:shougai",
+    "schemaVersion": "1.0.0",
+    "surface": "障害",
+    "reading": "しょうがい",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "incident",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "fault; outage"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CHP",
+      "destination": "P07",
+      "scenarios": ["sc:P07"],
+      "exercises": ["ex:P07-shougai"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:eikyou",
+    "schemaVersion": "1.0.0",
+    "surface": "影響",
+    "reading": "えいきょう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "incident",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "impact"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CHP",
+      "destination": "P07",
+      "scenarios": ["sc:P07"],
+      "exercises": ["ex:P07-eikyou"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:houshin",
+    "schemaVersion": "1.0.0",
+    "surface": "方針",
+    "reading": "ほうしん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "incident",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "policy; approach"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CHP",
+      "destination": "P07",
+      "scenarios": ["sc:P07"],
+      "exercises": ["ex:P07-houshin"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:fukkyuu",
+    "schemaVersion": "1.0.0",
+    "surface": "復旧",
+    "reading": "ふっきゅう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "incident",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "recovery"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CHP",
+      "destination": "P07",
+      "scenarios": ["sc:P07"],
+      "exercises": ["ex:P07-fukkyuu"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:chousa",
+    "schemaVersion": "1.0.0",
+    "surface": "調査",
+    "reading": "ちょうさ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "incident",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "investigation"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CHP",
+      "destination": "P07",
+      "scenarios": ["sc:P07"],
+      "exercises": ["ex:P07-chousa"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:youkenteigi",
+    "schemaVersion": "1.0.0",
+    "surface": "要件定義",
+    "reading": "ようけんていぎ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "estimate",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "requirements definition"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CHP",
+      "destination": "P08",
+      "scenarios": ["sc:P08"],
+      "exercises": ["ex:P08-youkenteigi"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:mitsumori",
+    "schemaVersion": "1.0.0",
+    "surface": "見積もり",
+    "reading": "みつもり",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "estimate",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "estimate; quotation"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CHP",
+      "destination": "P08",
+      "scenarios": ["sc:P08"],
+      "exercises": ["ex:P08-mitsumori"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kousuu",
+    "schemaVersion": "1.0.0",
+    "surface": "工数",
+    "reading": "こうすう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "estimate",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "effort (person-hours)"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CHP",
+      "destination": "P08",
+      "scenarios": ["sc:P08"],
+      "exercises": ["ex:P08-kousuu"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:nouki",
+    "schemaVersion": "1.0.0",
+    "surface": "納期",
+    "reading": "のうき",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "estimate",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "delivery date"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CHP",
+      "destination": "P08",
+      "scenarios": ["sc:P08"],
+      "exercises": ["ex:P08-nouki"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:hiyou",
+    "schemaVersion": "1.0.0",
+    "surface": "費用",
+    "reading": "ひよう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "estimate",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "cost"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CHP",
+      "destination": "P08",
+      "scenarios": ["sc:P08"],
+      "exercises": ["ex:P08-hiyou"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:han-i",
+    "schemaVersion": "1.0.0",
+    "surface": "範囲",
+    "reading": "はんい",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "estimate",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "scope; range"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CHP",
+      "destination": "P08",
+      "scenarios": ["sc:P08"],
+      "exercises": ["ex:P08-han-i"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kenmei",
+    "schemaVersion": "1.0.0",
+    "surface": "件名",
+    "reading": "けんめい",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "email",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "email subject"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CHP",
+      "destination": "P09",
+      "scenarios": ["sc:P09"],
+      "exercises": ["ex:P09-kenmei"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:honbun",
+    "schemaVersion": "1.0.0",
+    "surface": "本文",
+    "reading": "ほんぶん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "email",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "body text"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CHP",
+      "destination": "P09",
+      "scenarios": ["sc:P09"],
+      "exercises": ["ex:P09-honbun"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:owabi",
+    "schemaVersion": "1.0.0",
+    "surface": "お詫び",
+    "reading": "おわび",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "email",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "apology"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CHP",
+      "destination": "P09",
+      "scenarios": ["sc:P09"],
+      "exercises": ["ex:P09-owabi"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:tenpu",
+    "schemaVersion": "1.0.0",
+    "surface": "添付",
+    "reading": "てんぷ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "email",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "attachment"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CHP",
+      "destination": "P09",
+      "scenarios": ["sc:P09"],
+      "exercises": ["ex:P09-tenpu"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:atesaki",
+    "schemaVersion": "1.0.0",
+    "surface": "宛先",
+    "reading": "あてさき",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "email",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "recipient"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CHP",
+      "destination": "P09",
+      "scenarios": ["sc:P09"],
+      "exercises": ["ex:P09-atesaki"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:shomei",
+    "schemaVersion": "1.0.0",
+    "surface": "署名",
+    "reading": "しょめい",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "email",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "signature"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CHP",
+      "destination": "P09",
+      "scenarios": ["sc:P09"],
+      "exercises": ["ex:P09-shomei"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kanryou",
+    "schemaVersion": "1.0.0",
+    "surface": "完了",
+    "reading": "かんりょう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "status",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "completion"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CHP",
+      "destination": "P10",
+      "scenarios": ["sc:P10"],
+      "exercises": ["ex:P10-kanryou"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:chien",
+    "schemaVersion": "1.0.0",
+    "surface": "遅延",
+    "reading": "ちえん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "status",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "delay"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CHP",
+      "destination": "P10",
+      "scenarios": ["sc:P10"],
+      "exercises": ["ex:P10-chien"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:risuku",
+    "schemaVersion": "1.0.0",
+    "surface": "リスク",
+    "reading": "リスク",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "status",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "risk"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CHP",
+      "destination": "P10",
+      "scenarios": ["sc:P10"],
+      "exercises": ["ex:P10-risuku"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:joukyou",
+    "schemaVersion": "1.0.0",
+    "surface": "状況",
+    "reading": "じょうきょう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "status",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "situation; status"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CHP",
+      "destination": "P10",
+      "scenarios": ["sc:P10"],
+      "exercises": ["ex:P10-joukyou"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:mikomi",
+    "schemaVersion": "1.0.0",
+    "surface": "見込み",
+    "reading": "みこみ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "status",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "outlook; expectation"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CHP",
+      "destination": "P10",
+      "scenarios": ["sc:P10"],
+      "exercises": ["ex:P10-mikomi"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:shinkou",
+    "schemaVersion": "1.0.0",
+    "surface": "進行",
+    "reading": "しんこう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "status",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "progress"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CHP",
+      "destination": "P10",
+      "scenarios": ["sc:P10"],
+      "exercises": ["ex:P10-shinkou"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kusshon",
+    "schemaVersion": "1.0.0",
+    "surface": "クッション",
+    "reading": "クッション",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "client",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "cushion (softening phrase)"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CHP",
+      "destination": "P11",
+      "scenarios": ["sc:P11"],
+      "exercises": ["ex:P11-kusshon"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kyoushuku",
+    "schemaVersion": "1.0.0",
+    "surface": "恐縮",
+    "reading": "きょうしゅく",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "client",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "being obliged; sorry to trouble"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CHP",
+      "destination": "P11",
+      "scenarios": ["sc:P11"],
+      "exercises": ["ex:P11-kyoushuku"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kotowaru",
+    "schemaVersion": "1.0.0",
+    "surface": "断る",
+    "reading": "ことわる",
+    "pos": ["verb"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "client",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "to decline"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CHP",
+      "destination": "P11",
+      "scenarios": ["sc:P11"],
+      "exercises": ["ex:P11-kotowaru"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kentou",
+    "schemaVersion": "1.0.0",
+    "surface": "検討",
+    "reading": "けんとう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "client",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "consideration"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CHP",
+      "destination": "P11",
+      "scenarios": ["sc:P11"],
+      "exercises": ["ex:P11-kentou"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:muzukashii",
+    "schemaVersion": "1.0.0",
+    "surface": "難しい",
+    "reading": "むずかしい",
+    "pos": ["adjective-i"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "client",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "difficult"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CHP",
+      "destination": "P11",
+      "scenarios": ["sc:P11"],
+      "exercises": ["ex:P11-muzukashii"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:moushiwake",
+    "schemaVersion": "1.0.0",
+    "surface": "申し訳",
+    "reading": "もうしわけ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "client",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "apology; excuse"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CHP",
+      "destination": "P11",
+      "scenarios": ["sc:P11"],
+      "exercises": ["ex:P11-moushiwake"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kousei",
+    "schemaVersion": "1.0.0",
+    "surface": "構成",
+    "reading": "こうせい",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "architecture",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "configuration; structure"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CHP",
+      "destination": "P12",
+      "scenarios": ["sc:P12"],
+      "exercises": ["ex:P12-kousei"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kakuchousei",
+    "schemaVersion": "1.0.0",
+    "surface": "拡張性",
+    "reading": "かくちょうせい",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "architecture",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "scalability"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CHP",
+      "destination": "P12",
+      "scenarios": ["sc:P12"],
+      "exercises": ["ex:P12-kakuchousei"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kayousei",
+    "schemaVersion": "1.0.0",
+    "surface": "可用性",
+    "reading": "かようせい",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "architecture",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "availability"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CHP",
+      "destination": "P12",
+      "scenarios": ["sc:P12"],
+      "exercises": ["ex:P12-kayousei"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:renkei",
+    "schemaVersion": "1.0.0",
+    "surface": "連携",
+    "reading": "れんけい",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "architecture",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "integration; coordination"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CHP",
+      "destination": "P12",
+      "scenarios": ["sc:P12"],
+      "exercises": ["ex:P12-renkei"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:ikou",
+    "schemaVersion": "1.0.0",
+    "surface": "移行",
+    "reading": "いこう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "architecture",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "migration"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CHP",
+      "destination": "P12",
+      "scenarios": ["sc:P12"],
+      "exercises": ["ex:P12-ikou"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:maedaoshi",
+    "schemaVersion": "1.0.0",
+    "surface": "前倒し",
+    "reading": "まえだおし",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "timeline",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "bringing forward"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CHP",
+      "destination": "P13",
+      "scenarios": ["sc:P13"],
+      "exercises": ["ex:P13-maedaoshi"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:ushirodaoshi",
+    "schemaVersion": "1.0.0",
+    "surface": "後ろ倒し",
+    "reading": "うしろだおし",
+    "readingOverride": {
+      "analyser": "うしろたおし",
+      "reason": "IPAdic reads 倒し as たおし; in this business term it is だおし"
+    },
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "timeline",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "pushing back"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CHP",
+      "destination": "P13",
+      "scenarios": ["sc:P13"],
+      "exercises": ["ex:P13-ushirodaoshi"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:chousei",
+    "schemaVersion": "1.0.0",
+    "surface": "調整",
+    "reading": "ちょうせい",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "timeline",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "adjustment"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CHP",
+      "destination": "P13",
+      "scenarios": ["sc:P13"],
+      "exercises": ["ex:P13-chousei"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:goui",
+    "schemaVersion": "1.0.0",
+    "surface": "合意",
+    "reading": "ごうい",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "timeline",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "agreement"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CHP",
+      "destination": "P13",
+      "scenarios": ["sc:P13"],
+      "exercises": ["ex:P13-goui"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:enki",
+    "schemaVersion": "1.0.0",
+    "surface": "延期",
+    "reading": "えんき",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "timeline",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "postponement"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CHP",
+      "destination": "P13",
+      "scenarios": ["sc:P13"],
+      "exercises": ["ex:P13-enki"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:koushou",
+    "schemaVersion": "1.0.0",
+    "surface": "交渉",
+    "reading": "こうしょう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "timeline",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "negotiation"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CHP",
+      "destination": "P13",
+      "scenarios": ["sc:P13"],
+      "exercises": ["ex:P13-koushou"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:setsumei",
+    "schemaVersion": "1.0.0",
+    "surface": "説明",
+    "reading": "せつめい",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "presentation",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "explanation"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CHP",
+      "destination": "P14",
+      "scenarios": ["sc:P14"],
+      "exercises": ["ex:P14-setsumei"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:honjitsu",
+    "schemaVersion": "1.0.0",
+    "surface": "本日",
+    "reading": "ほんじつ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "presentation",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "today (formal)"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CHP",
+      "destination": "P14",
+      "scenarios": ["sc:P14"],
+      "exercises": ["ex:P14-honjitsu"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:gaiyou",
+    "schemaVersion": "1.0.0",
+    "surface": "概要",
+    "reading": "がいよう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "presentation",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "overview"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CHP",
+      "destination": "P14",
+      "scenarios": ["sc:P14"],
+      "exercises": ["ex:P14-gaiyou"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:shitsugiouutou",
+    "schemaVersion": "1.0.0",
+    "surface": "質疑応答",
+    "reading": "しつぎおうとう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "presentation",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "question and answer"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CHP",
+      "destination": "P14",
+      "scenarios": ["sc:P14"],
+      "exercises": ["ex:P14-shitsugiouutou"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:ijou",
+    "schemaVersion": "1.0.0",
+    "surface": "以上",
+    "reading": "いじょう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "presentation",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "that is all"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CHP",
+      "destination": "P14",
+      "scenarios": ["sc:P14"],
+      "exercises": ["ex:P14-ijou"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kekka",
+    "schemaVersion": "1.0.0",
+    "surface": "結果",
+    "reading": "けっか",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N4",
+    "category": "presentation",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "result"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CHP",
+      "destination": "P14",
+      "scenarios": ["sc:P14"],
+      "exercises": ["ex:P14-kekka"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
   }
 ]

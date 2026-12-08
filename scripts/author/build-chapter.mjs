@@ -18,7 +18,7 @@ const STAGES = ['explore', 'observe', 'listen', 'understand', 'interact', 'pract
 const KANJI = /[一-鿿]/;
 const write = (p, v) => writeFileSync(p, JSON.stringify(v, null, 2) + '\n');
 const trace = (dest, exercises) => ({
-  stage: META.stage,
+  stage: META.stages?.[dest] ?? META.stage,
   chapter: META.chapter,
   destination: dest,
   scenarios: [`sc:${dest}`],
@@ -32,12 +32,16 @@ const exByDest = Object.fromEntries(DESTS.map((d) => [d, []]));
 // vocab of earlier destinations and chapters, newest first
 const seenBefore = readJson('content/lexicon/vocab.json', [])
   .filter((v) => v.trace.chapter < META.chapter)
-  .map((v) => [v.id.slice(6), v.surface, v.reading, v.glosses[0].text, v.category])
+  .map((v) => [v.id.slice(6), v.surface, v.reading, v.glosses[0].text, v.category, {}, v.trace.chapter])
   .reverse();
 for (const dest of DESTS) {
   const here = VOCAB[dest];
   const pool = (kanjiClass, selfId) => {
-    const same = [...here, ...seenBefore].filter((v) => v[0] !== selfId && KANJI.test(v[1]) === kanjiClass);
+    // Professional modules may only borrow distractors from chapters their gate has already covered.
+    const cap = META.caps?.[dest];
+    const same = [...here, ...seenBefore]
+      .filter((v) => !cap || !v[6] || v[6] === META.chapter || v[6] <= cap)
+      .filter((v) => v[0] !== selfId && KANJI.test(v[1]) === kanjiClass);
     return same;
   };
   here.forEach((w, i) => {

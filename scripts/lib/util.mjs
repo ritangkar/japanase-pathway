@@ -71,6 +71,7 @@ export async function loadContent(root = 'content') {
     reference: {
       ...(await readJson(join(root, 'reference', 'curriculum.json'))),
       amendments: await readJson(join(root, 'reference', 'amendments.json')).catch(() => ({})),
+      professional: await readJson(join(root, 'reference', 'professional.json')).catch(() => ({ modules: [] })),
     },
   };
 }

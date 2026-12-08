@@ -222,6 +222,12 @@ export async function lintContent(c, { checkReadings = true } = {}) {
 
   // ---- 3. traceability
   const refDest = new Map(c.reference.destinations.map((d, i) => [d.id, { ...d, order: i }]));
+  // Professional modules sit where their unlocking chapter gate sits, so they may use only what that chapter has taught.
+  for (const m of c.reference.professional?.modules ?? []) {
+    const ch = c.reference.chapters.find((x) => x.gate === m.gate);
+    const last = ch?.destinations.at(-1);
+    refDest.set(m.id, { id: m.id, chapter: 'CHP', order: (refDest.get(last)?.order ?? 0) + 0.5 });
+  }
   const destOrder = (d) => refDest.get(d)?.order ?? Infinity;
   const sceneById = new Map(scenes.map((s) => [s.id, s]));
   for (const it of items) {

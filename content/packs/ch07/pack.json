@@ -1,0 +1,4688 @@
+{
+  "packId": "prof-work",
+  "schemaVersion": "1.0.0",
+  "version": "0.1.0",
+  "title": "Professional Japanese (P01 to P14)",
+  "destinations": ["P01", "P02", "P03", "P04", "P05", "P06", "P07", "P08", "P09", "P10", "P11", "P12", "P13", "P14"],
+  "scenes": [
+    {
+      "id": "sc:P01",
+      "destination": "P01",
+      "title": "Introducing yourself professionally",
+      "objectives": [
+        {
+          "id": "obj:P01-1",
+          "text": "Introduce yourself with 申します"
+        },
+        {
+          "id": "obj:P01-2",
+          "text": "Say where you work"
+        },
+        {
+          "id": "obj:P01-3",
+          "text": "Close with よろしくお願いいたします"
+        }
+      ],
+      "stages": ["explore", "observe", "listen", "understand", "interact", "practise", "retain", "progress"],
+      "explore": {
+        "image": "img:p01-intro",
+        "narration": "You meet a client for the first time.",
+        "hotspots": [
+          {
+            "id": "h1",
+            "vocab": "vocab:hajimemashite",
+            "x": 25,
+            "y": 30
+          },
+          {
+            "id": "h2",
+            "vocab": "vocab:aisatsu",
+            "x": 55,
+            "y": 30
+          },
+          {
+            "id": "h3",
+            "vocab": "vocab:kinmu",
+            "x": 75,
+            "y": 55
+          },
+          {
+            "id": "h4",
+            "vocab": "vocab:shokugyou",
+            "x": 45,
+            "y": 70
+          }
+        ]
+      },
+      "observe": ["vocab:hajimemashite", "vocab:moushi", "vocab:aisatsu", "vocab:kinmu", "vocab:shokugyou"],
+      "listen": [
+        {
+          "id": "lst:P01-1",
+          "ja": "はじめまして。ブラウンともうします。",
+          "reading": "はじめまして。ブラウンともうします。",
+          "gist": "Nice to meet you. My name is Brown."
+        },
+        {
+          "id": "lst:P01-2",
+          "ja": "どちらにご勤務ですか。",
+          "reading": "どちらにごきんむですか。",
+          "gist": "Where do you work?"
+        }
+      ],
+      "dialogues": [
+        {
+          "id": "dlg:P01-1",
+          "start": "t1",
+          "turns": [
+            {
+              "id": "t1",
+              "speaker": "staff",
+              "ja": "はじめまして。ご挨拶をお願いします。",
+              "reading": "はじめまして。ごあいさつをおねがいします。",
+              "register": "polite",
+              "next": "t2"
+            },
+            {
+              "id": "t2",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "はじめまして。ブラウンともうします。よろしくお願いいたします。",
+                  "reading": "はじめまして。ブラウンともうします。よろしくおねがいいたします。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t3",
+                  "consequence": "The client bows."
+                },
+                {
+                  "id": "c2",
+                  "ja": "ブラウン。",
+                  "reading": "ブラウン。",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t2-retry",
+                  "consequence": "A bare name is too abrupt in a business meeting."
+                }
+              ]
+            },
+            {
+              "id": "t2-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t2"
+            },
+            {
+              "id": "t3",
+              "speaker": "staff",
+              "ja": "どちらにご勤務ですか。",
+              "reading": "どちらにごきんむですか。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t4",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "システムのかいしゃで、はたらいております。",
+                  "reading": "システムのかいしゃで、はたらいております。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t5",
+                  "consequence": "The client nods."
+                },
+                {
+                  "id": "c2",
+                  "ja": "はたらいてる。",
+                  "reading": "はたらいてる。",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t4-retry",
+                  "consequence": "Plain speech is not suitable with a client."
+                }
+              ]
+            },
+            {
+              "id": "t4-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t5",
+              "speaker": "staff",
+              "ja": "そうですか。どうぞ、よろしくお願いいたします。",
+              "reading": "そうですか。どうぞ、よろしくおねがいいたします。",
+              "register": "polite",
+              "end": true
+            }
+          ]
+        }
+      ],
+      "practise": [
+        "ex:P01-hajimemashite",
+        "ex:P01-moushi",
+        "ex:P01-aisatsu",
+        "ex:P01-kinmu",
+        "ex:P01-shokugyou",
+        "ex:P01-sit1",
+        "ex:P01-sit2"
+      ],
+      "retain": ["vocab:hajimemashite", "vocab:moushi", "vocab:aisatsu", "vocab:kinmu", "vocab:shokugyou"],
+      "mastery": {
+        "requiredItems": ["vocab:hajimemashite", "vocab:moushi", "vocab:aisatsu", "vocab:kinmu", "vocab:shokugyou"],
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "sc:P02",
+      "destination": "P02",
+      "title": "Explaining your role",
+      "objectives": [
+        {
+          "id": "obj:P02-1",
+          "text": "Say what you are in charge of"
+        },
+        {
+          "id": "obj:P02-2",
+          "text": "Mention responsibility"
+        },
+        {
+          "id": "obj:P02-3",
+          "text": "Use ております"
+        }
+      ],
+      "stages": ["explore", "observe", "listen", "understand", "interact", "practise", "retain", "progress"],
+      "explore": {
+        "image": "img:p02-role",
+        "narration": "You explain what you do on a project.",
+        "hotspots": [
+          {
+            "id": "h1",
+            "vocab": "vocab:sekkei",
+            "x": 25,
+            "y": 30
+          },
+          {
+            "id": "h2",
+            "vocab": "vocab:kaihatsu",
+            "x": 55,
+            "y": 30
+          },
+          {
+            "id": "h3",
+            "vocab": "vocab:unyou",
+            "x": 75,
+            "y": 55
+          },
+          {
+            "id": "h4",
+            "vocab": "vocab:shigoto",
+            "x": 45,
+            "y": 70
+          }
+        ]
+      },
+      "observe": ["vocab:sekkei", "vocab:kaihatsu", "vocab:unyou", "vocab:sekinin", "vocab:shigoto"],
+      "listen": [
+        {
+          "id": "lst:P02-1",
+          "ja": "設計と開発をたんとうしております。",
+          "reading": "せっけいとかいはつをたんとうしております。",
+          "gist": "I am in charge of design and development."
+        },
+        {
+          "id": "lst:P02-2",
+          "ja": "責任をもってやります。",
+          "reading": "せきにんをもってやります。",
+          "gist": "I will do it responsibly."
+        }
+      ],
+      "dialogues": [
+        {
+          "id": "dlg:P02-1",
+          "start": "t1",
+          "turns": [
+            {
+              "id": "t1",
+              "speaker": "staff",
+              "ja": "あなたの仕事について、おしえてください。",
+              "reading": "あなたのしごとについて、おしえてください。",
+              "register": "polite",
+              "next": "t2"
+            },
+            {
+              "id": "t2",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "わたしは、システムの設計と開発をたんとうしております。",
+                  "reading": "わたしは、システムのせっけいとかいはつをたんとうしております。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t3",
+                  "consequence": "The listener nods."
+                },
+                {
+                  "id": "c2",
+                  "ja": "せっけい！",
+                  "reading": "せっけい！",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t2-retry",
+                  "consequence": "One word does not explain your role."
+                }
+              ]
+            },
+            {
+              "id": "t2-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t2"
+            },
+            {
+              "id": "t3",
+              "speaker": "staff",
+              "ja": "運用も、されていますか。",
+              "reading": "うんようも、されていますか。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t4",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "はい、運用もおこなっております。責任をもってやります。",
+                  "reading": "はい、うんようもおこなっております。せきにんをもってやります。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t5",
+                  "consequence": "The listener smiles."
+                },
+                {
+                  "id": "c2",
+                  "ja": "やってる。",
+                  "reading": "やってる。",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t4-retry",
+                  "consequence": "Plain speech is too casual."
+                }
+              ]
+            },
+            {
+              "id": "t4-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t5",
+              "speaker": "staff",
+              "ja": "たよりになりますね。",
+              "reading": "たよりになりますね。",
+              "register": "polite",
+              "end": true
+            }
+          ]
+        }
+      ],
+      "practise": [
+        "ex:P02-sekkei",
+        "ex:P02-kaihatsu",
+        "ex:P02-unyou",
+        "ex:P02-sekinin",
+        "ex:P02-shigoto",
+        "ex:P02-sit1",
+        "ex:P02-sit2",
+        "ex:P02-lst1"
+      ],
+      "retain": ["vocab:sekkei", "vocab:kaihatsu", "vocab:unyou", "vocab:sekinin", "vocab:shigoto"],
+      "mastery": {
+        "requiredItems": ["vocab:sekkei", "vocab:kaihatsu", "vocab:unyou", "vocab:sekinin", "vocab:shigoto"],
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "sc:P03",
+      "destination": "P03",
+      "title": "Basic business politeness",
+      "objectives": [
+        {
+          "id": "obj:P03-1",
+          "text": "Say \"please wait a moment\""
+        },
+        {
+          "id": "obj:P03-2",
+          "text": "Apologise for keeping someone waiting"
+        },
+        {
+          "id": "obj:P03-3",
+          "text": "Reply with かしこまりました"
+        }
+      ],
+      "stages": ["explore", "observe", "listen", "understand", "interact", "practise", "retain", "progress"],
+      "explore": {
+        "image": "img:p03-politeness",
+        "narration": "You greet a visitor at a reception desk.",
+        "hotspots": [
+          {
+            "id": "h1",
+            "vocab": "vocab:shoushou",
+            "x": 25,
+            "y": 30
+          },
+          {
+            "id": "h2",
+            "vocab": "vocab:omatase",
+            "x": 55,
+            "y": 30
+          },
+          {
+            "id": "h3",
+            "vocab": "vocab:osoreirimasu",
+            "x": 75,
+            "y": 55
+          },
+          {
+            "id": "h4",
+            "vocab": "vocab:shouchi",
+            "x": 45,
+            "y": 70
+          }
+        ]
+      },
+      "observe": ["vocab:shoushou", "vocab:omatase", "vocab:osoreirimasu", "vocab:shouchi", "vocab:kashikomarimashita"],
+      "listen": [
+        {
+          "id": "lst:P03-1",
+          "ja": "少々お待ちください。",
+          "reading": "しょうしょうおまちください。",
+          "gist": "Please wait a moment."
+        },
+        {
+          "id": "lst:P03-2",
+          "ja": "お待たせいたしました。",
+          "reading": "おまたせいたしました。",
+          "gist": "Thank you for waiting."
+        }
+      ],
+      "dialogues": [
+        {
+          "id": "dlg:P03-1",
+          "start": "t1",
+          "turns": [
+            {
+              "id": "t1",
+              "speaker": "staff",
+              "ja": "お待たせいたしました。少々お待ちください。",
+              "reading": "おまたせいたしました。しょうしょうおまちください。",
+              "register": "polite",
+              "next": "t2"
+            },
+            {
+              "id": "t2",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "はい、かしこまりました。",
+                  "reading": "はい、かしこまりました。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t3",
+                  "consequence": "The receptionist bows."
+                },
+                {
+                  "id": "c2",
+                  "ja": "はやく！",
+                  "reading": "はやく！",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t2-retry",
+                  "consequence": "Rushing the receptionist is rude."
+                }
+              ]
+            },
+            {
+              "id": "t2-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t2"
+            },
+            {
+              "id": "t3",
+              "speaker": "staff",
+              "ja": "恐れ入りますが、お名前をお願いいたします。",
+              "reading": "おそれいりますが、おなまえをおねがいいたします。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t4",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "はい、ブラウンです。よろしくお願いいたします。",
+                  "reading": "はい、ブラウンです。よろしくおねがいいたします。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t5",
+                  "consequence": "The receptionist writes it down."
+                },
+                {
+                  "id": "c2",
+                  "ja": "ブラウン。",
+                  "reading": "ブラウン。",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t4-retry",
+                  "consequence": "A bare name is too abrupt."
+                }
+              ]
+            },
+            {
+              "id": "t4-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t5",
+              "speaker": "staff",
+              "ja": "ありがとうございます。",
+              "reading": "ありがとうございます。",
+              "register": "polite",
+              "end": true
+            }
+          ]
+        }
+      ],
+      "practise": [
+        "ex:P03-shoushou",
+        "ex:P03-omatase",
+        "ex:P03-osoreirimasu",
+        "ex:P03-shouchi",
+        "ex:P03-kashikomarimashita",
+        "ex:P03-sit1",
+        "ex:P03-sit2"
+      ],
+      "retain": ["vocab:shoushou", "vocab:omatase", "vocab:osoreirimasu", "vocab:shouchi", "vocab:kashikomarimashita"],
+      "mastery": {
+        "requiredItems": [
+          "vocab:shoushou",
+          "vocab:omatase",
+          "vocab:osoreirimasu",
+          "vocab:shouchi",
+          "vocab:kashikomarimashita"
+        ],
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "sc:P04",
+      "destination": "P04",
+      "title": "Project discussion basics",
+      "objectives": [
+        {
+          "id": "obj:P04-1",
+          "text": "Ask about requirements"
+        },
+        {
+          "id": "obj:P04-2",
+          "text": "Understand that specs may change"
+        },
+        {
+          "id": "obj:P04-3",
+          "text": "Ask for priorities"
+        }
+      ],
+      "stages": ["explore", "observe", "listen", "understand", "interact", "practise", "retain", "progress"],
+      "explore": {
+        "image": "img:p04-project",
+        "narration": "You talk about a new project with a colleague.",
+        "hotspots": [
+          {
+            "id": "h1",
+            "vocab": "vocab:anken",
+            "x": 25,
+            "y": 30
+          },
+          {
+            "id": "h2",
+            "vocab": "vocab:youken",
+            "x": 55,
+            "y": 30
+          },
+          {
+            "id": "h3",
+            "vocab": "vocab:shiyou",
+            "x": 75,
+            "y": 55
+          },
+          {
+            "id": "h4",
+            "vocab": "vocab:sukejuuru",
+            "x": 45,
+            "y": 70
+          }
+        ]
+      },
+      "observe": ["vocab:anken", "vocab:youken", "vocab:shiyou", "vocab:sukejuuru", "vocab:yuusen"],
+      "listen": [
+        {
+          "id": "lst:P04-1",
+          "ja": "案件のスケジュールについて、はなしましょう。",
+          "reading": "あんけんのスケジュールについて、はなしましょう。",
+          "gist": "Let us talk about the project schedule."
+        },
+        {
+          "id": "lst:P04-2",
+          "ja": "まだ仕様がかわるかもしれません。",
+          "reading": "まだしようがかわるかもしれません。",
+          "gist": "The specification may still change."
+        }
+      ],
+      "dialogues": [
+        {
+          "id": "dlg:P04-1",
+          "start": "t1",
+          "turns": [
+            {
+              "id": "t1",
+              "speaker": "staff",
+              "ja": "案件のスケジュールについて、はなしましょう。",
+              "reading": "あんけんのスケジュールについて、はなしましょう。",
+              "register": "polite",
+              "next": "t2"
+            },
+            {
+              "id": "t2",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "はい、要件はもうきまっていますか。",
+                  "reading": "はい、ようけんはもうきまっていますか。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t3",
+                  "consequence": "Your colleague opens the document."
+                },
+                {
+                  "id": "c2",
+                  "ja": "はやく！",
+                  "reading": "はやく！",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t2-retry",
+                  "consequence": "Rushing a colleague is rude."
+                }
+              ]
+            },
+            {
+              "id": "t2-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t2"
+            },
+            {
+              "id": "t3",
+              "speaker": "staff",
+              "ja": "まだ仕様がかわるかもしれません。",
+              "reading": "まだしようがかわるかもしれません。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t4",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "では、優先するものをおしえてください。",
+                  "reading": "では、ゆうせんするものをおしえてください。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t5",
+                  "consequence": "Your colleague lists them."
+                },
+                {
+                  "id": "c2",
+                  "ja": "しらない。",
+                  "reading": "しらない。",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t4-retry",
+                  "consequence": "That does not move the discussion on."
+                }
+              ]
+            },
+            {
+              "id": "t4-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t5",
+              "speaker": "staff",
+              "ja": "メールでおくります。",
+              "reading": "メールでおくります。",
+              "register": "polite",
+              "end": true
+            }
+          ]
+        }
+      ],
+      "practise": [
+        "ex:P04-anken",
+        "ex:P04-youken",
+        "ex:P04-shiyou",
+        "ex:P04-sukejuuru",
+        "ex:P04-yuusen",
+        "ex:P04-sit1",
+        "ex:P04-sit2"
+      ],
+      "retain": ["vocab:anken", "vocab:youken", "vocab:shiyou", "vocab:sukejuuru", "vocab:yuusen"],
+      "mastery": {
+        "requiredItems": ["vocab:anken", "vocab:youken", "vocab:shiyou", "vocab:sukejuuru", "vocab:yuusen"],
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "sc:P05",
+      "destination": "P05",
+      "title": "Meeting participation",
+      "objectives": [
+        {
+          "id": "obj:P05-1",
+          "text": "Say you have a question"
+        },
+        {
+          "id": "obj:P05-2",
+          "text": "Ask to confirm"
+        },
+        {
+          "id": "obj:P05-3",
+          "text": "Use でよろしいでしょうか"
+        }
+      ],
+      "stages": ["explore", "observe", "listen", "understand", "interact", "practise", "retain", "progress"],
+      "explore": {
+        "image": "img:p05-meeting",
+        "narration": "You join a meeting and ask a question.",
+        "hotspots": [
+          {
+            "id": "h1",
+            "vocab": "vocab:shitsumon",
+            "x": 25,
+            "y": 30
+          },
+          {
+            "id": "h2",
+            "vocab": "vocab:shiryou",
+            "x": 55,
+            "y": 30
+          },
+          {
+            "id": "h3",
+            "vocab": "vocab:kyouyuu",
+            "x": 75,
+            "y": 55
+          },
+          {
+            "id": "h4",
+            "vocab": "vocab:gidai",
+            "x": 45,
+            "y": 70
+          }
+        ]
+      },
+      "observe": ["vocab:shitsumon", "vocab:shiryou", "vocab:kyouyuu", "vocab:hatsugen", "vocab:gidai"],
+      "listen": [
+        {
+          "id": "lst:P05-1",
+          "ja": "資料は共有しましたか。",
+          "reading": "しりょうはきょうゆうしましたか。",
+          "gist": "Did you share the materials?"
+        },
+        {
+          "id": "lst:P05-2",
+          "ja": "どうぞ、ご発言ください。",
+          "reading": "どうぞ、ごはつげんください。",
+          "gist": "Please, go ahead and speak."
+        }
+      ],
+      "dialogues": [
+        {
+          "id": "dlg:P05-1",
+          "start": "t1",
+          "turns": [
+            {
+              "id": "t1",
+              "speaker": "staff",
+              "ja": "資料は共有しましたか。",
+              "reading": "しりょうはきょうゆうしましたか。",
+              "register": "polite",
+              "next": "t2"
+            },
+            {
+              "id": "t2",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "はい、共有しました。質問があります。",
+                  "reading": "はい、きょうゆうしました。しつもんがあります。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t3",
+                  "consequence": "The chair invites you to speak."
+                },
+                {
+                  "id": "c2",
+                  "ja": "した！",
+                  "reading": "した！",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t2-retry",
+                  "consequence": "A shouted \"did it!\" is too casual."
+                }
+              ]
+            },
+            {
+              "id": "t2-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t2"
+            },
+            {
+              "id": "t3",
+              "speaker": "staff",
+              "ja": "どうぞ、ご発言ください。",
+              "reading": "どうぞ、ごはつげんください。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t4",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "かくにんさせてください。議題は二つでよろしいでしょうか。",
+                  "reading": "かくにんさせてください。ぎだいはふたつでよろしいでしょうか。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t5",
+                  "consequence": "The chair confirms."
+                },
+                {
+                  "id": "c2",
+                  "ja": "わからん！",
+                  "reading": "わからん！",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t4-retry",
+                  "consequence": "That is rude in a meeting."
+                }
+              ]
+            },
+            {
+              "id": "t4-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t5",
+              "speaker": "staff",
+              "ja": "はい、二つです。",
+              "reading": "はい、ふたつです。",
+              "register": "polite",
+              "end": true
+            }
+          ]
+        }
+      ],
+      "practise": [
+        "ex:P05-shitsumon",
+        "ex:P05-shiryou",
+        "ex:P05-kyouyuu",
+        "ex:P05-hatsugen",
+        "ex:P05-gidai",
+        "ex:P05-sit1",
+        "ex:P05-sit2",
+        "ex:P05-lst1"
+      ],
+      "retain": ["vocab:shitsumon", "vocab:shiryou", "vocab:kyouyuu", "vocab:hatsugen", "vocab:gidai"],
+      "mastery": {
+        "requiredItems": ["vocab:shitsumon", "vocab:shiryou", "vocab:kyouyuu", "vocab:hatsugen", "vocab:gidai"],
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "sc:P06",
+      "destination": "P06",
+      "title": "Technical questions",
+      "objectives": [
+        {
+          "id": "obj:P06-1",
+          "text": "Describe where you tested"
+        },
+        {
+          "id": "obj:P06-2",
+          "text": "Say what is the same"
+        },
+        {
+          "id": "obj:P06-3",
+          "text": "Offer to confirm"
+        }
+      ],
+      "stages": ["explore", "observe", "listen", "understand", "interact", "practise", "retain", "progress"],
+      "explore": {
+        "image": "img:p06-technical",
+        "narration": "You answer questions about an error.",
+        "hotspots": [
+          {
+            "id": "h1",
+            "vocab": "vocab:saigen",
+            "x": 25,
+            "y": 30
+          },
+          {
+            "id": "h2",
+            "vocab": "vocab:tejun",
+            "x": 55,
+            "y": 30
+          },
+          {
+            "id": "h3",
+            "vocab": "vocab:kankyou",
+            "x": 75,
+            "y": 55
+          },
+          {
+            "id": "h4",
+            "vocab": "vocab:honban",
+            "x": 45,
+            "y": 70
+          }
+        ]
+      },
+      "observe": ["vocab:saigen", "vocab:tejun", "vocab:kankyou", "vocab:honban", "vocab:kenshou", "vocab:settei"],
+      "listen": [
+        {
+          "id": "lst:P06-1",
+          "ja": "エラーの再現手順をおしえてください。",
+          "reading": "エラーのさいげんてじゅんをおしえてください。",
+          "gist": "Please tell me the steps to reproduce the error."
+        },
+        {
+          "id": "lst:P06-2",
+          "ja": "設定はおなじですか。",
+          "reading": "せっていはおなじですか。",
+          "gist": "Are the settings the same?"
+        }
+      ],
+      "dialogues": [
+        {
+          "id": "dlg:P06-1",
+          "start": "t1",
+          "turns": [
+            {
+              "id": "t1",
+              "speaker": "staff",
+              "ja": "エラーの再現手順をおしえてください。",
+              "reading": "エラーのさいげんてじゅんをおしえてください。",
+              "register": "polite",
+              "next": "t2"
+            },
+            {
+              "id": "t2",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "検証環境で、ためしました。本番では出ていません。",
+                  "reading": "けんしょうかんきょうで、ためしました。ほんばんではでていません。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t3",
+                  "consequence": "The engineer notes it."
+                },
+                {
+                  "id": "c2",
+                  "ja": "しらない！",
+                  "reading": "しらない！",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t2-retry",
+                  "consequence": "Not helpful and rude."
+                }
+              ]
+            },
+            {
+              "id": "t2-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t2"
+            },
+            {
+              "id": "t3",
+              "speaker": "staff",
+              "ja": "設定はおなじですか。",
+              "reading": "せっていはおなじですか。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t4",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "はい、おなじです。かくにんします。",
+                  "reading": "はい、おなじです。かくにんします。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t5",
+                  "consequence": "The engineer nods."
+                },
+                {
+                  "id": "c2",
+                  "ja": "たぶん。",
+                  "reading": "たぶん。",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t4-retry",
+                  "consequence": "A vague plain answer is too casual."
+                }
+              ]
+            },
+            {
+              "id": "t4-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t5",
+              "speaker": "staff",
+              "ja": "おねがいします。",
+              "reading": "おねがいします。",
+              "register": "polite",
+              "end": true
+            }
+          ]
+        }
+      ],
+      "practise": [
+        "ex:P06-saigen",
+        "ex:P06-tejun",
+        "ex:P06-kankyou",
+        "ex:P06-honban",
+        "ex:P06-kenshou",
+        "ex:P06-settei",
+        "ex:P06-sit1",
+        "ex:P06-sit2",
+        "ex:P06-lst1"
+      ],
+      "retain": ["vocab:saigen", "vocab:tejun", "vocab:kankyou", "vocab:honban", "vocab:kenshou"],
+      "mastery": {
+        "requiredItems": [
+          "vocab:saigen",
+          "vocab:tejun",
+          "vocab:kankyou",
+          "vocab:honban",
+          "vocab:kenshou",
+          "vocab:settei"
+        ],
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "sc:P07",
+      "destination": "P07",
+      "title": "Explaining technical problems",
+      "objectives": [
+        {
+          "id": "obj:P07-1",
+          "text": "Report an incident"
+        },
+        {
+          "id": "obj:P07-2",
+          "text": "State a cause cautiously"
+        },
+        {
+          "id": "obj:P07-3",
+          "text": "Say what you will do first"
+        }
+      ],
+      "stages": ["explore", "observe", "listen", "understand", "interact", "practise", "retain", "progress"],
+      "explore": {
+        "image": "img:p07-incident",
+        "narration": "You explain an incident to your team.",
+        "hotspots": [
+          {
+            "id": "h1",
+            "vocab": "vocab:hassei",
+            "x": 25,
+            "y": 30
+          },
+          {
+            "id": "h2",
+            "vocab": "vocab:shougai",
+            "x": 55,
+            "y": 30
+          },
+          {
+            "id": "h3",
+            "vocab": "vocab:eikyou",
+            "x": 75,
+            "y": 55
+          },
+          {
+            "id": "h4",
+            "vocab": "vocab:fukkyuu",
+            "x": 45,
+            "y": 70
+          }
+        ]
+      },
+      "observe": ["vocab:hassei", "vocab:shougai", "vocab:eikyou", "vocab:houshin", "vocab:fukkyuu", "vocab:chousa"],
+      "listen": [
+        {
+          "id": "lst:P07-1",
+          "ja": "障害が発生しています。",
+          "reading": "しょうがいがはっせいしています。",
+          "gist": "A fault is occurring."
+        },
+        {
+          "id": "lst:P07-2",
+          "ja": "たいおうほうしんを、おしえてください。",
+          "reading": "たいおうほうしんを、おしえてください。",
+          "gist": "Please tell me the response plan."
+        }
+      ],
+      "dialogues": [
+        {
+          "id": "dlg:P07-1",
+          "start": "t1",
+          "turns": [
+            {
+              "id": "t1",
+              "speaker": "staff",
+              "ja": "障害が発生しています。影響はありますか。",
+              "reading": "しょうがいがはっせいしています。えいきょうはありますか。",
+              "register": "polite",
+              "next": "t2"
+            },
+            {
+              "id": "t2",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "はい、げんいんは設定にあるとかんがえられます。調査します。",
+                  "reading": "はい、げんいんはせっていにあるとかんがえられます。ちょうさします。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t3",
+                  "consequence": "The team listens."
+                },
+                {
+                  "id": "c2",
+                  "ja": "しらん！",
+                  "reading": "しらん！",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t2-retry",
+                  "consequence": "That is rude and unhelpful."
+                }
+              ]
+            },
+            {
+              "id": "t2-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t2"
+            },
+            {
+              "id": "t3",
+              "speaker": "staff",
+              "ja": "たいおうほうしんを、おしえてください。",
+              "reading": "たいおうほうしんを、おしえてください。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t4",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "まず復旧して、そのあとで調査します。",
+                  "reading": "まずふっきゅうして、そのあとでちょうさします。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t5",
+                  "consequence": "The team agrees."
+                },
+                {
+                  "id": "c2",
+                  "ja": "なおす。",
+                  "reading": "なおす。",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t4-retry",
+                  "consequence": "Plain one-word speech is too casual."
+                }
+              ]
+            },
+            {
+              "id": "t4-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t5",
+              "speaker": "staff",
+              "ja": "ありがとうございます。",
+              "reading": "ありがとうございます。",
+              "register": "polite",
+              "end": true
+            }
+          ]
+        }
+      ],
+      "practise": [
+        "ex:P07-hassei",
+        "ex:P07-shougai",
+        "ex:P07-eikyou",
+        "ex:P07-houshin",
+        "ex:P07-fukkyuu",
+        "ex:P07-chousa",
+        "ex:P07-sit1",
+        "ex:P07-sit2",
+        "ex:P07-lst1"
+      ],
+      "retain": ["vocab:hassei", "vocab:shougai", "vocab:eikyou", "vocab:houshin", "vocab:fukkyuu"],
+      "mastery": {
+        "requiredItems": [
+          "vocab:hassei",
+          "vocab:shougai",
+          "vocab:eikyou",
+          "vocab:houshin",
+          "vocab:fukkyuu",
+          "vocab:chousa"
+        ],
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "sc:P08",
+      "destination": "P08",
+      "title": "Requirements and estimates",
+      "objectives": [
+        {
+          "id": "obj:P08-1",
+          "text": "Give a timeline"
+        },
+        {
+          "id": "obj:P08-2",
+          "text": "Mention effort and cost"
+        },
+        {
+          "id": "obj:P08-3",
+          "text": "Promise to summarise"
+        }
+      ],
+      "stages": ["explore", "observe", "listen", "understand", "interact", "practise", "retain", "progress"],
+      "explore": {
+        "image": "img:p08-estimate",
+        "narration": "You discuss an estimate with a client.",
+        "hotspots": [
+          {
+            "id": "h1",
+            "vocab": "vocab:youkenteigi",
+            "x": 25,
+            "y": 30
+          },
+          {
+            "id": "h2",
+            "vocab": "vocab:mitsumori",
+            "x": 55,
+            "y": 30
+          },
+          {
+            "id": "h3",
+            "vocab": "vocab:kousuu",
+            "x": 75,
+            "y": 55
+          },
+          {
+            "id": "h4",
+            "vocab": "vocab:nouki",
+            "x": 45,
+            "y": 70
+          }
+        ]
+      },
+      "observe": ["vocab:youkenteigi", "vocab:mitsumori", "vocab:kousuu", "vocab:nouki", "vocab:hiyou", "vocab:han-i"],
+      "listen": [
+        {
+          "id": "lst:P08-1",
+          "ja": "要件定義は、いつおわりますか。",
+          "reading": "ようけんていぎは、いつおわりますか。",
+          "gist": "When does requirements definition finish?"
+        },
+        {
+          "id": "lst:P08-2",
+          "ja": "納期と費用の範囲も、おしえてください。",
+          "reading": "のうきとひようのはんいも、おしえてください。",
+          "gist": "Please also tell me the delivery date and cost range."
+        }
+      ],
+      "dialogues": [
+        {
+          "id": "dlg:P08-1",
+          "start": "t1",
+          "turns": [
+            {
+              "id": "t1",
+              "speaker": "staff",
+              "ja": "要件定義は、いつおわりますか。",
+              "reading": "ようけんていぎは、いつおわりますか。",
+              "register": "polite",
+              "next": "t2"
+            },
+            {
+              "id": "t2",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "らいしゅうのおわりです。見積もりは、工数でだします。",
+                  "reading": "らいしゅうのおわりです。みつもりは、こうすうでだします。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t3",
+                  "consequence": "The client notes it."
+                },
+                {
+                  "id": "c2",
+                  "ja": "もうすぐ！",
+                  "reading": "もうすぐ！",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t2-retry",
+                  "consequence": "A vague shout does not answer."
+                }
+              ]
+            },
+            {
+              "id": "t2-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t2"
+            },
+            {
+              "id": "t3",
+              "speaker": "staff",
+              "ja": "納期と費用の範囲も、おしえてください。",
+              "reading": "のうきとひようのはんいも、おしえてください。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t4",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "はい、まとめておしらせします。",
+                  "reading": "はい、まとめておしらせします。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t5",
+                  "consequence": "The client thanks you."
+                },
+                {
+                  "id": "c2",
+                  "ja": "あとで！",
+                  "reading": "あとで！",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t4-retry",
+                  "consequence": "A shouted \"later\" is rude."
+                }
+              ]
+            },
+            {
+              "id": "t4-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t5",
+              "speaker": "staff",
+              "ja": "おねがいします。",
+              "reading": "おねがいします。",
+              "register": "polite",
+              "end": true
+            }
+          ]
+        }
+      ],
+      "practise": [
+        "ex:P08-youkenteigi",
+        "ex:P08-mitsumori",
+        "ex:P08-kousuu",
+        "ex:P08-nouki",
+        "ex:P08-hiyou",
+        "ex:P08-han-i",
+        "ex:P08-sit1",
+        "ex:P08-sit2",
+        "ex:P08-lst1"
+      ],
+      "retain": ["vocab:youkenteigi", "vocab:mitsumori", "vocab:kousuu", "vocab:nouki", "vocab:hiyou"],
+      "mastery": {
+        "requiredItems": [
+          "vocab:youkenteigi",
+          "vocab:mitsumori",
+          "vocab:kousuu",
+          "vocab:nouki",
+          "vocab:hiyou",
+          "vocab:han-i"
+        ],
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "sc:P09",
+      "destination": "P09",
+      "title": "Business email",
+      "objectives": [
+        {
+          "id": "obj:P09-1",
+          "text": "Write a clear subject"
+        },
+        {
+          "id": "obj:P09-2",
+          "text": "Include an apology"
+        },
+        {
+          "id": "obj:P09-3",
+          "text": "Check recipient and signature"
+        }
+      ],
+      "stages": ["explore", "observe", "listen", "understand", "interact", "practise", "retain", "progress"],
+      "explore": {
+        "image": "img:p09-email",
+        "narration": "A colleague reviews your email draft.",
+        "hotspots": [
+          {
+            "id": "h1",
+            "vocab": "vocab:kenmei",
+            "x": 25,
+            "y": 30
+          },
+          {
+            "id": "h2",
+            "vocab": "vocab:honbun",
+            "x": 55,
+            "y": 30
+          },
+          {
+            "id": "h3",
+            "vocab": "vocab:tenpu",
+            "x": 75,
+            "y": 55
+          },
+          {
+            "id": "h4",
+            "vocab": "vocab:atesaki",
+            "x": 45,
+            "y": 70
+          }
+        ]
+      },
+      "observe": ["vocab:kenmei", "vocab:honbun", "vocab:owabi", "vocab:tenpu", "vocab:atesaki", "vocab:shomei"],
+      "listen": [
+        {
+          "id": "lst:P09-1",
+          "ja": "メールの件名は、わかりやすくしてください。",
+          "reading": "メールのけんめいは、わかりやすくしてください。",
+          "gist": "Please make the subject clear."
+        },
+        {
+          "id": "lst:P09-2",
+          "ja": "添付ファイルも、わすれずに。",
+          "reading": "てんぷファイルも、わすれずに。",
+          "gist": "Do not forget the attachment either."
+        }
+      ],
+      "dialogues": [
+        {
+          "id": "dlg:P09-1",
+          "start": "t1",
+          "turns": [
+            {
+              "id": "t1",
+              "speaker": "staff",
+              "ja": "メールの件名は、わかりやすくしてください。",
+              "reading": "メールのけんめいは、わかりやすくしてください。",
+              "register": "polite",
+              "next": "t2"
+            },
+            {
+              "id": "t2",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "はい、お詫びのメールには、ていねいな本文をかきます。",
+                  "reading": "はい、おわびのメールには、ていねいなほんぶんをかきます。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t3",
+                  "consequence": "Your colleague nods."
+                },
+                {
+                  "id": "c2",
+                  "ja": "わかった。",
+                  "reading": "わかった。",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t2-retry",
+                  "consequence": "Too casual for a colleague who is reviewing."
+                }
+              ]
+            },
+            {
+              "id": "t2-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t2"
+            },
+            {
+              "id": "t3",
+              "speaker": "staff",
+              "ja": "添付ファイルも、わすれずに。",
+              "reading": "てんぷファイルも、わすれずに。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t4",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "はい、宛先と署名も、かくにんします。",
+                  "reading": "はい、あてさきとしょめいも、かくにんします。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t5",
+                  "consequence": "Your colleague smiles."
+                },
+                {
+                  "id": "c2",
+                  "ja": "うるさい。",
+                  "reading": "うるさい。",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t4-retry",
+                  "consequence": "That is rude."
+                }
+              ]
+            },
+            {
+              "id": "t4-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t5",
+              "speaker": "staff",
+              "ja": "おねがいします。",
+              "reading": "おねがいします。",
+              "register": "polite",
+              "end": true
+            }
+          ]
+        }
+      ],
+      "practise": [
+        "ex:P09-kenmei",
+        "ex:P09-honbun",
+        "ex:P09-owabi",
+        "ex:P09-tenpu",
+        "ex:P09-atesaki",
+        "ex:P09-shomei",
+        "ex:P09-sit1",
+        "ex:P09-sit2",
+        "ex:P09-lst1"
+      ],
+      "retain": ["vocab:kenmei", "vocab:honbun", "vocab:owabi", "vocab:tenpu", "vocab:atesaki"],
+      "mastery": {
+        "requiredItems": [
+          "vocab:kenmei",
+          "vocab:honbun",
+          "vocab:owabi",
+          "vocab:tenpu",
+          "vocab:atesaki",
+          "vocab:shomei"
+        ],
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "sc:P10",
+      "destination": "P10",
+      "title": "Status updates",
+      "objectives": [
+        {
+          "id": "obj:P10-1",
+          "text": "Report what is complete"
+        },
+        {
+          "id": "obj:P10-2",
+          "text": "Name a risk"
+        },
+        {
+          "id": "obj:P10-3",
+          "text": "Give an outlook"
+        }
+      ],
+      "stages": ["explore", "observe", "listen", "understand", "interact", "practise", "retain", "progress"],
+      "explore": {
+        "image": "img:p10-status",
+        "narration": "You give a short status update.",
+        "hotspots": [
+          {
+            "id": "h1",
+            "vocab": "vocab:kanryou",
+            "x": 25,
+            "y": 30
+          },
+          {
+            "id": "h2",
+            "vocab": "vocab:chien",
+            "x": 55,
+            "y": 30
+          },
+          {
+            "id": "h3",
+            "vocab": "vocab:risuku",
+            "x": 75,
+            "y": 55
+          },
+          {
+            "id": "h4",
+            "vocab": "vocab:joukyou",
+            "x": 45,
+            "y": 70
+          }
+        ]
+      },
+      "observe": ["vocab:kanryou", "vocab:chien", "vocab:risuku", "vocab:joukyou", "vocab:mikomi", "vocab:shinkou"],
+      "listen": [
+        {
+          "id": "lst:P10-1",
+          "ja": "進行状況はどうですか。",
+          "reading": "しんこうじょうきょうはどうですか。",
+          "gist": "How is progress?"
+        },
+        {
+          "id": "lst:P10-2",
+          "ja": "リスクはありますか。",
+          "reading": "リスクはありますか。",
+          "gist": "Are there any risks?"
+        }
+      ],
+      "dialogues": [
+        {
+          "id": "dlg:P10-1",
+          "start": "t1",
+          "turns": [
+            {
+              "id": "t1",
+              "speaker": "staff",
+              "ja": "進行状況はどうですか。",
+              "reading": "しんこうじょうきょうはどうですか。",
+              "register": "polite",
+              "next": "t2"
+            },
+            {
+              "id": "t2",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "さぎょうは完了しました。遅延はありません。",
+                  "reading": "さぎょうはかんりょうしました。ちえんはありません。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t3",
+                  "consequence": "The manager nods."
+                },
+                {
+                  "id": "c2",
+                  "ja": "ふつう。",
+                  "reading": "ふつう。",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t2-retry",
+                  "consequence": "A flat answer is not a report."
+                }
+              ]
+            },
+            {
+              "id": "t2-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t2"
+            },
+            {
+              "id": "t3",
+              "speaker": "staff",
+              "ja": "リスクはありますか。",
+              "reading": "リスクはありますか。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t4",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "すこしかだいがあります。見込みをおしらせします。",
+                  "reading": "すこしかだいがあります。みこみをおしらせします。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t5",
+                  "consequence": "The manager makes a note."
+                },
+                {
+                  "id": "c2",
+                  "ja": "ない。",
+                  "reading": "ない。",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t4-retry",
+                  "consequence": "A bare \"no\" is too blunt."
+                }
+              ]
+            },
+            {
+              "id": "t4-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t5",
+              "speaker": "staff",
+              "ja": "わかりました。おねがいします。",
+              "reading": "わかりました。おねがいします。",
+              "register": "polite",
+              "end": true
+            }
+          ]
+        }
+      ],
+      "practise": [
+        "ex:P10-kanryou",
+        "ex:P10-chien",
+        "ex:P10-risuku",
+        "ex:P10-joukyou",
+        "ex:P10-mikomi",
+        "ex:P10-shinkou",
+        "ex:P10-sit1",
+        "ex:P10-sit2"
+      ],
+      "retain": ["vocab:kanryou", "vocab:chien", "vocab:risuku", "vocab:joukyou", "vocab:mikomi"],
+      "mastery": {
+        "requiredItems": [
+          "vocab:kanryou",
+          "vocab:chien",
+          "vocab:risuku",
+          "vocab:joukyou",
+          "vocab:mikomi",
+          "vocab:shinkou"
+        ],
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "sc:P11",
+      "destination": "P11",
+      "title": "Client communication",
+      "objectives": [
+        {
+          "id": "obj:P11-1",
+          "text": "Soften a refusal"
+        },
+        {
+          "id": "obj:P11-2",
+          "text": "Offer to consider"
+        },
+        {
+          "id": "obj:P11-3",
+          "text": "Apologise appropriately"
+        }
+      ],
+      "stages": ["explore", "observe", "listen", "understand", "interact", "practise", "retain", "progress"],
+      "explore": {
+        "image": "img:p11-client",
+        "narration": "A client asks for something you cannot give.",
+        "hotspots": [
+          {
+            "id": "h1",
+            "vocab": "vocab:kusshon",
+            "x": 25,
+            "y": 30
+          },
+          {
+            "id": "h2",
+            "vocab": "vocab:kyoushuku",
+            "x": 55,
+            "y": 30
+          },
+          {
+            "id": "h3",
+            "vocab": "vocab:kotowaru",
+            "x": 75,
+            "y": 55
+          },
+          {
+            "id": "h4",
+            "vocab": "vocab:kentou",
+            "x": 45,
+            "y": 70
+          }
+        ]
+      },
+      "observe": [
+        "vocab:kusshon",
+        "vocab:kyoushuku",
+        "vocab:kotowaru",
+        "vocab:kentou",
+        "vocab:muzukashii",
+        "vocab:moushiwake"
+      ],
+      "listen": [
+        {
+          "id": "lst:P11-1",
+          "ja": "もうすこし安くしていただけませんか。",
+          "reading": "もうすこしやすくしていただけませんか。",
+          "gist": "Could you make it a little cheaper?"
+        },
+        {
+          "id": "lst:P11-2",
+          "ja": "申し訳ありませんが、ごりかいください。",
+          "reading": "もうしわけありませんが、ごりかいください。",
+          "gist": "We are sorry, but please understand."
+        }
+      ],
+      "dialogues": [
+        {
+          "id": "dlg:P11-1",
+          "start": "t1",
+          "turns": [
+            {
+              "id": "t1",
+              "speaker": "staff",
+              "ja": "もうすこし安くしていただけませんか。",
+              "reading": "もうすこしやすくしていただけませんか。",
+              "register": "polite",
+              "next": "t2"
+            },
+            {
+              "id": "t2",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "恐縮ですが、むずかしいかとぞんじます。検討させてください。",
+                  "reading": "きょうしゅくですが、むずかしいかとぞんじます。けんとうさせてください。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t3",
+                  "consequence": "The client nods."
+                },
+                {
+                  "id": "c2",
+                  "ja": "むり！",
+                  "reading": "むり！",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t2-retry",
+                  "consequence": "A blunt refusal ruins the relationship."
+                }
+              ]
+            },
+            {
+              "id": "t2-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t2"
+            },
+            {
+              "id": "t3",
+              "speaker": "staff",
+              "ja": "そうですか。わかりました。",
+              "reading": "そうですか。わかりました。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t4",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "申し訳ありません。ありがとうございます。",
+                  "reading": "もうしわけありません。ありがとうございます。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t5",
+                  "consequence": "The client smiles."
+                },
+                {
+                  "id": "c2",
+                  "ja": "ごめん。",
+                  "reading": "ごめん。",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t4-retry",
+                  "consequence": "Too casual for a client."
+                }
+              ]
+            },
+            {
+              "id": "t4-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t5",
+              "speaker": "staff",
+              "ja": "よろしくお願いいたします。",
+              "reading": "よろしくおねがいいたします。",
+              "register": "polite",
+              "end": true
+            }
+          ]
+        }
+      ],
+      "practise": [
+        "ex:P11-kusshon",
+        "ex:P11-kyoushuku",
+        "ex:P11-kotowaru",
+        "ex:P11-kentou",
+        "ex:P11-muzukashii",
+        "ex:P11-moushiwake",
+        "ex:P11-sit1",
+        "ex:P11-sit2"
+      ],
+      "retain": ["vocab:kusshon", "vocab:kyoushuku", "vocab:kotowaru", "vocab:kentou", "vocab:muzukashii"],
+      "mastery": {
+        "requiredItems": [
+          "vocab:kusshon",
+          "vocab:kyoushuku",
+          "vocab:kotowaru",
+          "vocab:kentou",
+          "vocab:muzukashii",
+          "vocab:moushiwake"
+        ],
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "sc:P12",
+      "destination": "P12",
+      "title": "Architecture discussion",
+      "objectives": [
+        {
+          "id": "obj:P12-1",
+          "text": "Explain the structure"
+        },
+        {
+          "id": "obj:P12-2",
+          "text": "Mention scalability and availability"
+        },
+        {
+          "id": "obj:P12-3",
+          "text": "Describe a migration"
+        }
+      ],
+      "stages": ["explore", "observe", "listen", "understand", "interact", "practise", "retain", "progress"],
+      "explore": {
+        "image": "img:p12-architecture",
+        "narration": "You explain a system design.",
+        "hotspots": [
+          {
+            "id": "h1",
+            "vocab": "vocab:kousei",
+            "x": 25,
+            "y": 30
+          },
+          {
+            "id": "h2",
+            "vocab": "vocab:kakuchousei",
+            "x": 55,
+            "y": 30
+          },
+          {
+            "id": "h3",
+            "vocab": "vocab:kayousei",
+            "x": 75,
+            "y": 55
+          },
+          {
+            "id": "h4",
+            "vocab": "vocab:ikou",
+            "x": 45,
+            "y": 70
+          }
+        ]
+      },
+      "observe": ["vocab:kousei", "vocab:kakuchousei", "vocab:kayousei", "vocab:renkei", "vocab:ikou"],
+      "listen": [
+        {
+          "id": "lst:P12-1",
+          "ja": "構成を説明してください。",
+          "reading": "こうせいをせつめいしてください。",
+          "gist": "Please explain the configuration."
+        },
+        {
+          "id": "lst:P12-2",
+          "ja": "連携先との移行は、どうしますか。",
+          "reading": "れんけいさきとのいこうは、どうしますか。",
+          "gist": "How will migration with integrated systems go?"
+        }
+      ],
+      "dialogues": [
+        {
+          "id": "dlg:P12-1",
+          "start": "t1",
+          "turns": [
+            {
+              "id": "t1",
+              "speaker": "staff",
+              "ja": "構成を説明してください。",
+              "reading": "こうせいをせつめいしてください。",
+              "register": "polite",
+              "next": "t2"
+            },
+            {
+              "id": "t2",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "はい、拡張性と可用性をかんがえて、設計しました。",
+                  "reading": "はい、かくちょうせいとかようせいをかんがえて、せっけいしました。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t3",
+                  "consequence": "The listener nods."
+                },
+                {
+                  "id": "c2",
+                  "ja": "ふつう！",
+                  "reading": "ふつう！",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t2-retry",
+                  "consequence": "That says nothing about the design."
+                }
+              ]
+            },
+            {
+              "id": "t2-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t2"
+            },
+            {
+              "id": "t3",
+              "speaker": "staff",
+              "ja": "連携先との移行は、どうしますか。",
+              "reading": "れんけいさきとのいこうは、どうしますか。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t4",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "すこしずつ移行します。",
+                  "reading": "すこしずついこうします。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t5",
+                  "consequence": "The listener agrees."
+                },
+                {
+                  "id": "c2",
+                  "ja": "いっきに！",
+                  "reading": "いっきに！",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t4-retry",
+                  "consequence": "A shouted plan is not professional."
+                }
+              ]
+            },
+            {
+              "id": "t4-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t5",
+              "speaker": "staff",
+              "ja": "わかりました。",
+              "reading": "わかりました。",
+              "register": "polite",
+              "end": true
+            }
+          ]
+        }
+      ],
+      "practise": [
+        "ex:P12-kousei",
+        "ex:P12-kakuchousei",
+        "ex:P12-kayousei",
+        "ex:P12-renkei",
+        "ex:P12-ikou",
+        "ex:P12-sit1",
+        "ex:P12-sit2",
+        "ex:P12-lst1"
+      ],
+      "retain": ["vocab:kousei", "vocab:kakuchousei", "vocab:kayousei", "vocab:renkei", "vocab:ikou"],
+      "mastery": {
+        "requiredItems": ["vocab:kousei", "vocab:kakuchousei", "vocab:kayousei", "vocab:renkei", "vocab:ikou"],
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "sc:P13",
+      "destination": "P13",
+      "title": "Timelines and negotiation",
+      "objectives": [
+        {
+          "id": "obj:P13-1",
+          "text": "Respond to a request to bring forward"
+        },
+        {
+          "id": "obj:P13-2",
+          "text": "Propose a new date"
+        },
+        {
+          "id": "obj:P13-3",
+          "text": "Reach an agreement"
+        }
+      ],
+      "stages": ["explore", "observe", "listen", "understand", "interact", "practise", "retain", "progress"],
+      "explore": {
+        "image": "img:p13-negotiation",
+        "narration": "You negotiate a release date.",
+        "hotspots": [
+          {
+            "id": "h1",
+            "vocab": "vocab:maedaoshi",
+            "x": 25,
+            "y": 30
+          },
+          {
+            "id": "h2",
+            "vocab": "vocab:ushirodaoshi",
+            "x": 55,
+            "y": 30
+          },
+          {
+            "id": "h3",
+            "vocab": "vocab:chousei",
+            "x": 75,
+            "y": 55
+          },
+          {
+            "id": "h4",
+            "vocab": "vocab:goui",
+            "x": 45,
+            "y": 70
+          }
+        ]
+      },
+      "observe": [
+        "vocab:maedaoshi",
+        "vocab:ushirodaoshi",
+        "vocab:chousei",
+        "vocab:goui",
+        "vocab:enki",
+        "vocab:koushou"
+      ],
+      "listen": [
+        {
+          "id": "lst:P13-1",
+          "ja": "リリースを前倒しできますか。",
+          "reading": "リリースをまえだおしできますか。",
+          "gist": "Can you bring the release forward?"
+        },
+        {
+          "id": "lst:P13-2",
+          "ja": "延期は避けたいです。",
+          "reading": "えんきはさけたいです。",
+          "gist": "We want to avoid postponement."
+        }
+      ],
+      "dialogues": [
+        {
+          "id": "dlg:P13-1",
+          "start": "t1",
+          "turns": [
+            {
+              "id": "t1",
+              "speaker": "staff",
+              "ja": "リリースを前倒しできますか。",
+              "reading": "リリースをまえだおしできますか。",
+              "register": "polite",
+              "next": "t2"
+            },
+            {
+              "id": "t2",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "調整してみます。後ろ倒しになるかもしれません。",
+                  "reading": "ちょうせいしてみます。うしろだおしになるかもしれません。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t3",
+                  "consequence": "The client listens."
+                },
+                {
+                  "id": "c2",
+                  "ja": "むり！",
+                  "reading": "むり！",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t2-retry",
+                  "consequence": "A blunt refusal is not a negotiation."
+                }
+              ]
+            },
+            {
+              "id": "t2-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t2"
+            },
+            {
+              "id": "t3",
+              "speaker": "staff",
+              "ja": "では、いつなら合意できますか。",
+              "reading": "では、いつならごういできますか。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t4",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "らいしゅうなら、合意できるとおもいます。",
+                  "reading": "らいしゅうなら、ごういできるとおもいます。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t5",
+                  "consequence": "The client nods."
+                },
+                {
+                  "id": "c2",
+                  "ja": "しらない。",
+                  "reading": "しらない。",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t4-retry",
+                  "consequence": "That does not help the negotiation."
+                }
+              ]
+            },
+            {
+              "id": "t4-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t5",
+              "speaker": "staff",
+              "ja": "ありがとうございます。延期は避けたいです。",
+              "reading": "ありがとうございます。えんきはさけたいです。",
+              "register": "polite",
+              "end": true
+            }
+          ]
+        }
+      ],
+      "practise": [
+        "ex:P13-maedaoshi",
+        "ex:P13-ushirodaoshi",
+        "ex:P13-chousei",
+        "ex:P13-goui",
+        "ex:P13-enki",
+        "ex:P13-koushou",
+        "ex:P13-sit1",
+        "ex:P13-sit2",
+        "ex:P13-lst1"
+      ],
+      "retain": ["vocab:maedaoshi", "vocab:ushirodaoshi", "vocab:chousei", "vocab:goui", "vocab:enki"],
+      "mastery": {
+        "requiredItems": [
+          "vocab:maedaoshi",
+          "vocab:ushirodaoshi",
+          "vocab:chousei",
+          "vocab:goui",
+          "vocab:enki",
+          "vocab:koushou"
+        ],
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "sc:P14",
+      "destination": "P14",
+      "title": "Presenting and Q&A",
+      "objectives": [
+        {
+          "id": "obj:P14-1",
+          "text": "Open a presentation"
+        },
+        {
+          "id": "obj:P14-2",
+          "text": "Present results"
+        },
+        {
+          "id": "obj:P14-3",
+          "text": "Move to Q&A"
+        }
+      ],
+      "stages": ["explore", "observe", "listen", "understand", "interact", "practise", "retain", "progress"],
+      "explore": {
+        "image": "img:p14-presentation",
+        "narration": "You present results and take questions.",
+        "hotspots": [
+          {
+            "id": "h1",
+            "vocab": "vocab:setsumei",
+            "x": 25,
+            "y": 30
+          },
+          {
+            "id": "h2",
+            "vocab": "vocab:honjitsu",
+            "x": 55,
+            "y": 30
+          },
+          {
+            "id": "h3",
+            "vocab": "vocab:gaiyou",
+            "x": 75,
+            "y": 55
+          },
+          {
+            "id": "h4",
+            "vocab": "vocab:shitsugiouutou",
+            "x": 45,
+            "y": 70
+          }
+        ]
+      },
+      "observe": [
+        "vocab:setsumei",
+        "vocab:honjitsu",
+        "vocab:gaiyou",
+        "vocab:shitsugiouutou",
+        "vocab:ijou",
+        "vocab:kekka"
+      ],
+      "listen": [
+        {
+          "id": "lst:P14-1",
+          "ja": "本日は、ご説明をお願いします。",
+          "reading": "ほんじつは、ごせつめいをおねがいします。",
+          "gist": "Please give your explanation today."
+        },
+        {
+          "id": "lst:P14-2",
+          "ja": "以上です。",
+          "reading": "いじょうです。",
+          "gist": "That is all."
+        }
+      ],
+      "dialogues": [
+        {
+          "id": "dlg:P14-1",
+          "start": "t1",
+          "turns": [
+            {
+              "id": "t1",
+              "speaker": "staff",
+              "ja": "本日は、ご説明をお願いします。",
+              "reading": "ほんじつは、ごせつめいをおねがいします。",
+              "register": "polite",
+              "next": "t2"
+            },
+            {
+              "id": "t2",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "本日は、概要と結果についてご説明します。",
+                  "reading": "ほんじつは、がいようとけっかについてごせつめいします。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t3",
+                  "consequence": "The audience settles."
+                },
+                {
+                  "id": "c2",
+                  "ja": "はじめます！",
+                  "reading": "はじめます！",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t2-retry",
+                  "consequence": "A shouted start is not a proper opening."
+                }
+              ]
+            },
+            {
+              "id": "t2-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t2"
+            },
+            {
+              "id": "t3",
+              "speaker": "staff",
+              "ja": "ご質問はありますか。",
+              "reading": "ごしつもんはありますか。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t4",
+              "speaker": "player",
+              "choices": [
+                {
+                  "id": "c1",
+                  "ja": "以上です。質疑応答にうつります。",
+                  "reading": "いじょうです。しつぎおうとうにうつります。",
+                  "register": "polite",
+                  "correct": true,
+                  "next": "t5",
+                  "consequence": "The audience asks questions."
+                },
+                {
+                  "id": "c2",
+                  "ja": "おわり。",
+                  "reading": "おわり。",
+                  "register": "casual",
+                  "correct": false,
+                  "next": "t4-retry",
+                  "consequence": "A bare \"finished\" is too abrupt."
+                }
+              ]
+            },
+            {
+              "id": "t4-retry",
+              "speaker": "staff",
+              "ja": "すみません、もういちどおねがいします。",
+              "reading": "すみません、もういちどおねがいします。",
+              "register": "polite",
+              "next": "t4"
+            },
+            {
+              "id": "t5",
+              "speaker": "staff",
+              "ja": "ありがとうございました。",
+              "reading": "ありがとうございました。",
+              "register": "polite",
+              "end": true
+            }
+          ]
+        }
+      ],
+      "practise": [
+        "ex:P14-setsumei",
+        "ex:P14-honjitsu",
+        "ex:P14-gaiyou",
+        "ex:P14-shitsugiouutou",
+        "ex:P14-ijou",
+        "ex:P14-kekka",
+        "ex:P14-sit1",
+        "ex:P14-sit2",
+        "ex:P14-lst1"
+      ],
+      "retain": ["vocab:setsumei", "vocab:honjitsu", "vocab:gaiyou", "vocab:shitsugiouutou", "vocab:ijou"],
+      "mastery": {
+        "requiredItems": [
+          "vocab:setsumei",
+          "vocab:honjitsu",
+          "vocab:gaiyou",
+          "vocab:shitsugiouutou",
+          "vocab:ijou",
+          "vocab:kekka"
+        ],
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2
+      },
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex:P01-hajimemashite",
+      "type": "audio-recognition",
+      "skill": "listen",
+      "prompt": {
+        "tts": "はじめまして",
+        "instruction": "Listen, then choose the word you heard."
+      },
+      "options": ["はじめまして", "いいえ", "はい", "ありがとう"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other kana words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:hajimemashite"],
+      "feedback": {
+        "wrong": "You heard はじめまして: \"nice to meet you\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P01-moushi",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"to say (humble)\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["挨拶", "申す", "勤務", "職業"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:moushi"],
+      "feedback": {
+        "wrong": "申す (もうす) means \"to say (humble)\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P01-aisatsu",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"greeting\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["勤務", "職業", "挨拶", "お願い"],
+      "answer": [2],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:aisatsu"],
+      "feedback": {
+        "wrong": "挨拶 (あいさつ) means \"greeting\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P01-kinmu",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"working (at a company)\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["挨拶", "職業", "お願い", "勤務"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:kinmu"],
+      "feedback": {
+        "wrong": "勤務 (きんむ) means \"working (at a company)\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P01-shokugyou",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"occupation\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["職業", "挨拶", "勤務", "お願い"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:shokugyou"],
+      "feedback": {
+        "wrong": "職業 (しょくぎょう) means \"occupation\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P02-sekkei",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"design\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["設計", "開発", "運用", "責任"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:sekkei"],
+      "feedback": {
+        "wrong": "設計 (せっけい) means \"design\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P02-kaihatsu",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"development\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["設計", "開発", "運用", "責任"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:kaihatsu"],
+      "feedback": {
+        "wrong": "開発 (かいはつ) means \"development\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P02-unyou",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"operations\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["設計", "開発", "運用", "責任"],
+      "answer": [2],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:unyou"],
+      "feedback": {
+        "wrong": "運用 (うんよう) means \"operations\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P02-sekinin",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"responsibility\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["設計", "開発", "運用", "責任"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:sekinin"],
+      "feedback": {
+        "wrong": "責任 (せきにん) means \"responsibility\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P02-shigoto",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"work; job\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["仕事", "設計", "開発", "運用"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:shigoto"],
+      "feedback": {
+        "wrong": "仕事 (しごと) means \"work; job\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P03-shoushou",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"a little while\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["少々", "お待たせ", "恐れ入ります", "承知"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:shoushou"],
+      "feedback": {
+        "wrong": "少々 (しょうしょう) means \"a little while\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P03-omatase",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"keeping someone waiting\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["少々", "お待たせ", "恐れ入ります", "承知"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:omatase"],
+      "feedback": {
+        "wrong": "お待たせ (おまたせ) means \"keeping someone waiting\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P03-osoreirimasu",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"excuse me; I am grateful\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["少々", "お待たせ", "恐れ入ります", "承知"],
+      "answer": [2],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:osoreirimasu"],
+      "feedback": {
+        "wrong": "恐れ入ります (おそれいります) means \"excuse me; I am grateful\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P03-shouchi",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"understanding; consent\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["少々", "お待たせ", "恐れ入ります", "承知"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:shouchi"],
+      "feedback": {
+        "wrong": "承知 (しょうち) means \"understanding; consent\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P03-kashikomarimashita",
+      "type": "audio-recognition",
+      "skill": "listen",
+      "prompt": {
+        "tts": "かしこまりました",
+        "instruction": "Listen, then choose the word you heard."
+      },
+      "options": ["かしこまりました", "はじめまして", "ビール", "モノレール"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other kana words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:kashikomarimashita"],
+      "feedback": {
+        "wrong": "You heard かしこまりました: \"certainly (humble)\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P04-anken",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"project; matter\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["案件", "要件", "仕様", "優先"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:anken"],
+      "feedback": {
+        "wrong": "案件 (あんけん) means \"project; matter\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P04-youken",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"requirements\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["案件", "要件", "仕様", "優先"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:youken"],
+      "feedback": {
+        "wrong": "要件 (ようけん) means \"requirements\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P04-shiyou",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"specification\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["案件", "要件", "仕様", "優先"],
+      "answer": [2],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:shiyou"],
+      "feedback": {
+        "wrong": "仕様 (しよう) means \"specification\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P04-sukejuuru",
+      "type": "audio-recognition",
+      "skill": "listen",
+      "prompt": {
+        "tts": "スケジュール",
+        "instruction": "Listen, then choose the word you heard."
+      },
+      "options": ["かしこまりました", "はじめまして", "せんべい", "スケジュール"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Other kana words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:sukejuuru"],
+      "feedback": {
+        "wrong": "You heard スケジュール: \"schedule\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P04-yuusen",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"priority\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["優先", "案件", "要件", "仕様"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:yuusen"],
+      "feedback": {
+        "wrong": "優先 (ゆうせん) means \"priority\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P05-shitsumon",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"question\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["質問", "資料", "共有", "発言"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:shitsumon"],
+      "feedback": {
+        "wrong": "質問 (しつもん) means \"question\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P05-shiryou",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"materials\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["質問", "資料", "共有", "発言"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:shiryou"],
+      "feedback": {
+        "wrong": "資料 (しりょう) means \"materials\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P05-kyouyuu",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"sharing\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["質問", "資料", "共有", "発言"],
+      "answer": [2],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:kyouyuu"],
+      "feedback": {
+        "wrong": "共有 (きょうゆう) means \"sharing\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P05-hatsugen",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"remark\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["質問", "資料", "共有", "発言"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:hatsugen"],
+      "feedback": {
+        "wrong": "発言 (はつげん) means \"remark\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P05-gidai",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"agenda item\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["議題", "質問", "資料", "共有"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:gidai"],
+      "feedback": {
+        "wrong": "議題 (ぎだい) means \"agenda item\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P06-saigen",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"reproduction\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["再現", "手順", "環境", "本番"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:saigen"],
+      "feedback": {
+        "wrong": "再現 (さいげん) means \"reproduction\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P06-tejun",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"steps; procedure\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["再現", "手順", "環境", "本番"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:tejun"],
+      "feedback": {
+        "wrong": "手順 (てじゅん) means \"steps; procedure\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P06-kankyou",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"environment\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["再現", "手順", "環境", "本番"],
+      "answer": [2],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:kankyou"],
+      "feedback": {
+        "wrong": "環境 (かんきょう) means \"environment\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P06-honban",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"production\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["再現", "手順", "環境", "本番"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:honban"],
+      "feedback": {
+        "wrong": "本番 (ほんばん) means \"production\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P06-kenshou",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"testing environment; verification\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["検証", "再現", "手順", "環境"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:kenshou"],
+      "feedback": {
+        "wrong": "検証 (けんしょう) means \"testing environment; verification\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P06-settei",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"settings\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["再現", "設定", "手順", "環境"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:settei"],
+      "feedback": {
+        "wrong": "設定 (せってい) means \"settings\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P07-hassei",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"occurrence\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["発生", "障害", "影響", "方針"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:hassei"],
+      "feedback": {
+        "wrong": "発生 (はっせい) means \"occurrence\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P07-shougai",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"fault; outage\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["発生", "障害", "影響", "方針"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:shougai"],
+      "feedback": {
+        "wrong": "障害 (しょうがい) means \"fault; outage\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P07-eikyou",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"impact\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["発生", "障害", "影響", "方針"],
+      "answer": [2],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:eikyou"],
+      "feedback": {
+        "wrong": "影響 (えいきょう) means \"impact\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P07-houshin",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"policy; approach\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["発生", "障害", "影響", "方針"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:houshin"],
+      "feedback": {
+        "wrong": "方針 (ほうしん) means \"policy; approach\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P07-fukkyuu",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"recovery\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["復旧", "発生", "障害", "影響"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:fukkyuu"],
+      "feedback": {
+        "wrong": "復旧 (ふっきゅう) means \"recovery\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P07-chousa",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"investigation\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["発生", "調査", "障害", "影響"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:chousa"],
+      "feedback": {
+        "wrong": "調査 (ちょうさ) means \"investigation\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P08-youkenteigi",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"requirements definition\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["要件定義", "見積もり", "工数", "納期"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:youkenteigi"],
+      "feedback": {
+        "wrong": "要件定義 (ようけんていぎ) means \"requirements definition\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P08-mitsumori",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"estimate; quotation\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["要件定義", "見積もり", "工数", "納期"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:mitsumori"],
+      "feedback": {
+        "wrong": "見積もり (みつもり) means \"estimate; quotation\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P08-kousuu",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"effort (person-hours)\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["要件定義", "見積もり", "工数", "納期"],
+      "answer": [2],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:kousuu"],
+      "feedback": {
+        "wrong": "工数 (こうすう) means \"effort (person-hours)\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P08-nouki",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"delivery date\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["要件定義", "見積もり", "工数", "納期"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:nouki"],
+      "feedback": {
+        "wrong": "納期 (のうき) means \"delivery date\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P08-hiyou",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"cost\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["費用", "要件定義", "見積もり", "工数"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:hiyou"],
+      "feedback": {
+        "wrong": "費用 (ひよう) means \"cost\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P08-han-i",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"scope; range\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["要件定義", "範囲", "見積もり", "工数"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:han-i"],
+      "feedback": {
+        "wrong": "範囲 (はんい) means \"scope; range\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P09-kenmei",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"email subject\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["件名", "本文", "お詫び", "添付"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:kenmei"],
+      "feedback": {
+        "wrong": "件名 (けんめい) means \"email subject\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P09-honbun",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"body text\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["件名", "本文", "お詫び", "添付"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:honbun"],
+      "feedback": {
+        "wrong": "本文 (ほんぶん) means \"body text\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P09-owabi",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"apology\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["件名", "本文", "お詫び", "添付"],
+      "answer": [2],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:owabi"],
+      "feedback": {
+        "wrong": "お詫び (おわび) means \"apology\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P09-tenpu",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"attachment\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["件名", "本文", "お詫び", "添付"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:tenpu"],
+      "feedback": {
+        "wrong": "添付 (てんぷ) means \"attachment\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P09-atesaki",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"recipient\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["宛先", "件名", "本文", "お詫び"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:atesaki"],
+      "feedback": {
+        "wrong": "宛先 (あてさき) means \"recipient\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P09-shomei",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"signature\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["件名", "署名", "本文", "お詫び"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:shomei"],
+      "feedback": {
+        "wrong": "署名 (しょめい) means \"signature\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P10-kanryou",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"completion\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["完了", "遅延", "状況", "見込み"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:kanryou"],
+      "feedback": {
+        "wrong": "完了 (かんりょう) means \"completion\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P10-chien",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"delay\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["完了", "遅延", "状況", "見込み"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:chien"],
+      "feedback": {
+        "wrong": "遅延 (ちえん) means \"delay\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P10-risuku",
+      "type": "audio-recognition",
+      "skill": "listen",
+      "prompt": {
+        "tts": "リスク",
+        "instruction": "Listen, then choose the word you heard."
+      },
+      "options": ["スケジュール", "かしこまりました", "リスク", "はじめまして"],
+      "answer": [2],
+      "distractorRule": "manual",
+      "distractorNote": "Other kana words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:risuku"],
+      "feedback": {
+        "wrong": "You heard リスク: \"risk\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P10-joukyou",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"situation; status\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["完了", "遅延", "見込み", "状況"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:joukyou"],
+      "feedback": {
+        "wrong": "状況 (じょうきょう) means \"situation; status\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P10-mikomi",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"outlook; expectation\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["見込み", "完了", "遅延", "状況"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:mikomi"],
+      "feedback": {
+        "wrong": "見込み (みこみ) means \"outlook; expectation\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P10-shinkou",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"progress\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["完了", "進行", "遅延", "状況"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:shinkou"],
+      "feedback": {
+        "wrong": "進行 (しんこう) means \"progress\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P11-kusshon",
+      "type": "audio-recognition",
+      "skill": "listen",
+      "prompt": {
+        "tts": "クッション",
+        "instruction": "Listen, then choose the word you heard."
+      },
+      "options": ["クッション", "リスク", "スケジュール", "かしこまりました"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other kana words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:kusshon"],
+      "feedback": {
+        "wrong": "You heard クッション: \"cushion (softening phrase)\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P11-kyoushuku",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"being obliged; sorry to trouble\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["断る", "恐縮", "検討", "難しい"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:kyoushuku"],
+      "feedback": {
+        "wrong": "恐縮 (きょうしゅく) means \"being obliged; sorry to trouble\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P11-kotowaru",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"to decline\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["恐縮", "検討", "断る", "難しい"],
+      "answer": [2],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:kotowaru"],
+      "feedback": {
+        "wrong": "断る (ことわる) means \"to decline\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P11-kentou",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"consideration\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["恐縮", "断る", "難しい", "検討"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:kentou"],
+      "feedback": {
+        "wrong": "検討 (けんとう) means \"consideration\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P11-muzukashii",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"difficult\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["難しい", "恐縮", "断る", "検討"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:muzukashii"],
+      "feedback": {
+        "wrong": "難しい (むずかしい) means \"difficult\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P11-moushiwake",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"apology; excuse\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["恐縮", "申し訳", "断る", "検討"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:moushiwake"],
+      "feedback": {
+        "wrong": "申し訳 (もうしわけ) means \"apology; excuse\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P12-kousei",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"configuration; structure\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["構成", "拡張性", "可用性", "連携"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:kousei"],
+      "feedback": {
+        "wrong": "構成 (こうせい) means \"configuration; structure\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P12-kakuchousei",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"scalability\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["構成", "拡張性", "可用性", "連携"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:kakuchousei"],
+      "feedback": {
+        "wrong": "拡張性 (かくちょうせい) means \"scalability\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P12-kayousei",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"availability\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["構成", "拡張性", "可用性", "連携"],
+      "answer": [2],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:kayousei"],
+      "feedback": {
+        "wrong": "可用性 (かようせい) means \"availability\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P12-renkei",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"integration; coordination\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["構成", "拡張性", "可用性", "連携"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:renkei"],
+      "feedback": {
+        "wrong": "連携 (れんけい) means \"integration; coordination\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P12-ikou",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"migration\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["移行", "構成", "拡張性", "可用性"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:ikou"],
+      "feedback": {
+        "wrong": "移行 (いこう) means \"migration\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P13-maedaoshi",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"bringing forward\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["前倒し", "後ろ倒し", "調整", "合意"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:maedaoshi"],
+      "feedback": {
+        "wrong": "前倒し (まえだおし) means \"bringing forward\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P13-ushirodaoshi",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"pushing back\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["前倒し", "後ろ倒し", "調整", "合意"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:ushirodaoshi"],
+      "feedback": {
+        "wrong": "後ろ倒し (うしろだおし) means \"pushing back\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P13-chousei",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"adjustment\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["前倒し", "後ろ倒し", "調整", "合意"],
+      "answer": [2],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:chousei"],
+      "feedback": {
+        "wrong": "調整 (ちょうせい) means \"adjustment\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P13-goui",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"agreement\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["前倒し", "後ろ倒し", "調整", "合意"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:goui"],
+      "feedback": {
+        "wrong": "合意 (ごうい) means \"agreement\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P13-enki",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"postponement\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["延期", "前倒し", "後ろ倒し", "調整"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:enki"],
+      "feedback": {
+        "wrong": "延期 (えんき) means \"postponement\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P13-koushou",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"negotiation\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["前倒し", "交渉", "後ろ倒し", "調整"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:koushou"],
+      "feedback": {
+        "wrong": "交渉 (こうしょう) means \"negotiation\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P14-setsumei",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"explanation\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["説明", "本日", "概要", "質疑応答"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:setsumei"],
+      "feedback": {
+        "wrong": "説明 (せつめい) means \"explanation\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P14-honjitsu",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"today (formal)\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["説明", "本日", "概要", "質疑応答"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:honjitsu"],
+      "feedback": {
+        "wrong": "本日 (ほんじつ) means \"today (formal)\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P14-gaiyou",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"overview\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["説明", "本日", "概要", "質疑応答"],
+      "answer": [2],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:gaiyou"],
+      "feedback": {
+        "wrong": "概要 (がいよう) means \"overview\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P14-shitsugiouutou",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"question and answer\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["説明", "本日", "概要", "質疑応答"],
+      "answer": [3],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:shitsugiouutou"],
+      "feedback": {
+        "wrong": "質疑応答 (しつぎおうとう) means \"question and answer\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P14-ijou",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"that is all\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["以上", "説明", "本日", "概要"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:ijou"],
+      "feedback": {
+        "wrong": "以上 (いじょう) means \"that is all\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P14-kekka",
+      "type": "sign-reading",
+      "skill": "recognise",
+      "prompt": {
+        "text": "Which one means \"result\"?",
+        "instruction": "Choose the written word."
+      },
+      "options": ["説明", "結果", "本日", "概要"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "Other written words from the same stretch of the journey, chosen from the same category where possible.",
+      "targets": ["vocab:kekka"],
+      "feedback": {
+        "wrong": "結果 (けっか) means \"result\"."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P01-sit1",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "The client asks you to greet them. What do you say?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["ブラウン。", "はじめまして。ブラウンともうします。よろしくお願いいたします。"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:aisatsu"],
+      "feedback": {
+        "wrong": "A bare name is too abrupt in a business meeting."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P01-sit2",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "The client asks where you work. What do you say?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["システムのかいしゃで、はたらいております。", "はたらいてる。"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:kinmu"],
+      "feedback": {
+        "wrong": "Plain speech is not suitable with a client."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P02-sit1",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "You are asked about your work. What do you say?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["せっけい！", "わたしは、システムの設計と開発をたんとうしております。"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:sekkei"],
+      "feedback": {
+        "wrong": "One word does not explain your role."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P02-sit2",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "You are asked about operations. What do you say?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["はい、運用もおこなっております。責任をもってやります。", "やってる。"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:unyou"],
+      "feedback": {
+        "wrong": "Plain speech is too casual."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P02-lst1",
+      "type": "audio-recognition",
+      "skill": "listen",
+      "prompt": {
+        "tts": "せっけいとかいはつをたんとうしております。",
+        "instruction": "Listen, then choose the line you heard."
+      },
+      "options": [
+        "設計と開発をたんとうしております。",
+        "責任をもってやります。",
+        "あなたの仕事について、おしえてください。",
+        "運用も、されていますか。"
+      ],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other lines spoken in this same scene.",
+      "targets": ["vocab:sekkei"],
+      "feedback": {
+        "wrong": "You heard: 設計と開発をたんとうしております。 (I am in charge of design and development.)"
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P03-sit1",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "The receptionist asks you to wait. What do you say?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["はやく！", "はい、かしこまりました。"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:shoushou"],
+      "feedback": {
+        "wrong": "Rushing the receptionist is rude."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P03-sit2",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "The receptionist asks for your name politely. What do you say?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["はい、ブラウンです。よろしくお願いいたします。", "ブラウン。"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:osoreirimasu"],
+      "feedback": {
+        "wrong": "A bare name is too abrupt."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P04-sit1",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "You open a project talk. What do you ask first?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["はやく！", "はい、要件はもうきまっていますか。"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:youken"],
+      "feedback": {
+        "wrong": "Rushing a colleague is rude."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P04-sit2",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "A colleague says the spec may change. What do you ask?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["では、優先するものをおしえてください。", "しらない。"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:yuusen"],
+      "feedback": {
+        "wrong": "That does not move the discussion on."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P05-sit1",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "The chair asks if you shared the materials. You did and have a question. What do you say?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["した！", "はい、共有しました。質問があります。"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:shitsumon"],
+      "feedback": {
+        "wrong": "A shouted \"did it!\" is too casual."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P05-sit2",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "The chair gives you the floor. You want to confirm the agenda. What do you say?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["かくにんさせてください。議題は二つでよろしいでしょうか。", "わからん！"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:gidai"],
+      "feedback": {
+        "wrong": "That is rude in a meeting."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P05-lst1",
+      "type": "audio-recognition",
+      "skill": "listen",
+      "prompt": {
+        "tts": "しりょうはきょうゆうしましたか。",
+        "instruction": "Listen, then choose the line you heard."
+      },
+      "options": ["資料は共有しましたか。", "どうぞ、ご発言ください。", "はい、二つです。"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other lines spoken in this same scene.",
+      "targets": ["vocab:shitsumon"],
+      "feedback": {
+        "wrong": "You heard: 資料は共有しましたか。"
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P06-sit1",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "You are asked how to reproduce the error. What do you say?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["しらない！", "検証環境で、ためしました。本番では出ていません。"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:saigen"],
+      "feedback": {
+        "wrong": "Not helpful and rude."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P06-sit2",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "You are asked if the settings match. What do you say?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["はい、おなじです。かくにんします。", "たぶん。"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:settei"],
+      "feedback": {
+        "wrong": "A vague plain answer is too casual."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P06-lst1",
+      "type": "audio-recognition",
+      "skill": "listen",
+      "prompt": {
+        "tts": "エラーのさいげんてじゅんをおしえてください。",
+        "instruction": "Listen, then choose the line you heard."
+      },
+      "options": ["エラーの再現手順をおしえてください。", "設定はおなじですか。", "おねがいします。"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other lines spoken in this same scene.",
+      "targets": ["vocab:saigen"],
+      "feedback": {
+        "wrong": "You heard: エラーの再現手順をおしえてください。"
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P07-sit1",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "You are asked about the impact. You think the cause is a setting. What do you say?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["しらん！", "はい、げんいんは設定にあるとかんがえられます。調査します。"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:eikyou"],
+      "feedback": {
+        "wrong": "That is rude and unhelpful."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P07-sit2",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "You are asked for the plan. What do you say?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["まず復旧して、そのあとで調査します。", "なおす。"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:houshin"],
+      "feedback": {
+        "wrong": "Plain one-word speech is too casual."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P07-lst1",
+      "type": "audio-recognition",
+      "skill": "listen",
+      "prompt": {
+        "tts": "しょうがいがはっせいしています。",
+        "instruction": "Listen, then choose the line you heard."
+      },
+      "options": [
+        "障害が発生しています。",
+        "たいおうほうしんを、おしえてください。",
+        "障害が発生しています。影響はありますか。",
+        "ありがとうございます。"
+      ],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other lines spoken in this same scene.",
+      "targets": ["vocab:hassei"],
+      "feedback": {
+        "wrong": "You heard: 障害が発生しています。 (A fault is occurring.)"
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P08-sit1",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "The client asks when requirements will be done. What do you say?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["もうすぐ！", "らいしゅうのおわりです。見積もりは、工数でだします。"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:youkenteigi"],
+      "feedback": {
+        "wrong": "A vague shout does not answer."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P08-sit2",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "The client asks for delivery and cost. What do you say?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["はい、まとめておしらせします。", "あとで！"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:nouki"],
+      "feedback": {
+        "wrong": "A shouted \"later\" is rude."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P08-lst1",
+      "type": "audio-recognition",
+      "skill": "listen",
+      "prompt": {
+        "tts": "ようけんていぎは、いつおわりますか。",
+        "instruction": "Listen, then choose the line you heard."
+      },
+      "options": ["要件定義は、いつおわりますか。", "納期と費用の範囲も、おしえてください。", "おねがいします。"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other lines spoken in this same scene.",
+      "targets": ["vocab:youkenteigi"],
+      "feedback": {
+        "wrong": "You heard: 要件定義は、いつおわりますか。"
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P09-sit1",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "A colleague reviews your draft and asks about the subject. What do you say?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["わかった。", "はい、お詫びのメールには、ていねいな本文をかきます。"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:kenmei"],
+      "feedback": {
+        "wrong": "Too casual for a colleague who is reviewing."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P09-sit2",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "A colleague reminds you about the attachment. What do you say?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["はい、宛先と署名も、かくにんします。", "うるさい。"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:tenpu"],
+      "feedback": {
+        "wrong": "That is rude."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P09-lst1",
+      "type": "audio-recognition",
+      "skill": "listen",
+      "prompt": {
+        "tts": "メールのけんめいは、わかりやすくしてください。",
+        "instruction": "Listen, then choose the line you heard."
+      },
+      "options": ["メールの件名は、わかりやすくしてください。", "添付ファイルも、わすれずに。", "おねがいします。"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other lines spoken in this same scene.",
+      "targets": ["vocab:kenmei"],
+      "feedback": {
+        "wrong": "You heard: メールの件名は、わかりやすくしてください。"
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P10-sit1",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "The manager asks for progress. Work is done on time. What do you say?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["ふつう。", "さぎょうは完了しました。遅延はありません。"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:kanryou"],
+      "feedback": {
+        "wrong": "A flat answer is not a report."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P10-sit2",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "The manager asks about risks. You have one. What do you say?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["すこしかだいがあります。見込みをおしらせします。", "ない。"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:risuku"],
+      "feedback": {
+        "wrong": "A bare \"no\" is too blunt."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P11-sit1",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "The client asks for a discount you cannot give. What do you say?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["むり！", "恐縮ですが、むずかしいかとぞんじます。検討させてください。"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:kyoushuku"],
+      "feedback": {
+        "wrong": "A blunt refusal ruins the relationship."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P11-sit2",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "You close the exchange politely. What do you say?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["申し訳ありません。ありがとうございます。", "ごめん。"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:moushiwake"],
+      "feedback": {
+        "wrong": "Too casual for a client."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P12-sit1",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "You are asked about the structure. What do you say?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["ふつう！", "はい、拡張性と可用性をかんがえて、設計しました。"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:kousei"],
+      "feedback": {
+        "wrong": "That says nothing about the design."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P12-sit2",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "You are asked how you will migrate. What do you say?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["すこしずつ移行します。", "いっきに！"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:ikou"],
+      "feedback": {
+        "wrong": "A shouted plan is not professional."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P12-lst1",
+      "type": "audio-recognition",
+      "skill": "listen",
+      "prompt": {
+        "tts": "こうせいをせつめいしてください。",
+        "instruction": "Listen, then choose the line you heard."
+      },
+      "options": ["構成を説明してください。", "連携先との移行は、どうしますか。", "わかりました。"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other lines spoken in this same scene.",
+      "targets": ["vocab:kousei"],
+      "feedback": {
+        "wrong": "You heard: 構成を説明してください。"
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P13-sit1",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "The client asks to bring the release forward. What do you say?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["むり！", "調整してみます。後ろ倒しになるかもしれません。"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:chousei"],
+      "feedback": {
+        "wrong": "A blunt refusal is not a negotiation."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P13-sit2",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "The client asks when you can agree. What do you say?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["らいしゅうなら、合意できるとおもいます。", "しらない。"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:goui"],
+      "feedback": {
+        "wrong": "That does not help the negotiation."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P13-lst1",
+      "type": "audio-recognition",
+      "skill": "listen",
+      "prompt": {
+        "tts": "リリースをまえだおしできますか。",
+        "instruction": "Listen, then choose the line you heard."
+      },
+      "options": [
+        "リリースを前倒しできますか。",
+        "延期は避けたいです。",
+        "では、いつなら合意できますか。",
+        "ありがとうございます。延期は避けたいです。"
+      ],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other lines spoken in this same scene.",
+      "targets": ["vocab:maedaoshi"],
+      "feedback": {
+        "wrong": "You heard: リリースを前倒しできますか。"
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P14-sit1",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "You open the presentation. What do you say?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["はじめます！", "本日は、概要と結果についてご説明します。"],
+      "answer": [1],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:honjitsu"],
+      "feedback": {
+        "wrong": "A shouted start is not a proper opening."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P14-sit2",
+      "type": "response-selection",
+      "skill": "recall",
+      "prompt": {
+        "text": "You finish and move to questions. What do you say?",
+        "instruction": "Choose the better reply."
+      },
+      "options": ["以上です。質疑応答にうつります。", "おわり。"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "The wrong option is the mistake the dialogue lets you make in this situation.",
+      "targets": ["vocab:ijou"],
+      "feedback": {
+        "wrong": "A bare \"finished\" is too abrupt."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "ex:P14-lst1",
+      "type": "audio-recognition",
+      "skill": "listen",
+      "prompt": {
+        "tts": "ほんじつは、ごせつめいをおねがいします。",
+        "instruction": "Listen, then choose the line you heard."
+      },
+      "options": ["本日は、ご説明をお願いします。", "以上です。", "ご質問はありますか。", "ありがとうございました。"],
+      "answer": [0],
+      "distractorRule": "manual",
+      "distractorNote": "Other lines spoken in this same scene.",
+      "targets": ["vocab:setsumei"],
+      "feedback": {
+        "wrong": "You heard: 本日は、ご説明をお願いします。"
+      },
+      "reviewStatus": "unreviewed"
+    }
+  ]
+}

@@ -11,3 +11,7 @@ Each item has a default that work continues with.
 7. **Audio source (OQ-01).** All speech is device text-to-speech. Recorded audio needs either a licensed corpus, a paid voice, or a recording session; each changes the licence manifest and the size budget. Default: device voice with an on-screen notice when none exists.
 8. **How much content, and in what order?** Chapter 1 (6 destinations) is authored. The curriculum has 66 destinations, 134 grammar points and four JLPT levels; at the current authoring rate each chapter is a substantial writing and review job. Default: stop at honest coverage numbers (`dist/coverage.json`, Progress → JLPT) rather than padding. Tell me which chapter or level to author next.
 9. **Real dictionary/kanji data.** Importers for JMdict, KANJIDIC2 and KanjiVG are tested on fixtures only. Pulling the real files was not done in this environment. Default: no third-party data is bundled; kanji stroke-order screens are not built.
+
+## 10. Professional lane unlock gates
+
+The handoff lists P01 to P14 with "requires S1/S2/S3/S4" and three rules (P01 after kana mastery and 100 words; P06 after N4 mastery; P09 after N3 mastery). I mapped each module to a chapter gate in `content/reference/professional.json`: P01 CH01, P02-P03 CH02, P04-P05 CH03, P06-P08 CH04, P09-P11 CH05, P12-P14 CH06. The "100 words" and "kana mastery" conditions are approximated by the CH01 gate, not enforced separately. Please confirm or change the mapping; it only needs that file edited and `npm run journey:ref` re-run.

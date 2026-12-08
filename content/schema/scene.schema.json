@@ -16,7 +16,7 @@
     "reviewStatus"
   ],
   "properties": {
-    "id": { "type": "string", "pattern": "^sc:D\\d{3}$" },
+    "id": { "type": "string", "pattern": "^sc:(D\\d{3}|P\\d{2})$" },
     "destination": { "$ref": "defs.json#/$defs/destinationId" },
     "title": { "type": "string" },
     "objectives": {
@@ -25,7 +25,10 @@
       "items": {
         "type": "object",
         "required": ["id", "text"],
-        "properties": { "id": { "type": "string", "pattern": "^obj:D\\d{3}-\\d+$" }, "text": { "type": "string" } },
+        "properties": {
+          "id": { "type": "string", "pattern": "^obj:(D\\d{3}|P\\d{2})-\\d+$" },
+          "text": { "type": "string" }
+        },
         "additionalProperties": false
       }
     },

@@ -19,4 +19,6 @@ export const levels = ref.levels as {
   kanjiRange: string;
   vocabRange: string;
 }[];
-export const destById = (id: string) => destinations.find((d) => d.id === id);
+/** Professional-lane modules (P01 to P14). Kept apart from the 66 journey destinations so counts stay honest. */
+export const modules = (ref as unknown as { modules: JourneyDestination[] }).modules;
+export const destById = (id: string) => destinations.find((d) => d.id === id) ?? modules.find((d) => d.id === id);

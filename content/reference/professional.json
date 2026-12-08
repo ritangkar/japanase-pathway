@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "1.0.0",
+  "note": "Professional-lane modules P01 to P14 from the handoff (professional_japanese.modules). Unlock gates are a project decision recorded in docs/DECISIONS-NEEDED.md: the handoff says only 'requires S1/S2/S3/S4'.",
+  "modules": [
+    { "id": "P01", "title": "Introducing yourself professionally", "stage": "S1", "gate": "CH01-GATE" },
+    { "id": "P02", "title": "Explaining your role", "stage": "S1", "gate": "CH02-GATE" },
+    { "id": "P03", "title": "Basic business politeness", "stage": "S1", "gate": "CH02-GATE" },
+    { "id": "P04", "title": "Project discussion basics", "stage": "S2", "gate": "CH03-GATE" },
+    { "id": "P05", "title": "Meeting participation", "stage": "S2", "gate": "CH03-GATE" },
+    { "id": "P06", "title": "Technical questions", "stage": "S2", "gate": "CH04-GATE" },
+    { "id": "P07", "title": "Explaining technical problems", "stage": "S3", "gate": "CH04-GATE" },
+    { "id": "P08", "title": "Requirements and estimates", "stage": "S3", "gate": "CH04-GATE" },
+    { "id": "P09", "title": "Business email", "stage": "S3", "gate": "CH05-GATE" },
+    { "id": "P10", "title": "Status updates", "stage": "S3", "gate": "CH05-GATE" },
+    { "id": "P11", "title": "Client communication", "stage": "S3", "gate": "CH05-GATE" },
+    { "id": "P12", "title": "Architecture discussion", "stage": "S4", "gate": "CH06-GATE" },
+    { "id": "P13", "title": "Timelines and negotiation", "stage": "S4", "gate": "CH06-GATE" },
+    { "id": "P14", "title": "Presenting and Q&A", "stage": "S4", "gate": "CH06-GATE" }
+  ]
+}

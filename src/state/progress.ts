@@ -2,7 +2,7 @@ import { signal } from '@preact/signals';
 import { db } from './app';
 import { dueCount, refreshProgress, type SceneConfig } from '../domain/engine';
 import type { DestState } from '../domain/unlock';
-import { chapters, destinations } from '../journey/ref';
+import { chapters, destinations, modules } from '../journey/ref';
 import { sceneFor, packForDestination, lookup } from '../content/store';
 import { computeStreak } from '../domain/streak';
 import { today } from './activity';
@@ -40,7 +40,7 @@ function sceneConfig(destId: string): SceneConfig | undefined {
 
 export async function refreshAll(): Promise<void> {
   const d = db();
-  states.value = await refreshProgress(d, { destinations, chapters, sceneConfig });
+  states.value = await refreshProgress(d, { destinations: [...destinations, ...modules], chapters, sceneConfig });
   due.value = await dueCount(d, Date.now());
   const sessions = (await d.getAll('sessions')) as { date: string; minutesActive: number }[];
   const s = computeStreak(
@@ -67,7 +67,8 @@ async function awardAchievements(bestStreak: number): Promise<void> {
     katakanaLearned: kana('katakana'),
     itemsLearned: learned.length,
     scenesCompleted: progress.filter((p) => p.evidence?.sceneCompleted).length,
-    destinationsMastered: Object.values(states.value).filter((x) => x === 'mastered').length,
+    destinationsMastered: Object.entries(states.value).filter(([id, x]) => x === 'mastered' && id.startsWith('D'))
+      .length,
     // a gate is passed exactly when the first destination of the following chapter has opened
     gatesPassed: chapters.filter((_c, i) => {
       const next = chapters[i + 1]?.destinations[0];
