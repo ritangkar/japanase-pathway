@@ -48,6 +48,16 @@ export interface ProgressRecord {
   mastered: boolean;
   attempts: number;
   bestSceneScore: number;
+  /** Evidence from the latest scene attempts, used by the mastery rule. */
+  evidence?: SceneEvidence;
+  /** For chapter gates (ids like CH01-GATE): the best gate result. */
+  gate?: { mixedPct: number; mockPct: number | null; criticalErrors: number };
+}
+export interface SceneEvidence {
+  sceneCompleted: boolean;
+  criticalErrors: number;
+  listeningPassed: boolean;
+  readingPassed: boolean;
 }
 export interface SessionRecord {
   id: string;

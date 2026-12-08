@@ -1,6 +1,6 @@
 # Status
 
-Last updated: end of PH2.
+Last updated: end of PH3.
 
 ## Implemented
 
@@ -12,6 +12,8 @@ Last updated: end of PH2.
 - Tests: 31 unit (fake-indexeddb, includes property test export→import checksum equality and failure injection proving no partial writes) and 5 e2e.
 
 - PH2 content system: JSON Schemas, content linter (schema, references, traceability, readings via kuromoji, register, exercise unambiguity and distractor rules, dialogue branching and retry paths, kanji gate, audio hash, remap/registry, review-status honesty), scripts (`content:check`, `content:audio`, `content:registry`, `content:coverage`, importers, pack builder), pack loader with hash verification and all-or-nothing explicit download into the Cache API, ID remap on learner data, `coverage.json` and `packs/index.json` emitted by `npm run build`. 56 unit tests, including broken-content fixtures.
+
+- PH3 learning engine (no UI yet): FSRS scheduler per item and skill (`ts-fsrs` behind a pure adapter), mastery (item learned, M-DEFAULT destination rule), unlock chain and chapter-gate thresholds, adaptive scaffolding, weakness and remedial selection, daily session planner (time-budget aware, new-item budget 12/1/3, backlog protection, interleaving), streaks with rest days and freezes, XP constants, and IndexedDB glue (`submitReview`, `refreshProgress`, scene and gate results). 45 more unit tests including the properties "review never yields a past due date" and "unlock never occurs when mastery rules fail".
 
 ## Partial
 
