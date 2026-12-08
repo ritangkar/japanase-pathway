@@ -2348,5 +2348,1005 @@
       "exercises": ["ex:G3-09-1"]
     },
     "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G2-01",
+    "pattern": "にわたって / をはじめ / をめぐって / を通じて",
+    "level": "N2",
+    "register": "polite",
+    "summary": "Scope or topic: over a span; starting with; centred on; throughout.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "をめぐって = about a point of dispute. にわたって = over a range of time or space. をはじめ = starting with."
+      }
+    ],
+    "examples": ["sent:G2-01-1", "sent:G2-01-2"],
+    "firstScene": "D601",
+    "recycledIn": [],
+    "exercises": ["ex:G2-01-1"],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D601",
+      "scenarios": ["sc:D601"],
+      "exercises": ["ex:G2-01-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G2-02",
+    "pattern": "に応じて / に基づいて / にしたがって / につれて",
+    "level": "N2",
+    "register": "polite",
+    "summary": "Depending on; based on; in accordance with; as (something changes).",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "に応じて = in line with. に基づいて = based on. につれて = as one thing changes, so does another."
+      }
+    ],
+    "examples": ["sent:G2-02-1", "sent:G2-02-2"],
+    "firstScene": "D601",
+    "recycledIn": [],
+    "exercises": ["ex:G2-02-1"],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D601",
+      "scenarios": ["sc:D601"],
+      "exercises": ["ex:G2-02-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G2-03",
+    "pattern": "に関して / に際して / に先立って / にあたって",
+    "level": "N2",
+    "register": "polite",
+    "summary": "Formal markers for \"regarding\", \"on the occasion of\" and \"prior to\".",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "に際して and にあたって = at the time of. に先立って = before. に関して = regarding."
+      }
+    ],
+    "examples": ["sent:G2-03-1", "sent:G2-03-2"],
+    "firstScene": "D602",
+    "recycledIn": [],
+    "exercises": ["ex:G2-03-1"],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D602",
+      "scenarios": ["sc:D602"],
+      "exercises": ["ex:G2-03-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G2-04",
+    "pattern": "わけにはいかない / ざるを得ない / ないではいられない",
+    "level": "N2",
+    "register": "polite",
+    "summary": "Cannot possibly; have no choice but to; cannot help doing.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "ざるを得ない: stem + ざる (する → せざる). ないではいられない = cannot help but."
+      }
+    ],
+    "examples": ["sent:G2-04-1", "sent:G2-04-2"],
+    "firstScene": "D602",
+    "recycledIn": [],
+    "exercises": ["ex:G2-04-1"],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D602",
+      "scenarios": ["sc:D602"],
+      "exercises": ["ex:G2-04-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G2-05",
+    "pattern": "ものの / にもかかわらず / くせに / ながらも / とはいえ",
+    "level": "N2",
+    "register": "polite",
+    "summary": "Although; despite.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "ものの = although (fact acknowledged). にもかかわらず = despite. くせに = although (critical, informal)."
+      }
+    ],
+    "examples": ["sent:G2-05-1", "sent:G2-05-2"],
+    "firstScene": "D603",
+    "recycledIn": [],
+    "exercises": ["ex:G2-05-1"],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D603",
+      "scenarios": ["sc:D603"],
+      "exercises": ["ex:G2-05-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G2-06",
+    "pattern": "かねない / かねる / がたい / 得る / きる / ぬく",
+    "level": "N2",
+    "register": "polite",
+    "summary": "Possible risk; hard to; able to; do completely; see through.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "ます-stem + かねない = might well (bad). ます-stem + かねる = cannot bring oneself to. きる = to the end."
+      }
+    ],
+    "examples": ["sent:G2-06-1", "sent:G2-06-2"],
+    "firstScene": "D603",
+    "recycledIn": [],
+    "exercises": ["ex:G2-06-1"],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D603",
+      "scenarios": ["sc:D603"],
+      "exercises": ["ex:G2-06-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G2-07",
+    "pattern": "つつ / つつある / つつも",
+    "level": "N2",
+    "register": "polite",
+    "summary": "In the process of; while (concession).",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "ます-stem + つつある = in the process of changing. ます-stem + つつも = although."
+      }
+    ],
+    "examples": ["sent:G2-07-1", "sent:G2-07-2"],
+    "firstScene": "D603",
+    "recycledIn": [],
+    "exercises": ["ex:G2-07-1"],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D603",
+      "scenarios": ["sc:D603"],
+      "exercises": ["ex:G2-07-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G2-08",
+    "pattern": "あげく / 末に / 次第 / とたん / か〜ないかのうちに",
+    "level": "N2",
+    "register": "polite",
+    "summary": "Outcome after effort; as soon as.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "あげく = after a long, bad process. とたん = the instant. 次第 = as soon as (intended action)."
+      }
+    ],
+    "examples": ["sent:G2-08-1", "sent:G2-08-2"],
+    "firstScene": "D604",
+    "recycledIn": [],
+    "exercises": ["ex:G2-08-1"],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D604",
+      "scenarios": ["sc:D604"],
+      "exercises": ["ex:G2-08-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G2-09",
+    "pattern": "ばかりに / だけに / からこそ / ものか",
+    "level": "N2",
+    "register": "polite",
+    "summary": "Because (a bad result); precisely because; emphatic denial.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "からこそ = precisely because. ばかりに = just because (a bad result). ものか = emphatic \"no way\"."
+      }
+    ],
+    "examples": ["sent:G2-09-1", "sent:G2-09-2"],
+    "firstScene": "D604",
+    "recycledIn": [],
+    "exercises": ["ex:G2-09-1"],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D604",
+      "scenarios": ["sc:D604"],
+      "exercises": ["ex:G2-09-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G2-10",
+    "pattern": "ようがない / に限って / にかけては",
+    "level": "N2",
+    "register": "polite",
+    "summary": "No way to; of all times; when it comes to.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "ます-stem + ようがない = no way to. にかけては = when it comes to (skill)."
+      }
+    ],
+    "examples": ["sent:G2-10-1", "sent:G2-10-2"],
+    "firstScene": "D605",
+    "recycledIn": [],
+    "exercises": ["ex:G2-10-1"],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D605",
+      "scenarios": ["sc:D605"],
+      "exercises": ["ex:G2-10-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G2-11",
+    "pattern": "に相違ない / にほかならない / に違いない",
+    "level": "N2",
+    "register": "polite",
+    "summary": "Must be; nothing other than.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "にほかならない = nothing but; に相違ない = no doubt."
+      }
+    ],
+    "examples": ["sent:G2-11-1", "sent:G2-11-2"],
+    "firstScene": "D605",
+    "recycledIn": [],
+    "exercises": ["ex:G2-11-1"],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D605",
+      "scenarios": ["sc:D605"],
+      "exercises": ["ex:G2-11-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G2-12",
+    "pattern": "ことはない / までもない / かいがある",
+    "level": "N2",
+    "register": "polite",
+    "summary": "No need to; worth the effort.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "ことはない = no need. までもない = no need to go as far as. かいがある = it paid off."
+      }
+    ],
+    "examples": ["sent:G2-12-1", "sent:G2-12-2"],
+    "firstScene": "D606",
+    "recycledIn": [],
+    "exercises": ["ex:G2-12-1"],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D606",
+      "scenarios": ["sc:D606"],
+      "exercises": ["ex:G2-12-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G2-13",
+    "pattern": "ずくめ / まみれ / だらけ / っぽい / めく",
+    "level": "N2",
+    "register": "polite",
+    "summary": "Full of; covered in; having the quality of.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "だらけ = full of (usually bad). まみれ = smeared with. っぽい = -ish, tends to."
+      }
+    ],
+    "examples": ["sent:G2-13-1", "sent:G2-13-2"],
+    "firstScene": "D606",
+    "recycledIn": [],
+    "exercises": ["ex:G2-13-1"],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D606",
+      "scenarios": ["sc:D606"],
+      "exercises": ["ex:G2-13-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G2-14",
+    "pattern": "上で / 上に / 上は / 上からは",
+    "level": "N2",
+    "register": "polite",
+    "summary": "After doing; on top of; given that.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "た-form + 上で = after. plain form + 上に = on top of that."
+      }
+    ],
+    "examples": ["sent:G2-14-1", "sent:G2-14-2"],
+    "firstScene": "D607",
+    "recycledIn": [],
+    "exercises": ["ex:G2-14-1"],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D607",
+      "scenarios": ["sc:D607"],
+      "exercises": ["ex:G2-14-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G2-15",
+    "pattern": "がてら / かたがた / 上で (dual purpose)",
+    "level": "N2",
+    "register": "polite",
+    "summary": "Doing one thing while doing another.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "がてら = while (casual errand). かたがた = also (formal)."
+      }
+    ],
+    "examples": ["sent:G2-15-1", "sent:G2-15-2"],
+    "firstScene": "D607",
+    "recycledIn": [],
+    "exercises": ["ex:G2-15-1"],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D607",
+      "scenarios": ["sc:D607"],
+      "exercises": ["ex:G2-15-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G2-16",
+    "pattern": "ともなると / ともなれば",
+    "level": "N2",
+    "register": "polite",
+    "summary": "Once someone/something reaches a status, then...",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "Noun + ともなると = \"when it comes to being X\". Describes what is natural at that level."
+      }
+    ],
+    "examples": ["sent:G2-16-1", "sent:G2-16-2"],
+    "firstScene": "D608",
+    "recycledIn": [],
+    "exercises": ["ex:G2-16-1"],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D608",
+      "scenarios": ["sc:D608"],
+      "exercises": ["ex:G2-16-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G2-17",
+    "pattern": "さえ〜ば / たら最後 / ようものなら",
+    "level": "N2",
+    "register": "polite",
+    "summary": "If only; once ... then; if one dared to.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "さえ + ば = just do X and all is well. ようものなら = if (it happened), a bad result would follow."
+      }
+    ],
+    "examples": ["sent:G2-17-1", "sent:G2-17-2"],
+    "firstScene": "D608",
+    "recycledIn": [],
+    "exercises": ["ex:G2-17-1"],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D608",
+      "scenarios": ["sc:D608"],
+      "exercises": ["ex:G2-17-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G2-18",
+    "pattern": "ながら / つつ (simultaneity, concession)",
+    "level": "N2",
+    "register": "polite",
+    "summary": "While; although.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "ながら also means \"although\" when the two parts clash: せまいながら = although small."
+      }
+    ],
+    "examples": ["sent:G2-18-1", "sent:G2-18-2"],
+    "firstScene": "D608",
+    "recycledIn": [],
+    "exercises": ["ex:G2-18-1"],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D608",
+      "scenarios": ["sc:D608"],
+      "exercises": ["ex:G2-18-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G2-19",
+    "pattern": "をきっかけに / を契機に / を機に",
+    "level": "N2",
+    "register": "polite",
+    "summary": "Triggered by; on the occasion of.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "Noun + をきっかけに = prompted by. を機に is more formal."
+      }
+    ],
+    "examples": ["sent:G2-19-1", "sent:G2-19-2"],
+    "firstScene": "D609",
+    "recycledIn": [],
+    "exercises": ["ex:G2-19-1"],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D609",
+      "scenarios": ["sc:D609"],
+      "exercises": ["ex:G2-19-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G2-20",
+    "pattern": "に伴って / とともに / 一方 / 反面",
+    "level": "N2",
+    "register": "polite",
+    "summary": "Along with; on the other hand.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "とともに = together with / as. 反面 = on the other hand (same subject has two sides)."
+      }
+    ],
+    "examples": ["sent:G2-20-1", "sent:G2-20-2"],
+    "firstScene": "D609",
+    "recycledIn": [],
+    "exercises": ["ex:G2-20-1"],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D609",
+      "scenarios": ["sc:D609"],
+      "exercises": ["ex:G2-20-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G2-21",
+    "pattern": "ものがある / というものだ / とは限らない",
+    "level": "N2",
+    "register": "polite",
+    "summary": "Has something; that is what it is; not necessarily.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "とは限らない = not always. というものだ states what something is."
+      }
+    ],
+    "examples": ["sent:G2-21-1", "sent:G2-21-2"],
+    "firstScene": "D609",
+    "recycledIn": [],
+    "exercises": ["ex:G2-21-1"],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D609",
+      "scenarios": ["sc:D609"],
+      "exercises": ["ex:G2-21-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G2-22",
+    "pattern": "Formal written style (である, ではなかろうか)",
+    "level": "N2",
+    "register": "written",
+    "summary": "Written essays use である and ではなかろうか.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "ではなかろうか = \"wouldn’t it be that\" (a gentle written suggestion)."
+      }
+    ],
+    "examples": ["sent:G2-22-1", "sent:G2-22-2"],
+    "firstScene": "D610",
+    "recycledIn": [],
+    "exercises": ["ex:G2-22-1"],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D610",
+      "scenarios": ["sc:D610"],
+      "exercises": ["ex:G2-22-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G2-23",
+    "pattern": "Keigo mastery (ご〜いただく, お〜いただく, でいらっしゃる)",
+    "level": "N2",
+    "register": "humble",
+    "summary": "Polite requests and descriptions in service and business language.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "ご + noun + いただく = humble \"receive the favour of\". でいらっしゃる = honorific \"is\"."
+      }
+    ],
+    "examples": ["sent:G2-23-1", "sent:G2-23-2"],
+    "firstScene": "D611",
+    "recycledIn": [],
+    "exercises": ["ex:G2-23-1"],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D611",
+      "scenarios": ["sc:D611"],
+      "exercises": ["ex:G2-23-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G2-24",
+    "pattern": "Business formulae",
+    "level": "N2",
+    "register": "humble",
+    "summary": "Fixed greetings used in email and on the phone.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "いつもお世話になっております = standard opening. よろしくお願い申し上げます = standard closing."
+      }
+    ],
+    "examples": ["sent:G2-24-1", "sent:G2-24-2"],
+    "firstScene": "D611",
+    "recycledIn": [],
+    "exercises": ["ex:G2-24-1"],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D611",
+      "scenarios": ["sc:D611"],
+      "exercises": ["ex:G2-24-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G2-25",
+    "pattern": "Passive in news, indirect passive",
+    "level": "N2",
+    "register": "polite",
+    "summary": "Reports facts in the passive; also shows a bother caused by someone.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "ビルが建てられた = a building was built. となりの人にさわがれた = I was bothered by neighbour’s noise."
+      }
+    ],
+    "examples": ["sent:G2-25-1", "sent:G2-25-2"],
+    "firstScene": "D610",
+    "recycledIn": [],
+    "exercises": ["ex:G2-25-1"],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D610",
+      "scenarios": ["sc:D610"],
+      "exercises": ["ex:G2-25-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G2-26",
+    "pattern": "Nominalisation and noun phrases",
+    "level": "N2",
+    "register": "polite",
+    "summary": "Turn a clause into a noun: こと, の, ということ.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "かれが来たということ = the fact that he came."
+      }
+    ],
+    "examples": ["sent:G2-26-1", "sent:G2-26-2"],
+    "firstScene": "D610",
+    "recycledIn": [],
+    "exercises": ["ex:G2-26-1"],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D610",
+      "scenarios": ["sc:D610"],
+      "exercises": ["ex:G2-26-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G2-27",
+    "pattern": "Hedging and softening in meetings",
+    "level": "N2",
+    "register": "humble",
+    "summary": "Soften opinions with かと存じます or かもしれません.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "Plain form + かと存じます = humble \"I think\". かもしれません = may."
+      }
+    ],
+    "examples": ["sent:G2-27-1", "sent:G2-27-2"],
+    "firstScene": "D611",
+    "recycledIn": [],
+    "exercises": ["ex:G2-27-1"],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D611",
+      "scenarios": ["sc:D611"],
+      "exercises": ["ex:G2-27-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G2-28",
+    "pattern": "Evaluation expressions (べき)",
+    "level": "N2",
+    "register": "polite",
+    "summary": "Says what should or should not be done.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "Dictionary form + べきだ = ought to. べきではない = ought not."
+      }
+    ],
+    "examples": ["sent:G2-28-1", "sent:G2-28-2"],
+    "firstScene": "D610",
+    "recycledIn": [],
+    "exercises": ["ex:G2-28-1"],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D610",
+      "scenarios": ["sc:D610"],
+      "exercises": ["ex:G2-28-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G2-29",
+    "pattern": "にしろ / にせよ / にしても",
+    "level": "N2",
+    "register": "polite",
+    "summary": "Whether; even if; whichever.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "にしろ = even if. にせよ is formal. A にせよ B にせよ = whether A or B."
+      }
+    ],
+    "examples": ["sent:G2-29-1", "sent:G2-29-2"],
+    "firstScene": "D610",
+    "recycledIn": [],
+    "exercises": ["ex:G2-29-1"],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D610",
+      "scenarios": ["sc:D610"],
+      "exercises": ["ex:G2-29-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G2-30",
+    "pattern": "ようでは / ことには / ないことには",
+    "level": "N2",
+    "register": "polite",
+    "summary": "If that is the case, it is a problem; unless.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "ないことには + negative = \"unless we do it\"."
+      }
+    ],
+    "examples": ["sent:G2-30-1", "sent:G2-30-2"],
+    "firstScene": "D610",
+    "recycledIn": [],
+    "exercises": ["ex:G2-30-1"],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D610",
+      "scenarios": ["sc:D610"],
+      "exercises": ["ex:G2-30-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G2-31",
+    "pattern": "に限らず / のみならず / はもとより",
+    "level": "N2",
+    "register": "polite",
+    "summary": "Not only; let alone.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "のみならず = not only (formal). はもとより = needless to say."
+      }
+    ],
+    "examples": ["sent:G2-31-1", "sent:G2-31-2"],
+    "firstScene": "D610",
+    "recycledIn": [],
+    "exercises": ["ex:G2-31-1"],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D610",
+      "scenarios": ["sc:D610"],
+      "exercises": ["ex:G2-31-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G2-32",
+    "pattern": "かたわら / 一方で",
+    "level": "N2",
+    "register": "polite",
+    "summary": "While doing X as a main activity, also Y.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "Noun/verb + かたわら = alongside."
+      }
+    ],
+    "examples": ["sent:G2-32-1", "sent:G2-32-2"],
+    "firstScene": "D610",
+    "recycledIn": [],
+    "exercises": ["ex:G2-32-1"],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D610",
+      "scenarios": ["sc:D610"],
+      "exercises": ["ex:G2-32-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G2-33",
+    "pattern": "をものともせず / をよそに",
+    "level": "N2",
+    "register": "polite",
+    "summary": "In defiance of; paying no heed to.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "Noun + をものともせず = undaunted by."
+      }
+    ],
+    "examples": ["sent:G2-33-1", "sent:G2-33-2"],
+    "firstScene": "D610",
+    "recycledIn": [],
+    "exercises": ["ex:G2-33-1"],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D610",
+      "scenarios": ["sc:D610"],
+      "exercises": ["ex:G2-33-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G2-34",
+    "pattern": "ずにはおかない / ずにはすまない",
+    "level": "N2",
+    "register": "polite",
+    "summary": "Cannot help but; will not get away without.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "ずにはおかない = it will surely cause. ずにはすまない = one cannot avoid."
+      }
+    ],
+    "examples": ["sent:G2-34-1", "sent:G2-34-2"],
+    "firstScene": "D610",
+    "recycledIn": [],
+    "exercises": ["ex:G2-34-1"],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D610",
+      "scenarios": ["sc:D610"],
+      "exercises": ["ex:G2-34-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G2-35",
+    "pattern": "といえども / とはいえ",
+    "level": "N2",
+    "register": "polite",
+    "summary": "Even though; although.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "といえども = even (a person of that kind). とはいえ = that said."
+      }
+    ],
+    "examples": ["sent:G2-35-1", "sent:G2-35-2"],
+    "firstScene": "D610",
+    "recycledIn": [],
+    "exercises": ["ex:G2-35-1"],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D610",
+      "scenarios": ["sc:D610"],
+      "exercises": ["ex:G2-35-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G2-36",
+    "pattern": "に至るまで / にいたって",
+    "level": "N2",
+    "register": "polite",
+    "summary": "Right down to; only when it reached that point.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "にいたるまで = down to even. にいたって = only at that stage."
+      }
+    ],
+    "examples": ["sent:G2-36-1", "sent:G2-36-2"],
+    "firstScene": "D610",
+    "recycledIn": [],
+    "exercises": ["ex:G2-36-1"],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D610",
+      "scenarios": ["sc:D610"],
+      "exercises": ["ex:G2-36-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G2-37",
+    "pattern": "ところを / ところで (set expressions)",
+    "level": "N2",
+    "register": "humble",
+    "summary": "Even though (courtesy); even if (futile).",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "お忙しいところを = polite thanks. た-form + ところで + negative = even if, it is useless."
+      }
+    ],
+    "examples": ["sent:G2-37-1", "sent:G2-37-2"],
+    "firstScene": "D610",
+    "recycledIn": [],
+    "exercises": ["ex:G2-37-1"],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D610",
+      "scenarios": ["sc:D610"],
+      "exercises": ["ex:G2-37-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G2-38",
+    "pattern": "わけがない / どころか",
+    "level": "N2",
+    "register": "polite",
+    "summary": "There is no way; far from.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "わけがない = there is no reason that. どころか = far from."
+      }
+    ],
+    "examples": ["sent:G2-38-1", "sent:G2-38-2"],
+    "firstScene": "D610",
+    "recycledIn": [],
+    "exercises": ["ex:G2-38-1"],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D610",
+      "scenarios": ["sc:D610"],
+      "exercises": ["ex:G2-38-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G2-39",
+    "pattern": "ものだから / ことだから",
+    "level": "N2",
+    "register": "polite",
+    "summary": "Because (an excuse); knowing that person.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "ものだから = I did X, so (excuse). ことだから = given that person/thing."
+      }
+    ],
+    "examples": ["sent:G2-39-1", "sent:G2-39-2"],
+    "firstScene": "D610",
+    "recycledIn": [],
+    "exercises": ["ex:G2-39-1"],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D610",
+      "scenarios": ["sc:D610"],
+      "exercises": ["ex:G2-39-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G2-40",
+    "pattern": "際 / にあたって / に際して",
+    "level": "N2",
+    "register": "honorific",
+    "summary": "At the time of.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "際 = when (formal). Noun の + 際は = \"when you ...\"."
+      }
+    ],
+    "examples": ["sent:G2-40-1", "sent:G2-40-2"],
+    "firstScene": "D610",
+    "recycledIn": [],
+    "exercises": ["ex:G2-40-1"],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D610",
+      "scenarios": ["sc:D610"],
+      "exercises": ["ex:G2-40-1"]
+    },
+    "reviewStatus": "unreviewed"
   }
 ]

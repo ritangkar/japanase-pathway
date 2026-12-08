@@ -7294,5 +7294,1860 @@
       "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
     },
     "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:議",
+    "character": "議",
+    "meanings": ["deliberation"],
+    "readings": {
+      "on": ["ギ"],
+      "kun": []
+    },
+    "strokeCount": 20,
+    "strokeData": "kvg:08b70",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "会議",
+        "reading": "かいぎ",
+        "vocab": "vocab:kaigi"
+      },
+      {
+        "word": "議論",
+        "reading": "ぎろん",
+        "vocab": "vocab:giron"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D603",
+      "scenarios": ["sc:D603"],
+      "exercises": ["ex:kanji-08b70"]
+    },
+    "exercises": ["ex:kanji-08b70"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:報",
+    "character": "報",
+    "meanings": ["report; news"],
+    "readings": {
+      "on": ["ホウ"],
+      "kun": ["むく"]
+    },
+    "strokeCount": 12,
+    "strokeData": "kvg:05831",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "報告",
+        "reading": "ほうこく",
+        "vocab": "vocab:houkoku"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D603",
+      "scenarios": ["sc:D603"],
+      "exercises": ["ex:kanji-05831"]
+    },
+    "exercises": ["ex:kanji-05831"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:告",
+    "character": "告",
+    "meanings": ["tell"],
+    "readings": {
+      "on": ["コク"],
+      "kun": ["つ"]
+    },
+    "strokeCount": 7,
+    "strokeData": "kvg:0544a",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "報告",
+        "reading": "ほうこく",
+        "vocab": "vocab:houkoku"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D603",
+      "scenarios": ["sc:D603"],
+      "exercises": ["ex:kanji-0544a"]
+    },
+    "exercises": ["ex:kanji-0544a"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:課",
+    "character": "課",
+    "meanings": ["section; lesson"],
+    "readings": {
+      "on": ["カ"],
+      "kun": []
+    },
+    "strokeCount": 15,
+    "strokeData": "kvg:08ab2",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "課題",
+        "reading": "かだい",
+        "vocab": "vocab:kadai"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D603",
+      "scenarios": ["sc:D603"],
+      "exercises": ["ex:kanji-08ab2"]
+    },
+    "exercises": ["ex:kanji-08ab2"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:談",
+    "character": "談",
+    "meanings": ["talk; discuss"],
+    "readings": {
+      "on": ["ダン"],
+      "kun": []
+    },
+    "strokeCount": 15,
+    "strokeData": "kvg:08ac7",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "相談",
+        "reading": "そうだん",
+        "vocab": "vocab:soudan"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D603",
+      "scenarios": ["sc:D603"],
+      "exercises": ["ex:kanji-08ac7"]
+    },
+    "exercises": ["ex:kanji-08ac7"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:相",
+    "character": "相",
+    "meanings": ["mutual; aspect"],
+    "readings": {
+      "on": ["ソウ", "ショウ"],
+      "kun": ["あい"]
+    },
+    "strokeCount": 9,
+    "strokeData": "kvg:076f8",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "相談",
+        "reading": "そうだん",
+        "vocab": "vocab:soudan"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D603",
+      "scenarios": ["sc:D603"],
+      "exercises": ["ex:kanji-076f8"]
+    },
+    "exercises": ["ex:kanji-076f8"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:客",
+    "character": "客",
+    "meanings": ["guest; customer"],
+    "readings": {
+      "on": ["キャク", "カク"],
+      "kun": []
+    },
+    "strokeCount": 9,
+    "strokeData": "kvg:05ba2",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "お客様",
+        "reading": "おきゃくさま",
+        "vocab": "vocab:okyakusama"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D604",
+      "scenarios": ["sc:D604"],
+      "exercises": ["ex:kanji-05ba2"]
+    },
+    "exercises": ["ex:kanji-05ba2"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:様",
+    "character": "様",
+    "meanings": ["manner; Mr/Ms"],
+    "readings": {
+      "on": ["ヨウ"],
+      "kun": ["さま"]
+    },
+    "strokeCount": 14,
+    "strokeData": "kvg:069d8",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "お客様",
+        "reading": "おきゃくさま",
+        "vocab": "vocab:okyakusama"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D604",
+      "scenarios": ["sc:D604"],
+      "exercises": ["ex:kanji-069d8"]
+    },
+    "exercises": ["ex:kanji-069d8"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:故",
+    "character": "故",
+    "meanings": ["reason; deceased"],
+    "readings": {
+      "on": ["コ"],
+      "kun": ["ゆえ"]
+    },
+    "strokeCount": 9,
+    "strokeData": "kvg:06545",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "故障",
+        "reading": "こしょう",
+        "vocab": "vocab:koshou"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D604",
+      "scenarios": ["sc:D604"],
+      "exercises": ["ex:kanji-06545"]
+    },
+    "exercises": ["ex:kanji-06545"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:障",
+    "character": "障",
+    "meanings": ["obstacle"],
+    "readings": {
+      "on": ["ショウ"],
+      "kun": ["さわ"]
+    },
+    "strokeCount": 14,
+    "strokeData": "kvg:0969c",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "故障",
+        "reading": "こしょう",
+        "vocab": "vocab:koshou"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D604",
+      "scenarios": ["sc:D604"],
+      "exercises": ["ex:kanji-0969c"]
+    },
+    "exercises": ["ex:kanji-0969c"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:交",
+    "character": "交",
+    "meanings": ["mix; exchange"],
+    "readings": {
+      "on": ["コウ"],
+      "kun": ["まじ", "か"]
+    },
+    "strokeCount": 6,
+    "strokeData": "kvg:04ea4",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "交換",
+        "reading": "こうかん",
+        "vocab": "vocab:koukan"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D604",
+      "scenarios": ["sc:D604"],
+      "exercises": ["ex:kanji-04ea4"]
+    },
+    "exercises": ["ex:kanji-04ea4"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:換",
+    "character": "換",
+    "meanings": ["exchange"],
+    "readings": {
+      "on": ["カン"],
+      "kun": ["か"]
+    },
+    "strokeCount": 12,
+    "strokeData": "kvg:063db",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "交換",
+        "reading": "こうかん",
+        "vocab": "vocab:koukan"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D604",
+      "scenarios": ["sc:D604"],
+      "exercises": ["ex:kanji-063db"]
+    },
+    "exercises": ["ex:kanji-063db"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:対",
+    "character": "対",
+    "meanings": ["opposite; against"],
+    "readings": {
+      "on": ["タイ", "ツイ"],
+      "kun": []
+    },
+    "strokeCount": 7,
+    "strokeData": "kvg:05bfe",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "反対",
+        "reading": "はんたい",
+        "vocab": "vocab:hantai"
+      },
+      {
+        "word": "対応",
+        "reading": "たいおう",
+        "vocab": "vocab:taiou"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D601",
+      "scenarios": ["sc:D601"],
+      "exercises": ["ex:kanji-05bfe"]
+    },
+    "exercises": ["ex:kanji-05bfe"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:応",
+    "character": "応",
+    "meanings": ["respond"],
+    "readings": {
+      "on": ["オウ"],
+      "kun": ["こた"]
+    },
+    "strokeCount": 7,
+    "strokeData": "kvg:05fdc",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "対応",
+        "reading": "たいおう",
+        "vocab": "vocab:taiou"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D604",
+      "scenarios": ["sc:D604"],
+      "exercises": ["ex:kanji-05fdc"]
+    },
+    "exercises": ["ex:kanji-05fdc"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:携",
+    "character": "携",
+    "meanings": ["carry"],
+    "readings": {
+      "on": ["ケイ"],
+      "kun": ["たずさ"]
+    },
+    "strokeCount": 13,
+    "strokeData": "kvg:0643a",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "携帯",
+        "reading": "けいたい",
+        "vocab": "vocab:keitai"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D605",
+      "scenarios": ["sc:D605"],
+      "exercises": ["ex:kanji-0643a"]
+    },
+    "exercises": ["ex:kanji-0643a"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:帯",
+    "character": "帯",
+    "meanings": ["belt; zone"],
+    "readings": {
+      "on": ["タイ"],
+      "kun": ["おび"]
+    },
+    "strokeCount": 10,
+    "strokeData": "kvg:05e2f",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "携帯",
+        "reading": "けいたい",
+        "vocab": "vocab:keitai"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D605",
+      "scenarios": ["sc:D605"],
+      "exercises": ["ex:kanji-05e2f"]
+    },
+    "exercises": ["ex:kanji-05e2f"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:期",
+    "character": "期",
+    "meanings": ["period; term"],
+    "readings": {
+      "on": ["キ", "ゴ"],
+      "kun": []
+    },
+    "strokeCount": 12,
+    "strokeData": "kvg:0671f",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "期間",
+        "reading": "きかん",
+        "vocab": "vocab:kikan"
+      },
+      {
+        "word": "期限",
+        "reading": "きげん",
+        "vocab": "vocab:kigen"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D605",
+      "scenarios": ["sc:D605"],
+      "exercises": ["ex:kanji-0671f"]
+    },
+    "exercises": ["ex:kanji-0671f"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:祭",
+    "character": "祭",
+    "meanings": ["festival"],
+    "readings": {
+      "on": ["サイ"],
+      "kun": ["まつ"]
+    },
+    "strokeCount": 11,
+    "strokeData": "kvg:0796d",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "祭り",
+        "reading": "まつり",
+        "vocab": "vocab:matsuri"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D606",
+      "scenarios": ["sc:D606"],
+      "exercises": ["ex:kanji-0796d"]
+    },
+    "exercises": ["ex:kanji-0796d"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:委",
+    "character": "委",
+    "meanings": ["committee; entrust"],
+    "readings": {
+      "on": ["イ"],
+      "kun": ["ゆだ"]
+    },
+    "strokeCount": 8,
+    "strokeData": "kvg:059d4",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "委員",
+        "reading": "いいん",
+        "vocab": "vocab:iin"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D606",
+      "scenarios": ["sc:D606"],
+      "exercises": ["ex:kanji-059d4"]
+    },
+    "exercises": ["ex:kanji-059d4"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:準",
+    "character": "準",
+    "meanings": ["standard; prepare"],
+    "readings": {
+      "on": ["ジュン"],
+      "kun": []
+    },
+    "strokeCount": 13,
+    "strokeData": "kvg:06e96",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "準備",
+        "reading": "じゅんび",
+        "vocab": "vocab:junbi"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D606",
+      "scenarios": ["sc:D606"],
+      "exercises": ["ex:kanji-06e96"]
+    },
+    "exercises": ["ex:kanji-06e96"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:備",
+    "character": "備",
+    "meanings": ["prepare"],
+    "readings": {
+      "on": ["ビ"],
+      "kun": ["そな"]
+    },
+    "strokeCount": 12,
+    "strokeData": "kvg:05099",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "準備",
+        "reading": "じゅんび",
+        "vocab": "vocab:junbi"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D606",
+      "scenarios": ["sc:D606"],
+      "exercises": ["ex:kanji-05099"]
+    },
+    "exercises": ["ex:kanji-05099"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:劇",
+    "character": "劇",
+    "meanings": ["drama"],
+    "readings": {
+      "on": ["ゲキ"],
+      "kun": []
+    },
+    "strokeCount": 15,
+    "strokeData": "kvg:05287",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "劇場",
+        "reading": "げきじょう",
+        "vocab": "vocab:gekijou"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D607",
+      "scenarios": ["sc:D607"],
+      "exercises": ["ex:kanji-05287"]
+    },
+    "exercises": ["ex:kanji-05287"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:展",
+    "character": "展",
+    "meanings": ["expand; exhibit"],
+    "readings": {
+      "on": ["テン"],
+      "kun": []
+    },
+    "strokeCount": 10,
+    "strokeData": "kvg:05c55",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "展覧会",
+        "reading": "てんらんかい",
+        "vocab": "vocab:tenrankai"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D607",
+      "scenarios": ["sc:D607"],
+      "exercises": ["ex:kanji-05c55"]
+    },
+    "exercises": ["ex:kanji-05c55"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:覧",
+    "character": "覧",
+    "meanings": ["look at"],
+    "readings": {
+      "on": ["ラン"],
+      "kun": []
+    },
+    "strokeCount": 17,
+    "strokeData": "kvg:089a7",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "展覧会",
+        "reading": "てんらんかい",
+        "vocab": "vocab:tenrankai"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D607",
+      "scenarios": ["sc:D607"],
+      "exercises": ["ex:kanji-089a7"]
+    },
+    "exercises": ["ex:kanji-089a7"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:作",
+    "character": "作",
+    "meanings": ["make"],
+    "readings": {
+      "on": ["サク", "サ"],
+      "kun": ["つく"]
+    },
+    "strokeCount": 7,
+    "strokeData": "kvg:04f5c",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "作品",
+        "reading": "さくひん",
+        "vocab": "vocab:sakuhin"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D607",
+      "scenarios": ["sc:D607"],
+      "exercises": ["ex:kanji-04f5c"]
+    },
+    "exercises": ["ex:kanji-04f5c"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:評",
+    "character": "評",
+    "meanings": ["evaluate"],
+    "readings": {
+      "on": ["ヒョウ"],
+      "kun": []
+    },
+    "strokeCount": 12,
+    "strokeData": "kvg:08a55",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "評価",
+        "reading": "ひょうか",
+        "vocab": "vocab:hyouka"
+      },
+      {
+        "word": "批評",
+        "reading": "ひひょう",
+        "vocab": "vocab:hihyou"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D607",
+      "scenarios": ["sc:D607"],
+      "exercises": ["ex:kanji-08a55"]
+    },
+    "exercises": ["ex:kanji-08a55"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:価",
+    "character": "価",
+    "meanings": ["price; value"],
+    "readings": {
+      "on": ["カ"],
+      "kun": ["あたい"]
+    },
+    "strokeCount": 8,
+    "strokeData": "kvg:04fa1",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "評価",
+        "reading": "ひょうか",
+        "vocab": "vocab:hyouka"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D607",
+      "scenarios": ["sc:D607"],
+      "exercises": ["ex:kanji-04fa1"]
+    },
+    "exercises": ["ex:kanji-04fa1"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:批",
+    "character": "批",
+    "meanings": ["criticize"],
+    "readings": {
+      "on": ["ヒ"],
+      "kun": []
+    },
+    "strokeCount": 7,
+    "strokeData": "kvg:06279",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "批評",
+        "reading": "ひひょう",
+        "vocab": "vocab:hihyou"
+      },
+      {
+        "word": "批判",
+        "reading": "ひはん",
+        "vocab": "vocab:hihan"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D607",
+      "scenarios": ["sc:D607"],
+      "exercises": ["ex:kanji-06279"]
+    },
+    "exercises": ["ex:kanji-06279"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:感",
+    "character": "感",
+    "meanings": ["feeling"],
+    "readings": {
+      "on": ["カン"],
+      "kun": []
+    },
+    "strokeCount": 13,
+    "strokeData": "kvg:0611f",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "感動",
+        "reading": "かんどう",
+        "vocab": "vocab:kandou"
+      },
+      {
+        "word": "感謝",
+        "reading": "かんしゃ",
+        "vocab": "vocab:kansha"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D607",
+      "scenarios": ["sc:D607"],
+      "exercises": ["ex:kanji-0611f"]
+    },
+    "exercises": ["ex:kanji-0611f"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:動",
+    "character": "動",
+    "meanings": ["move"],
+    "readings": {
+      "on": ["ドウ"],
+      "kun": ["うご"]
+    },
+    "strokeCount": 11,
+    "strokeData": "kvg:052d5",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "感動",
+        "reading": "かんどう",
+        "vocab": "vocab:kandou"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D607",
+      "scenarios": ["sc:D607"],
+      "exercises": ["ex:kanji-052d5"]
+    },
+    "exercises": ["ex:kanji-052d5"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:税",
+    "character": "税",
+    "meanings": ["tax"],
+    "readings": {
+      "on": ["ゼイ"],
+      "kun": []
+    },
+    "strokeCount": 12,
+    "strokeData": "kvg:07a0e",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "税金",
+        "reading": "ぜいきん",
+        "vocab": "vocab:zeikin"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D609",
+      "scenarios": ["sc:D609"],
+      "exercises": ["ex:kanji-07a0e"]
+    },
+    "exercises": ["ex:kanji-07a0e"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:年",
+    "character": "年",
+    "meanings": ["year"],
+    "readings": {
+      "on": ["ネン"],
+      "kun": ["とし"]
+    },
+    "strokeCount": 6,
+    "strokeData": "kvg:05e74",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "年金",
+        "reading": "ねんきん",
+        "vocab": "vocab:nenkin"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D609",
+      "scenarios": ["sc:D609"],
+      "exercises": ["ex:kanji-05e74"]
+    },
+    "exercises": ["ex:kanji-05e74"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:知",
+    "character": "知",
+    "meanings": ["know"],
+    "readings": {
+      "on": ["チ"],
+      "kun": ["し"]
+    },
+    "strokeCount": 8,
+    "strokeData": "kvg:077e5",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "通知",
+        "reading": "つうち",
+        "vocab": "vocab:tsuuchi"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D609",
+      "scenarios": ["sc:D609"],
+      "exercises": ["ex:kanji-077e5"]
+    },
+    "exercises": ["ex:kanji-077e5"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:続",
+    "character": "続",
+    "meanings": ["continue"],
+    "readings": {
+      "on": ["ゾク"],
+      "kun": ["つづ"]
+    },
+    "strokeCount": 13,
+    "strokeData": "kvg:07d9a",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "手続き",
+        "reading": "てつづき",
+        "vocab": "vocab:tetsuzuki"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D609",
+      "scenarios": ["sc:D609"],
+      "exercises": ["ex:kanji-07d9a"]
+    },
+    "exercises": ["ex:kanji-07d9a"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:限",
+    "character": "限",
+    "meanings": ["limit"],
+    "readings": {
+      "on": ["ゲン"],
+      "kun": ["かぎ"]
+    },
+    "strokeCount": 9,
+    "strokeData": "kvg:09650",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "期限",
+        "reading": "きげん",
+        "vocab": "vocab:kigen"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D609",
+      "scenarios": ["sc:D609"],
+      "exercises": ["ex:kanji-09650"]
+    },
+    "exercises": ["ex:kanji-09650"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:説",
+    "character": "説",
+    "meanings": ["explain; theory"],
+    "readings": {
+      "on": ["セツ", "ゼイ"],
+      "kun": ["と"]
+    },
+    "strokeCount": 14,
+    "strokeData": "kvg:08aac",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "社説",
+        "reading": "しゃせつ",
+        "vocab": "vocab:shasetsu"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D610",
+      "scenarios": ["sc:D610"],
+      "exercises": ["ex:kanji-08aac"]
+    },
+    "exercises": ["ex:kanji-08aac"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:論",
+    "character": "論",
+    "meanings": ["argument"],
+    "readings": {
+      "on": ["ロン"],
+      "kun": []
+    },
+    "strokeCount": 15,
+    "strokeData": "kvg:08ad6",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "議論",
+        "reading": "ぎろん",
+        "vocab": "vocab:giron"
+      },
+      {
+        "word": "結論",
+        "reading": "けつろん",
+        "vocab": "vocab:ketsuron"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D610",
+      "scenarios": ["sc:D610"],
+      "exercises": ["ex:kanji-08ad6"]
+    },
+    "exercises": ["ex:kanji-08ad6"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:主",
+    "character": "主",
+    "meanings": ["main; master"],
+    "readings": {
+      "on": ["シュ", "ス"],
+      "kun": ["ぬし", "おも"]
+    },
+    "strokeCount": 5,
+    "strokeData": "kvg:04e3b",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "主張",
+        "reading": "しゅちょう",
+        "vocab": "vocab:shuchou"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D610",
+      "scenarios": ["sc:D610"],
+      "exercises": ["ex:kanji-04e3b"]
+    },
+    "exercises": ["ex:kanji-04e3b"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:張",
+    "character": "張",
+    "meanings": ["stretch"],
+    "readings": {
+      "on": ["チョウ"],
+      "kun": ["は"]
+    },
+    "strokeCount": 11,
+    "strokeData": "kvg:05f35",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "出張",
+        "reading": "しゅっちょう",
+        "vocab": "vocab:shucchou"
+      },
+      {
+        "word": "主張",
+        "reading": "しゅちょう",
+        "vocab": "vocab:shuchou"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D608",
+      "scenarios": ["sc:D608"],
+      "exercises": ["ex:kanji-05f35"]
+    },
+    "exercises": ["ex:kanji-05f35"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:根",
+    "character": "根",
+    "meanings": ["root"],
+    "readings": {
+      "on": ["コン"],
+      "kun": ["ね"]
+    },
+    "strokeCount": 10,
+    "strokeData": "kvg:06839",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "根拠",
+        "reading": "こんきょ",
+        "vocab": "vocab:konkyo"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D610",
+      "scenarios": ["sc:D610"],
+      "exercises": ["ex:kanji-06839"]
+    },
+    "exercises": ["ex:kanji-06839"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:拠",
+    "character": "拠",
+    "meanings": ["ground; rely on"],
+    "readings": {
+      "on": ["キョ", "コ"],
+      "kun": []
+    },
+    "strokeCount": 8,
+    "strokeData": "kvg:062e0",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "根拠",
+        "reading": "こんきょ",
+        "vocab": "vocab:konkyo"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D610",
+      "scenarios": ["sc:D610"],
+      "exercises": ["ex:kanji-062e0"]
+    },
+    "exercises": ["ex:kanji-062e0"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:結",
+    "character": "結",
+    "meanings": ["tie; conclude"],
+    "readings": {
+      "on": ["ケツ"],
+      "kun": ["むす", "ゆ"]
+    },
+    "strokeCount": 12,
+    "strokeData": "kvg:07d50",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "結論",
+        "reading": "けつろん",
+        "vocab": "vocab:ketsuron"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D610",
+      "scenarios": ["sc:D610"],
+      "exercises": ["ex:kanji-07d50"]
+    },
+    "exercises": ["ex:kanji-07d50"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:乾",
+    "character": "乾",
+    "meanings": ["dry"],
+    "readings": {
+      "on": ["カン"],
+      "kun": ["かわ"]
+    },
+    "strokeCount": 11,
+    "strokeData": "kvg:04e7e",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "乾杯",
+        "reading": "かんぱい",
+        "vocab": "vocab:kanpai"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D611",
+      "scenarios": ["sc:D611"],
+      "exercises": ["ex:kanji-04e7e"]
+    },
+    "exercises": ["ex:kanji-04e7e"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:杯",
+    "character": "杯",
+    "meanings": ["cup"],
+    "readings": {
+      "on": ["ハイ"],
+      "kun": ["さかずき"]
+    },
+    "strokeCount": 8,
+    "strokeData": "kvg:0676f",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "乾杯",
+        "reading": "かんぱい",
+        "vocab": "vocab:kanpai"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D611",
+      "scenarios": ["sc:D611"],
+      "exercises": ["ex:kanji-0676f"]
+    },
+    "exercises": ["ex:kanji-0676f"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:幹",
+    "character": "幹",
+    "meanings": ["trunk; main"],
+    "readings": {
+      "on": ["カン"],
+      "kun": ["みき"]
+    },
+    "strokeCount": 13,
+    "strokeData": "kvg:05e79",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "幹事",
+        "reading": "かんじ",
+        "vocab": "vocab:kanji"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D611",
+      "scenarios": ["sc:D611"],
+      "exercises": ["ex:kanji-05e79"]
+    },
+    "exercises": ["ex:kanji-05e79"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:座",
+    "character": "座",
+    "meanings": ["seat"],
+    "readings": {
+      "on": ["ザ"],
+      "kun": ["すわ"]
+    },
+    "strokeCount": 10,
+    "strokeData": "kvg:05ea7",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "上座",
+        "reading": "かみざ",
+        "vocab": "vocab:kamiza"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D611",
+      "scenarios": ["sc:D611"],
+      "exercises": ["ex:kanji-05ea7"]
+    },
+    "exercises": ["ex:kanji-05ea7"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:遠",
+    "character": "遠",
+    "meanings": ["far"],
+    "readings": {
+      "on": ["エン", "オン"],
+      "kun": ["とお"]
+    },
+    "strokeCount": 13,
+    "strokeData": "kvg:09060",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "遠慮",
+        "reading": "えんりょ",
+        "vocab": "vocab:enryo"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D611",
+      "scenarios": ["sc:D611"],
+      "exercises": ["ex:kanji-09060"]
+    },
+    "exercises": ["ex:kanji-09060"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:慮",
+    "character": "慮",
+    "meanings": ["consider"],
+    "readings": {
+      "on": ["リョ"],
+      "kun": []
+    },
+    "strokeCount": 15,
+    "strokeData": "kvg:0616e",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "遠慮",
+        "reading": "えんりょ",
+        "vocab": "vocab:enryo"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D611",
+      "scenarios": ["sc:D611"],
+      "exercises": ["ex:kanji-0616e"]
+    },
+    "exercises": ["ex:kanji-0616e"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:思",
+    "character": "思",
+    "meanings": ["think"],
+    "readings": {
+      "on": ["シ"],
+      "kun": ["おも"]
+    },
+    "strokeCount": 9,
+    "strokeData": "kvg:0601d",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "思い出",
+        "reading": "おもいで",
+        "vocab": "vocab:omoide"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D612",
+      "scenarios": ["sc:D612"],
+      "exercises": ["ex:kanji-0601d"]
+    },
+    "exercises": ["ex:kanji-0601d"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:標",
+    "character": "標",
+    "meanings": ["mark; sign"],
+    "readings": {
+      "on": ["ヒョウ"],
+      "kun": []
+    },
+    "strokeCount": 15,
+    "strokeData": "kvg:06a19",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "目標",
+        "reading": "もくひょう",
+        "vocab": "vocab:mokuhyou"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D612",
+      "scenarios": ["sc:D612"],
+      "exercises": ["ex:kanji-06a19"]
+    },
+    "exercises": ["ex:kanji-06a19"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:験",
+    "character": "験",
+    "meanings": ["test; verify"],
+    "readings": {
+      "on": ["ケン", "ゲン"],
+      "kun": []
+    },
+    "strokeCount": 18,
+    "strokeData": "kvg:09a13",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "経験",
+        "reading": "けいけん",
+        "vocab": "vocab:keiken"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D612",
+      "scenarios": ["sc:D612"],
+      "exercises": ["ex:kanji-09a13"]
+    },
+    "exercises": ["ex:kanji-09a13"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:長",
+    "character": "長",
+    "meanings": ["long; chief"],
+    "readings": {
+      "on": ["チョウ"],
+      "kun": ["なが"]
+    },
+    "strokeCount": 8,
+    "strokeData": "kvg:09577",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "成長",
+        "reading": "せいちょう",
+        "vocab": "vocab:seichou"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D612",
+      "scenarios": ["sc:D612"],
+      "exercises": ["ex:kanji-09577"]
+    },
+    "exercises": ["ex:kanji-09577"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:謝",
+    "character": "謝",
+    "meanings": ["thank; apologise"],
+    "readings": {
+      "on": ["シャ"],
+      "kun": ["あやま"]
+    },
+    "strokeCount": 17,
+    "strokeData": "kvg:08b1d",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "感謝",
+        "reading": "かんしゃ",
+        "vocab": "vocab:kansha"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D612",
+      "scenarios": ["sc:D612"],
+      "exercises": ["ex:kanji-08b1d"]
+    },
+    "exercises": ["ex:kanji-08b1d"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:未",
+    "character": "未",
+    "meanings": ["not yet"],
+    "readings": {
+      "on": ["ミ"],
+      "kun": ["いま"]
+    },
+    "strokeCount": 5,
+    "strokeData": "kvg:0672a",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "未来",
+        "reading": "みらい",
+        "vocab": "vocab:mirai"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D612",
+      "scenarios": ["sc:D612"],
+      "exercises": ["ex:kanji-0672a"]
+    },
+    "exercises": ["ex:kanji-0672a"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "kanji:来",
+    "character": "来",
+    "meanings": ["come"],
+    "readings": {
+      "on": ["ライ"],
+      "kun": ["く", "きた"]
+    },
+    "strokeCount": 7,
+    "strokeData": "kvg:06765",
+    "level": "N2",
+    "examples": [
+      {
+        "word": "未来",
+        "reading": "みらい",
+        "vocab": "vocab:mirai"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D612",
+      "scenarios": ["sc:D612"],
+      "exercises": ["ex:kanji-06765"]
+    },
+    "exercises": ["ex:kanji-06765"],
+    "source": {
+      "kanjidic2": false,
+      "kanjivg": true,
+      "licence": ["LIC-KANJIVG", "LIC-ORIGINAL"]
+    },
+    "reviewStatus": "unreviewed"
   }
 ]

@@ -10877,5 +10877,1980 @@
       "skills": ["recognise", "recall"]
     },
     "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:chounaikai",
+    "schemaVersion": "1.0.0",
+    "surface": "町内会",
+    "reading": "ちょうないかい",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "community",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "neighbourhood association"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D601",
+      "scenarios": ["sc:D601"],
+      "exercises": ["ex:D601-chounaikai"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:gomi",
+    "schemaVersion": "1.0.0",
+    "surface": "ゴミ",
+    "reading": "ゴミ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "community",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "rubbish"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D601",
+      "scenarios": ["sc:D601"],
+      "exercises": ["ex:D601-gomi"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:souon",
+    "schemaVersion": "1.0.0",
+    "surface": "騒音",
+    "reading": "そうおん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "community",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "noise"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D601",
+      "scenarios": ["sc:D601"],
+      "exercises": ["ex:D601-souon"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:bunbetsu",
+    "schemaVersion": "1.0.0",
+    "surface": "分別",
+    "reading": "ぶんべつ",
+    "readingOverride": {
+      "analyser": "ふんべつ",
+      "reason": "IPAdic reads 分別 as ふんべつ (discretion); sorting rubbish is ぶんべつ"
+    },
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "community",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "sorting (rubbish)"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D601",
+      "scenarios": ["sc:D601"],
+      "exercises": ["ex:D601-bunbetsu"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kaishuu",
+    "schemaVersion": "1.0.0",
+    "surface": "回収",
+    "reading": "かいしゅう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "community",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "collection"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D601",
+      "scenarios": ["sc:D601"],
+      "exercises": ["ex:D601-kaishuu"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:hantai",
+    "schemaVersion": "1.0.0",
+    "surface": "反対",
+    "reading": "はんたい",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "community",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "opposition"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D601",
+      "scenarios": ["sc:D601"],
+      "exercises": ["ex:D601-hantai"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:sansei",
+    "schemaVersion": "1.0.0",
+    "surface": "賛成",
+    "reading": "さんせい",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "community",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "agreement"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D601",
+      "scenarios": ["sc:D601"],
+      "exercises": ["ex:D601-sansei"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kaisha",
+    "schemaVersion": "1.0.0",
+    "surface": "会社",
+    "reading": "かいしゃ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "work",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "company"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D602",
+      "scenarios": ["sc:D602"],
+      "exercises": ["ex:D602-kaisha"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:shain",
+    "schemaVersion": "1.0.0",
+    "surface": "社員",
+    "reading": "しゃいん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "work",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "employee"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D602",
+      "scenarios": ["sc:D602"],
+      "exercises": ["ex:D602-shain"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:joushi",
+    "schemaVersion": "1.0.0",
+    "surface": "上司",
+    "reading": "じょうし",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "work",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "boss; superior"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D602",
+      "scenarios": ["sc:D602"],
+      "exercises": ["ex:D602-joushi"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kenshuu",
+    "schemaVersion": "1.0.0",
+    "surface": "研修",
+    "reading": "けんしゅう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "work",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "training"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D602",
+      "scenarios": ["sc:D602"],
+      "exercises": ["ex:D602-kenshuu"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:meishi",
+    "schemaVersion": "1.0.0",
+    "surface": "名刺",
+    "reading": "めいし",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "work",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "business card"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D602",
+      "scenarios": ["sc:D602"],
+      "exercises": ["ex:D602-meishi"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kisoku",
+    "schemaVersion": "1.0.0",
+    "surface": "規則",
+    "reading": "きそく",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "work",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "rule; regulation"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D602",
+      "scenarios": ["sc:D602"],
+      "exercises": ["ex:D602-kisoku"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kaigi",
+    "schemaVersion": "1.0.0",
+    "surface": "会議",
+    "reading": "かいぎ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "work",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "meeting"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D603",
+      "scenarios": ["sc:D603"],
+      "exercises": ["ex:D603-kaigi"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:houkoku",
+    "schemaVersion": "1.0.0",
+    "surface": "報告",
+    "reading": "ほうこく",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "work",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "report"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D603",
+      "scenarios": ["sc:D603"],
+      "exercises": ["ex:D603-houkoku"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:shinchoku",
+    "schemaVersion": "1.0.0",
+    "surface": "進捗",
+    "reading": "しんちょく",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "work",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "progress"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D603",
+      "scenarios": ["sc:D603"],
+      "exercises": ["ex:D603-shinchoku"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kadai",
+    "schemaVersion": "1.0.0",
+    "surface": "課題",
+    "reading": "かだい",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "work",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "issue; task"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D603",
+      "scenarios": ["sc:D603"],
+      "exercises": ["ex:D603-kadai"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:shimekiri",
+    "schemaVersion": "1.0.0",
+    "surface": "締め切り",
+    "reading": "しめきり",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "work",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "deadline"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D603",
+      "scenarios": ["sc:D603"],
+      "exercises": ["ex:D603-shimekiri"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:soudan",
+    "schemaVersion": "1.0.0",
+    "surface": "相談",
+    "reading": "そうだん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "work",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "consultation"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D603",
+      "scenarios": ["sc:D603"],
+      "exercises": ["ex:D603-soudan"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:okyakusama",
+    "schemaVersion": "1.0.0",
+    "surface": "お客様",
+    "reading": "おきゃくさま",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "service",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "customer"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D604",
+      "scenarios": ["sc:D604"],
+      "exercises": ["ex:D604-okyakusama"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:henpin",
+    "schemaVersion": "1.0.0",
+    "surface": "返品",
+    "reading": "へんぴん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "service",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "returned goods"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D604",
+      "scenarios": ["sc:D604"],
+      "exercises": ["ex:D604-henpin"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:ryoushuusho",
+    "schemaVersion": "1.0.0",
+    "surface": "領収書",
+    "reading": "りょうしゅうしょ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "service",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "receipt"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D604",
+      "scenarios": ["sc:D604"],
+      "exercises": ["ex:D604-ryoushuusho"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:koshou",
+    "schemaVersion": "1.0.0",
+    "surface": "故障",
+    "reading": "こしょう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "service",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "breakdown"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D604",
+      "scenarios": ["sc:D604"],
+      "exercises": ["ex:D604-koshou"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:koukan",
+    "schemaVersion": "1.0.0",
+    "surface": "交換",
+    "reading": "こうかん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "service",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "exchange"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D604",
+      "scenarios": ["sc:D604"],
+      "exercises": ["ex:D604-koukan"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:taiou",
+    "schemaVersion": "1.0.0",
+    "surface": "対応",
+    "reading": "たいおう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "service",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "handling; response"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D604",
+      "scenarios": ["sc:D604"],
+      "exercises": ["ex:D604-taiou"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:keitai",
+    "schemaVersion": "1.0.0",
+    "surface": "携帯",
+    "reading": "けいたい",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "contract",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "mobile phone"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D605",
+      "scenarios": ["sc:D605"],
+      "exercises": ["ex:D605-keitai"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:ryoukin",
+    "schemaVersion": "1.0.0",
+    "surface": "料金",
+    "reading": "りょうきん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "contract",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "charge; fee"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D605",
+      "scenarios": ["sc:D605"],
+      "exercises": ["ex:D605-ryoukin"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kaiyaku",
+    "schemaVersion": "1.0.0",
+    "surface": "解約",
+    "reading": "かいやく",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "contract",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "cancellation"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D605",
+      "scenarios": ["sc:D605"],
+      "exercises": ["ex:D605-kaiyaku"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:tsuushin",
+    "schemaVersion": "1.0.0",
+    "surface": "通信",
+    "reading": "つうしん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "contract",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "communication; data"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D605",
+      "scenarios": ["sc:D605"],
+      "exercises": ["ex:D605-tsuushin"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:iyakukin",
+    "schemaVersion": "1.0.0",
+    "surface": "違約金",
+    "reading": "いやくきん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "contract",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "penalty fee"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D605",
+      "scenarios": ["sc:D605"],
+      "exercises": ["ex:D605-iyakukin"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kikan",
+    "schemaVersion": "1.0.0",
+    "surface": "期間",
+    "reading": "きかん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "contract",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "period"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D605",
+      "scenarios": ["sc:D605"],
+      "exercises": ["ex:D605-kikan"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:matsuri",
+    "schemaVersion": "1.0.0",
+    "surface": "祭り",
+    "reading": "まつり",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "community",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "festival"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D606",
+      "scenarios": ["sc:D606"],
+      "exercises": ["ex:D606-matsuri"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:iin",
+    "schemaVersion": "1.0.0",
+    "surface": "委員",
+    "reading": "いいん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "community",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "committee member"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D606",
+      "scenarios": ["sc:D606"],
+      "exercises": ["ex:D606-iin"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:yakuwari",
+    "schemaVersion": "1.0.0",
+    "surface": "役割",
+    "reading": "やくわり",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "community",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "role"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D606",
+      "scenarios": ["sc:D606"],
+      "exercises": ["ex:D606-yakuwari"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:junbi",
+    "schemaVersion": "1.0.0",
+    "surface": "準備",
+    "reading": "じゅんび",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "community",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "preparation"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D606",
+      "scenarios": ["sc:D606"],
+      "exercises": ["ex:D606-junbi"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:nittei",
+    "schemaVersion": "1.0.0",
+    "surface": "日程",
+    "reading": "にってい",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "community",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "schedule"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D606",
+      "scenarios": ["sc:D606"],
+      "exercises": ["ex:D606-nittei"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:yatai",
+    "schemaVersion": "1.0.0",
+    "surface": "屋台",
+    "reading": "やたい",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "community",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "food stall"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D606",
+      "scenarios": ["sc:D606"],
+      "exercises": ["ex:D606-yatai"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:gekijou",
+    "schemaVersion": "1.0.0",
+    "surface": "劇場",
+    "reading": "げきじょう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "culture",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "theatre"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D607",
+      "scenarios": ["sc:D607"],
+      "exercises": ["ex:D607-gekijou"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:tenrankai",
+    "schemaVersion": "1.0.0",
+    "surface": "展覧会",
+    "reading": "てんらんかい",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "culture",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "exhibition"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D607",
+      "scenarios": ["sc:D607"],
+      "exercises": ["ex:D607-tenrankai"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:sakuhin",
+    "schemaVersion": "1.0.0",
+    "surface": "作品",
+    "reading": "さくひん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "culture",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "work (of art)"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D607",
+      "scenarios": ["sc:D607"],
+      "exercises": ["ex:D607-sakuhin"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:hyouka",
+    "schemaVersion": "1.0.0",
+    "surface": "評価",
+    "reading": "ひょうか",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "culture",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "evaluation"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D607",
+      "scenarios": ["sc:D607"],
+      "exercises": ["ex:D607-hyouka"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:hihyou",
+    "schemaVersion": "1.0.0",
+    "surface": "批評",
+    "reading": "ひひょう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "culture",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "critique"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D607",
+      "scenarios": ["sc:D607"],
+      "exercises": ["ex:D607-hihyou"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kandou",
+    "schemaVersion": "1.0.0",
+    "surface": "感動",
+    "reading": "かんどう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "culture",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "being moved"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D607",
+      "scenarios": ["sc:D607"],
+      "exercises": ["ex:D607-kandou"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:hiroshima",
+    "schemaVersion": "1.0.0",
+    "surface": "広島",
+    "reading": "ひろしま",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "place",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "Hiroshima"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D608",
+      "scenarios": ["sc:D608"],
+      "exercises": ["ex:D608-hiroshima"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:shucchou",
+    "schemaVersion": "1.0.0",
+    "surface": "出張",
+    "reading": "しゅっちょう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "work",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "business trip"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D608",
+      "scenarios": ["sc:D608"],
+      "exercises": ["ex:D608-shucchou"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:miyajima",
+    "schemaVersion": "1.0.0",
+    "surface": "宮島",
+    "reading": "みやじま",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "place",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "Miyajima"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D608",
+      "scenarios": ["sc:D608"],
+      "exercises": ["ex:D608-miyajima"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:torihikisaki",
+    "schemaVersion": "1.0.0",
+    "surface": "取引先",
+    "reading": "とりひきさき",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "work",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "client; business partner"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D608",
+      "scenarios": ["sc:D608"],
+      "exercises": ["ex:D608-torihikisaki"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:settai",
+    "schemaVersion": "1.0.0",
+    "surface": "接待",
+    "reading": "せったい",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "work",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "business entertaining"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D608",
+      "scenarios": ["sc:D608"],
+      "exercises": ["ex:D608-settai"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:shukuhaku",
+    "schemaVersion": "1.0.0",
+    "surface": "宿泊",
+    "reading": "しゅくはく",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "work",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "lodging"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D608",
+      "scenarios": ["sc:D608"],
+      "exercises": ["ex:D608-shukuhaku"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:zeikin",
+    "schemaVersion": "1.0.0",
+    "surface": "税金",
+    "reading": "ぜいきん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "office",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "tax"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D609",
+      "scenarios": ["sc:D609"],
+      "exercises": ["ex:D609-zeikin"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:nenkin",
+    "schemaVersion": "1.0.0",
+    "surface": "年金",
+    "reading": "ねんきん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "office",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "pension"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D609",
+      "scenarios": ["sc:D609"],
+      "exercises": ["ex:D609-nenkin"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:tsuuchi",
+    "schemaVersion": "1.0.0",
+    "surface": "通知",
+    "reading": "つうち",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "office",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "notice"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D609",
+      "scenarios": ["sc:D609"],
+      "exercises": ["ex:D609-tsuuchi"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:noufu",
+    "schemaVersion": "1.0.0",
+    "surface": "納付",
+    "reading": "のうふ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "office",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "payment (of tax)"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D609",
+      "scenarios": ["sc:D609"],
+      "exercises": ["ex:D609-noufu"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:tetsuzuki",
+    "schemaVersion": "1.0.0",
+    "surface": "手続き",
+    "reading": "てつづき",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "office",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "procedure"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D609",
+      "scenarios": ["sc:D609"],
+      "exercises": ["ex:D609-tetsuzuki"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kigen",
+    "schemaVersion": "1.0.0",
+    "surface": "期限",
+    "reading": "きげん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "office",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "deadline; due date"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D609",
+      "scenarios": ["sc:D609"],
+      "exercises": ["ex:D609-kigen"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:shasetsu",
+    "schemaVersion": "1.0.0",
+    "surface": "社説",
+    "reading": "しゃせつ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "media",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "editorial"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D610",
+      "scenarios": ["sc:D610"],
+      "exercises": ["ex:D610-shasetsu"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:giron",
+    "schemaVersion": "1.0.0",
+    "surface": "議論",
+    "reading": "ぎろん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "media",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "discussion; argument"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D610",
+      "scenarios": ["sc:D610"],
+      "exercises": ["ex:D610-giron"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:shuchou",
+    "schemaVersion": "1.0.0",
+    "surface": "主張",
+    "reading": "しゅちょう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "media",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "claim"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D610",
+      "scenarios": ["sc:D610"],
+      "exercises": ["ex:D610-shuchou"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:konkyo",
+    "schemaVersion": "1.0.0",
+    "surface": "根拠",
+    "reading": "こんきょ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "media",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "grounds; evidence"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D610",
+      "scenarios": ["sc:D610"],
+      "exercises": ["ex:D610-konkyo"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:ketsuron",
+    "schemaVersion": "1.0.0",
+    "surface": "結論",
+    "reading": "けつろん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "media",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "conclusion"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D610",
+      "scenarios": ["sc:D610"],
+      "exercises": ["ex:D610-ketsuron"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:hihan",
+    "schemaVersion": "1.0.0",
+    "surface": "批判",
+    "reading": "ひはん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "media",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "criticism"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D610",
+      "scenarios": ["sc:D610"],
+      "exercises": ["ex:D610-hihan"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kanpai",
+    "schemaVersion": "1.0.0",
+    "surface": "乾杯",
+    "reading": "かんぱい",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "etiquette",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "toast"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D611",
+      "scenarios": ["sc:D611"],
+      "exercises": ["ex:D611-kanpai"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:konshinkai",
+    "schemaVersion": "1.0.0",
+    "surface": "懇親会",
+    "reading": "こんしんかい",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "etiquette",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "social gathering"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D611",
+      "scenarios": ["sc:D611"],
+      "exercises": ["ex:D611-konshinkai"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kanji",
+    "schemaVersion": "1.0.0",
+    "surface": "幹事",
+    "reading": "かんじ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "etiquette",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "organiser"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D611",
+      "scenarios": ["sc:D611"],
+      "exercises": ["ex:D611-kanji"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kamiza",
+    "schemaVersion": "1.0.0",
+    "surface": "上座",
+    "reading": "かみざ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "etiquette",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "seat of honour"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D611",
+      "scenarios": ["sc:D611"],
+      "exercises": ["ex:D611-kamiza"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:enryo",
+    "schemaVersion": "1.0.0",
+    "surface": "遠慮",
+    "reading": "えんりょ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "etiquette",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "reserve; holding back"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D611",
+      "scenarios": ["sc:D611"],
+      "exercises": ["ex:D611-enryo"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:shitsurei",
+    "schemaVersion": "1.0.0",
+    "surface": "失礼",
+    "reading": "しつれい",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "etiquette",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "rudeness; excuse me"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D611",
+      "scenarios": ["sc:D611"],
+      "exercises": ["ex:D611-shitsurei"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:omoide",
+    "schemaVersion": "1.0.0",
+    "surface": "思い出",
+    "reading": "おもいで",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "reflection",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "memory"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D612",
+      "scenarios": ["sc:D612"],
+      "exercises": ["ex:D612-omoide"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:mokuhyou",
+    "schemaVersion": "1.0.0",
+    "surface": "目標",
+    "reading": "もくひょう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "reflection",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "goal"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D612",
+      "scenarios": ["sc:D612"],
+      "exercises": ["ex:D612-mokuhyou"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:keiken",
+    "schemaVersion": "1.0.0",
+    "surface": "経験",
+    "reading": "けいけん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "reflection",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "experience"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D612",
+      "scenarios": ["sc:D612"],
+      "exercises": ["ex:D612-keiken"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:seichou",
+    "schemaVersion": "1.0.0",
+    "surface": "成長",
+    "reading": "せいちょう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "reflection",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "growth"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D612",
+      "scenarios": ["sc:D612"],
+      "exercises": ["ex:D612-seichou"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kansha",
+    "schemaVersion": "1.0.0",
+    "surface": "感謝",
+    "reading": "かんしゃ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "reflection",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "gratitude"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D612",
+      "scenarios": ["sc:D612"],
+      "exercises": ["ex:D612-kansha"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:mirai",
+    "schemaVersion": "1.0.0",
+    "surface": "未来",
+    "reading": "みらい",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N2",
+    "category": "reflection",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "future"
+      }
+    ],
+    "trace": {
+      "stage": "S4",
+      "chapter": "CH06",
+      "destination": "D612",
+      "scenarios": ["sc:D612"],
+      "exercises": ["ex:D612-mirai"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
   }
 ]

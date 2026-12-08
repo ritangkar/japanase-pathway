@@ -63,7 +63,8 @@ export function sentenceStyle(tokenizer, sentence) {
     toks.pop();
   const last = toks[toks.length - 1];
   if (!last) return 'unknown';
-  if (last.surface_form === 'た' && toks.length > 1 && toks[toks.length - 2].surface_form === 'まし') return 'polite';
+  if (last.surface_form === 'た' && toks.length > 1 && ['まし', 'でし'].includes(toks[toks.length - 2].surface_form))
+    return 'polite';
   const polite = [
     'です',
     'でした',
