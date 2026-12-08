@@ -36,7 +36,9 @@ Last updated: Chapter 2 slice (D201 to D203).
 
 - No bundled audio: all Japanese speech in Chapter 1 comes from the device voice (ADR-004; OQ-01 on a licensed voice source is still open). Readings were checked with kuromoji; five words needed documented `readingOverride` entries.
 - The gate screen is covered by logic unit tests only: passing it needs all six destinations mastered, which needs study across separate days, so there is no end-to-end test of a passed gate yet.
-- Listening lab (minimal pairs) is not built; listening is practised through audio-recognition exercises and the mora trainer only.
+- Listening lab (`#/lab`): 12 original minimal pairs (long vowels, double consonants, voicing, ん) played with device TTS; unscored and not saved. Voice quality varies by device.
+- Practice mock (`#/mock`): samples vocabulary, grammar and listening items from downloaded chapters; per-section results only, no scaled score, labelled unofficial, not saved to reviews.
+- Achievements and journey stamps (`#/more/journal`) are awarded from real evidence (mastery, sessions, streaks); journal notes are stored locally.
 - Matching and sentence-building exercise types exist in the schema but have no runner, so no content uses them.
 
 - The scene player and exercise runner are covered by unit tests of their mapping logic only. No chapter content exists yet, so they have never run against a real scene in a browser; PH5 is where they get end-to-end coverage.
@@ -50,7 +52,7 @@ Last updated: Chapter 2 slice (D201 to D203).
 Be clear about the size of the gap: the app is a working, tested framework with one real chapter. Not built or not authored:
 
 - **Content**: Chapters 3 to 6 (42 of 66 destinations), all N4/N3/N2 grammar, the N5/N4/N3/N2 mock tests, the professional lane (P01 to P14), the announcement simulator, email composer. Without them the app cannot take a learner to any JLPT level; the JLPT screen says so.
-- **Features**: achievements, stamps, memories and journal, listening lab with minimal pairs, a standalone mock-exam runner (chapter gates have a mock section), speaking exercises with recording in scenes (the recorder and mora trainer exist), sound effects, File System Access auto-save, Noto Sans JP font subsetting (system Japanese font stack is used), the sound-check demo beyond a single phrase.
+- **Features**: memories (photo/audio) in the journal, official-format mock exams for N5 to N2 (the practice mock is a small original sample), speaking exercises with recording in scenes (the recorder and mora trainer exist), sound effects, File System Access auto-save, Noto Sans JP font subsetting (system Japanese font stack is used), the sound-check demo beyond a single phrase.
 - **Verification**: nothing has run on a real iPhone or Android device (see `DEVICE-CHECKLIST.md`); GitHub Pages deployment has not run; importers have only seen fixtures.
 
 ## Content coverage

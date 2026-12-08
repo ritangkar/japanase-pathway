@@ -75,6 +75,15 @@ export function ProgressTab() {
           )}
         </Card>
         <Card>
+          <h2>Practice mock</h2>
+          <p class="muted">
+            Vocabulary, grammar and listening items from your downloaded chapters. Not an official test.
+          </p>
+          <a class="btn secondary" href="#/mock">
+            Start a practice mock
+          </a>
+        </Card>
+        <Card>
           <h2>JLPT levels</h2>
           <p class="muted">
             Study-hour figures below are third-party estimates for learners starting from zero, not predictions for you.

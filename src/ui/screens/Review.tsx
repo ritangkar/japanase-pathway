@@ -57,6 +57,13 @@ export function ReviewHub() {
           </Button>
         </Card>
         <Card>
+          <h2>Listening lab</h2>
+          <p class="muted">Hear short and long sounds, doubled consonants and voicing in word pairs.</p>
+          <Button kind="secondary" href="#/lab">
+            Minimal pairs
+          </Button>
+        </Card>
+        <Card>
           <h2>Grammar</h2>
           <p class="muted">Every grammar point from the chapters you have downloaded, with examples.</p>
           <Button kind="secondary" href="#/grammar">

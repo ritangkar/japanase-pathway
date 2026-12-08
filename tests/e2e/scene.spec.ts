@@ -102,6 +102,14 @@ test('download Chapter 1, play scene D101 end to end, and use it offline', async
   await page.goto(`${BASE}#/kanji/practise`);
   await expect(page.getByText(/Question 1 of/)).toBeVisible();
 
+  // Practice mock runs from the downloaded chapter and reports sections without saving reviews.
+  await page.goto(`${BASE}#/mock`);
+  await expect(page.getByText(/Question 1 of/)).toBeVisible();
+  // Journey log shows achievements, with the first scene earned.
+  await page.goto(`${BASE}#/more/journal`);
+  await expect(page.getByText('First steps')).toBeVisible();
+  await expect(page.getByText(/earned/).first()).toBeVisible();
+
   // The chapter works offline once downloaded.
   await page.goto(`${BASE}#/more/about`);
   await expect(page.getByTestId('offline-status')).toContainText('ready', { timeout: 15000 });

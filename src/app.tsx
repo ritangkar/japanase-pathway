@@ -8,6 +8,8 @@ import { Journey } from './ui/screens/Journey';
 import { Scene } from './ui/screens/Scene';
 import { Gate } from './ui/screens/Gate';
 import { KanjiDetail, KanjiList, KanjiPractise } from './ui/screens/Kanji';
+import { Journal } from './ui/screens/Journal';
+import { ListeningLab, Mock } from './ui/screens/Practice';
 import { Jlpt } from './ui/screens/Jlpt';
 import { GrammarLibrary } from './ui/screens/Grammar';
 import { ReviewHub, ReviewSession } from './ui/screens/Review';
@@ -62,10 +64,13 @@ function Screen() {
     if (b === 'practise') return <KanjiPractise />;
     return b ? <KanjiDetail ch={decodeURIComponent(b)} /> : <KanjiList />;
   }
+  if (a === 'lab') return <ListeningLab />;
+  if (a === 'mock') return <Mock />;
   if (a === 'grammar') return <GrammarLibrary {...(b ? { id: b } : {})} />;
   if (a === 'more') {
     if (b === 'settings') return <Settings />;
     if (b === 'backup') return <Backup />;
+    if (b === 'journal') return <Journal />;
     if (b === 'about') return <About />;
     return <More />;
   }

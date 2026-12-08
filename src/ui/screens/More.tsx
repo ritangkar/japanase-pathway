@@ -14,6 +14,7 @@ export function More() {
       <ul class="stack" style={{ listStyle: 'none', padding: 0 }}>
         {[
           ['#/more/settings', 'Settings', 'Profile, audio, display, review, storage'],
+          ['#/more/journal', 'Journey log', 'Achievements, stamps and your notes'],
           ['#/more/backup', 'Backup and restore', 'Export and import your progress'],
           ['#/more/about', 'About and attributions', 'Version, licences, what this app does not do'],
         ].map(([href, t, d]) => (

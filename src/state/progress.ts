@@ -6,9 +6,13 @@ import { chapters, destinations } from '../journey/ref';
 import { sceneFor, packForDestination, lookup } from '../content/store';
 import { computeStreak } from '../domain/streak';
 import { today } from './activity';
+import { newlyEarned, type Evidence } from '../domain/achievements';
+import type { AchievementRecord, JournalRecord, MasteryRecord, ProgressRecord } from '../data/schema';
+import { destById } from '../journey/ref';
 
 /** A day counts toward the streak with at least this many active minutes. */
 export const MIN_ACTIVE_MINUTES = 10;
+export const earned = signal<AchievementRecord[]>([]);
 export const states = signal<Record<string, DestState>>({});
 export const due = signal(0);
 export const streak = signal({ current: 0, longest: 0, freezes: 0 });
@@ -44,4 +48,42 @@ export async function refreshAll(): Promise<void> {
     today(),
   );
   streak.value = { current: s.current, longest: s.longest, freezes: s.freezesLeft };
+  await awardAchievements(s.longest);
+}
+
+/** Records achievements and destination stamps that the stored evidence supports. Idempotent. */
+async function awardAchievements(bestStreak: number): Promise<void> {
+  const d = db();
+  const mastery = (await d.getAll('mastery')) as MasteryRecord[];
+  const learned = mastery.filter((m) => m.type === 'item' && m.state === 'learned');
+  const progress = (await d.getAll('progress')) as ProgressRecord[];
+  const sessions = (await d.getAll('sessions')) as { minutesActive: number }[];
+  const kana = (script: 'hiragana' | 'katakana') =>
+    learned.filter(
+      (m) => m.id.startsWith('item:kana:') && (/[ァ-ヶ]/.test(m.id) ? script === 'katakana' : script === 'hiragana'),
+    ).length;
+  const ev: Evidence = {
+    hiraganaLearned: kana('hiragana'),
+    katakanaLearned: kana('katakana'),
+    itemsLearned: learned.length,
+    scenesCompleted: progress.filter((p) => p.evidence?.sceneCompleted).length,
+    destinationsMastered: Object.values(states.value).filter((x) => x === 'mastered').length,
+    // a gate is passed exactly when the first destination of the following chapter has opened
+    gatesPassed: chapters.filter((_c, i) => {
+      const next = chapters[i + 1]?.destinations[0];
+      return next !== undefined && states.value[next] !== undefined && states.value[next] !== 'locked';
+    }).length,
+    bestStreak,
+    activeDays: sessions.filter((x) => x.minutesActive >= MIN_ACTIVE_MINUTES).length,
+  };
+  const have = new Set(((await d.getAll('achievements')) as AchievementRecord[]).map((a) => a.id));
+  for (const a of newlyEarned(ev, have)) await d.put('achievements', { id: a.id, earnedAt: Date.now(), evidence: ev });
+  // one stamp per mastered destination
+  const stamped = new Set(
+    ((await d.getAll('journal')) as JournalRecord[]).filter((j) => j.kind === 'stamp').map((j) => j.ref),
+  );
+  for (const [id, st] of Object.entries(states.value))
+    if (st === 'mastered' && !stamped.has(id))
+      await d.add('journal', { ts: Date.now(), kind: 'stamp', text: destById(id)?.title ?? id, ref: id });
+  earned.value = (await d.getAll('achievements')) as AchievementRecord[];
 }
