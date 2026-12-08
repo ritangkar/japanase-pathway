@@ -120,6 +120,7 @@ async function playScene(page: Page, id: string) {
   const right: string[] = (sc.dialogues[0]?.turns ?? []).flatMap((t: Turn) =>
     (t.choices ?? []).filter((c) => c.correct).map((c) => c.ja),
   );
+  await page.goto(`${BASE}#/journey`); // a fresh route, so the previous scene's state is gone
   await page.goto(`${BASE}#/scene/${id}`);
   const axe = async () =>
     expect(
@@ -186,4 +187,38 @@ test('later chapters unlock from real evidence and their scenes play', async ({ 
   await page.goto(`${BASE}#/journey`);
   await page.getByRole('button', { name: /P14 Presenting and Q&A/ }).click();
   await expect(page.getByText('Pass the Living in Japan (added by design decision) gate first.')).toBeVisible();
+});
+
+// Plays every authored scene (66 destinations and 14 professional modules). About ten minutes, so it runs on demand:
+//   ALL_SCENES=1 npx playwright test chapters
+test('every authored scene plays end to end', async ({ page }) => {
+  test.skip(!process.env.ALL_SCENES, 'set ALL_SCENES=1 to play all 80 scenes');
+  test.setTimeout(30 * 60_000);
+  await onboard(page);
+  const firsts = [
+    /Arrival hall and signs/,
+    /Hotel check-in/,
+    /Shinkansen to Kyoto/,
+    /Dotonbori street food/,
+    /Language school/,
+    /Neighbourhood meeting/,
+  ];
+  for (let n = 0; n < firsts.length; n++) {
+    await downloadFor(page, firsts[n]!);
+    await seedChapter(page, n + 1);
+  }
+  await downloadFor(page, /P01 Introducing yourself professionally/);
+  const ids: string[] = [
+    ...ref.chapters.flatMap((c: { destinations: string[] }) => c.destinations),
+    ...ref.modules.map((m: { id: string }) => m.id),
+  ];
+  const failed: string[] = [];
+  for (const id of ids) {
+    try {
+      await playScene(page, id);
+    } catch (e) {
+      failed.push(`${id}: ${(e as Error).message.split('\n')[0]}`);
+    }
+  }
+  expect(failed).toEqual([]);
 });
