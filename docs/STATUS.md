@@ -19,6 +19,10 @@ Last updated: end of PH5.
 
 - PH5 Chapter 1 content (D101 to D106): 73 vocabulary items, 13 grammar points (G5-01 to 08, 11, 12, 13, 15, 26, 02, 03, 05, 06), 27 example sentences, 6 scenes each with a branching dialogue (wrong replies show a consequence and return to the same turn; five critical-mistake branches), 94 exercises (sign reading, audio recognition via device TTS, cloze, response selection), and 6 original SVG scene images. All of it is marked `unreviewed`. Sources of truth are the JSON files under `content/`; `npm run author:ch01` regenerates them from `scripts/author/ch01-*.mjs`. Chapter gate (CH01-GATE) screen mixes up to 25 exercises from the chapter and records the result. Linter now also requires every scene to offer a listening and a reading exercise (needed for the mastery rule). Fixed a real bug found by the first end-to-end download: asset hashes in the pack index were computed on a latin1 string, so any non-ASCII asset failed integrity checking. Verified in Chromium: download Chapter 1, play D101 end to end at 390 px (including a wrong reply and its retry), axe on its stages, and offline replay.
 
+- Progress extras: JLPT screen (third-party hour ranges, your logged in-app hours, hours left, straight-line projection from your own last 14 days with a minimum-data rule, goal-month status worded as reachable / stretch / unlikely, content coverage per level) and a grammar library for installed chapters. Both are tested (`jlpt.test.ts`; Playwright axe on both screens; the grammar library is exercised in the scene e2e). Official 2027 test dates are deliberately not shown because they are not confirmed.
+- Docs: `DEVICE-CHECKLIST.md` (what must be checked on real phones), `MAINTENANCE.md`, open decisions 6 to 9 in `DECISIONS-NEEDED.md`.
+- Lighthouse (desktop preset, onboarding page): performance, accessibility and best-practices thresholds pass.
+
 ## Partial
 
 - No bundled audio: all Japanese speech in Chapter 1 comes from the device voice (ADR-004; OQ-01 on a licensed voice source is still open). Readings were checked with kuromoji; five words needed documented `readingOverride` entries.
@@ -35,7 +39,11 @@ Last updated: end of PH5.
 
 ## Not yet implemented
 
-Listening lab, grammar library and kanji screens, JLPT progress screen with projected dates, achievements, journal, professional lane, mock exams, announcement simulator (PH5 to PH9). Also not implemented: Noto Sans JP font subsetting (system Japanese font stack is used), the sound-check demo of REQ-ONB-002 beyond a single TTS test phrase, File System Access auto-save, sound effects.
+Be clear about the size of the gap: the app is a working, tested framework with one real chapter. Not built or not authored:
+
+- **Content**: Chapters 2 to 6 (60 of 66 destinations), N5 grammar G5-09, 10, 14, 16 to 25, 27 to 30, all N4/N3/N2 grammar, kanji items and stroke-order data, the N5/N4/N3/N2 mock tests, the professional lane (P01 to P14), the announcement simulator, email composer. Without them the app cannot take a learner to any JLPT level; the JLPT screen says so.
+- **Features**: achievements, stamps, memories and journal, listening lab with minimal pairs, kanji screens, mock-exam runner, speaking exercises with recording in scenes (the recorder and mora trainer exist), sound effects, File System Access auto-save, Noto Sans JP font subsetting (system Japanese font stack is used), the sound-check demo beyond a single phrase.
+- **Verification**: nothing has run on a real iPhone or Android device (see `DEVICE-CHECKLIST.md`); GitHub Pages deployment has not run; importers have only seen fixtures.
 
 ## Content coverage
 
