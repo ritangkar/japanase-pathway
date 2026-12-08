@@ -1,0 +1,747 @@
+{
+  "_meta": {
+    "projectId": "nihon-journey",
+    "specVersion": "1.0.0",
+    "part": 4,
+    "totalParts": 5,
+    "partName": "ux-technical-data",
+    "mergeInstructions": "Run handoff/tools/merge.py. It loads part-01 to part-05, checks that every part has the same projectId and specVersion, merges top-level keys (keys must not collide), and writes handoff/handoff.json with a top-level 'parts' manifest."
+  },
+  "ux_specification": {
+    "tabs": [
+      "Today",
+      "Journey",
+      "Review",
+      "Progress",
+      "More"
+    ],
+    "screens": [
+      {
+        "n": 1,
+        "name": "Onboarding",
+        "reqs": [
+          "REQ-ONB-001",
+          "REQ-ONB-002",
+          "REQ-ONB-003"
+        ]
+      },
+      {
+        "n": 2,
+        "name": "Learner profile",
+        "reqs": [
+          "REQ-PRF-001",
+          "REQ-PRF-002"
+        ]
+      },
+      {
+        "n": 3,
+        "name": "Daily learning dashboard",
+        "reqs": [
+          "REQ-LRN-011"
+        ]
+      },
+      {
+        "n": 4,
+        "name": "Japan journey map",
+        "reqs": [
+          "REQ-JNY-001"
+        ]
+      },
+      {
+        "n": 5,
+        "name": "Destination selection",
+        "reqs": [
+          "REQ-JNY-002"
+        ]
+      },
+      {
+        "n": 6,
+        "name": "Interactive location experience",
+        "reqs": [
+          "REQ-LRN-001",
+          "REQ-LRN-007"
+        ]
+      },
+      {
+        "n": 7,
+        "name": "Vocabulary learning",
+        "reqs": [
+          "REQ-LRN-003"
+        ]
+      },
+      {
+        "n": 8,
+        "name": "Listening practice",
+        "reqs": [
+          "REQ-LST-001",
+          "REQ-LST-002"
+        ]
+      },
+      {
+        "n": 9,
+        "name": "Conversation practice",
+        "reqs": [
+          "REQ-LRN-006"
+        ]
+      },
+      {
+        "n": 10,
+        "name": "Grammar explanations",
+        "reqs": [
+          "REQ-GRM-001"
+        ]
+      },
+      {
+        "n": 11,
+        "name": "Kanji learning",
+        "reqs": [
+          "REQ-KNJ-001",
+          "REQ-KNJ-004"
+        ]
+      },
+      {
+        "n": 12,
+        "name": "Review centre",
+        "reqs": [
+          "REQ-SRS-006"
+        ]
+      },
+      {
+        "n": 13,
+        "name": "JLPT progress",
+        "reqs": [
+          "REQ-JLP-001",
+          "REQ-JLP-002"
+        ]
+      },
+      {
+        "n": 14,
+        "name": "Professional Japanese",
+        "reqs": [
+          "REQ-PRO-001"
+        ]
+      },
+      {
+        "n": 15,
+        "name": "Achievements",
+        "reqs": [
+          "REQ-GAM-003"
+        ]
+      },
+      {
+        "n": 16,
+        "name": "Travel journal",
+        "reqs": [
+          "REQ-GAM-003"
+        ]
+      },
+      {
+        "n": 17,
+        "name": "Settings",
+        "reqs": [
+          "REQ-SET-001"
+        ]
+      },
+      {
+        "n": 18,
+        "name": "Data backup and restoration",
+        "reqs": [
+          "REQ-BKP-001",
+          "REQ-BKP-002",
+          "REQ-BKP-003"
+        ]
+      }
+    ],
+    "journeys": [
+      "first run",
+      "daily session",
+      "offline flight",
+      "failing a gate",
+      "restore on new phone",
+      "professional track"
+    ],
+    "accessibility": [
+      "WCAG 2.2 AA",
+      "44px targets",
+      "lang=ja on Japanese text",
+      "ruby furigana",
+      "reduced motion",
+      "text size to 200%",
+      "no timing on first exposure"
+    ],
+    "navigation": "hash routes, bottom tab bar, scene auto-save"
+  },
+  "design_system": {
+    "palette": {
+      "paper": "#FFFFFF",
+      "blossom-50": "#FFF5F8",
+      "blossom-200": "#F5B8CA",
+      "blossom-400": "#E58AA3",
+      "sakura-700": "#B23A5A",
+      "ink": "#2B2B3A",
+      "ink-soft": "#5B5B6E",
+      "matcha-700": "#2F6B3A",
+      "torii-700": "#A8321F",
+      "indigo-700": "#3B4A7A",
+      "dark": {
+        "background": "#1B1B26",
+        "text": "#F2F2F7",
+        "accent": "#F5B8CA"
+      }
+    },
+    "contrastComputed": {
+      "ink on paper": 13.91,
+      "ink-soft on paper": 6.63,
+      "sakura-700 on paper": 5.76,
+      "matcha-700 on paper": 6.39,
+      "torii-700 on paper": 6.69,
+      "indigo-700 on paper": 8.58,
+      "blossom-400 on paper": 2.47
+    },
+    "rules": [
+      "blossom-400 never for text",
+      "no copyrighted imagery or brand logos",
+      "avoid childish mascots"
+    ],
+    "typography": {
+      "japanese": [
+        "Noto Sans JP",
+        "Noto Serif JP"
+      ],
+      "format": "WOFF2 subsets built from used characters",
+      "scale": [
+        14,
+        16,
+        18,
+        22,
+        28,
+        36
+      ],
+      "japaneseBodyMinPx": 18,
+      "lineHeight": {
+        "ja": 1.6,
+        "latin": 1.4
+      }
+    },
+    "components": [
+      "Button",
+      "Tab bar",
+      "Top bar",
+      "Card",
+      "Location card",
+      "Map node",
+      "Progress ring",
+      "Chip",
+      "Toast",
+      "Bottom sheet",
+      "Dialog",
+      "Audio control",
+      "Image tile",
+      "Choice list",
+      "Word bank",
+      "Cloze input",
+      "Kana IME",
+      "Stroke order viewer",
+      "Waveform recorder",
+      "Dialogue bubble",
+      "Timeline",
+      "Stat tile",
+      "Streak calendar",
+      "Empty state",
+      "Skeleton"
+    ],
+    "motion": {
+      "durationMs": [
+        200,
+        300
+      ],
+      "reducedMotion": "respect prefers-reduced-motion"
+    }
+  },
+  "technical_architecture": {
+    "stack": {
+      "build": "Vite",
+      "language": "TypeScript strict",
+      "ui": "Preact with signals",
+      "routing": "hash router",
+      "storage": "IndexedDB via idb",
+      "pwa": "vite-plugin-pwa (Workbox)",
+      "srs": "FSRS-style (evaluate ts-fsrs)",
+      "tests": [
+        "Vitest",
+        "Playwright",
+        "Lighthouse CI",
+        "axe-core"
+      ]
+    },
+    "rejected": {
+      "Angular": "too heavy for a single-learner offline app",
+      "React": "larger with no benefit over Preact here"
+    },
+    "layers": [
+      "UI",
+      "domain (scene, srs, mastery, planner, achievements, jlpt)",
+      "repositories",
+      "content loader",
+      "audio manager",
+      "service worker"
+    ],
+    "folderStructure": [
+      "docs/",
+      "handoff/",
+      "content/{schema,packs,lexicon,audio,images,licences}",
+      "scripts/",
+      "src/{ui,domain,data,content,audio,sw,util}",
+      "public/",
+      "tests/"
+    ],
+    "pwa": {
+      "base": "/<repo>/",
+      "display": "standalone",
+      "themeColor": "#B23A5A",
+      "updateMode": "prompt",
+      "precache": "app shell and fonts; packs downloaded explicitly"
+    },
+    "budgets": {
+      "totalSiteMB": 300,
+      "packMB": 40,
+      "firstLoadJsKBGzip": 200
+    },
+    "githubPagesLimits": {
+      "siteGB": 1,
+      "bandwidthSoftGBPerMonth": 100,
+      "deployTimeoutMin": 10,
+      "buildsPerHourSoft": 10
+    },
+    "audio": {
+      "resolution": [
+        "bundled clip",
+        "device TTS",
+        "text only"
+      ],
+      "voiceRegex": "/ja[-_]JP/",
+      "speeds": [
+        0.7,
+        1.0
+      ],
+      "recording": "MediaRecorder, retained last 50, excluded from backup by default"
+    },
+    "adrs": [
+      "ADR-001 UI framework",
+      "ADR-002 routing",
+      "ADR-003 IndexedDB wrapper",
+      "ADR-004 SRS algorithm",
+      "ADR-005 pack download",
+      "ADR-006 audio source",
+      "ADR-007 licences in public repo",
+      "ADR-008 backup format",
+      "ADR-009 optional speech recognition",
+      "ADR-010 chapter 6"
+    ]
+  },
+  "learning_content_model": {
+    "entities": [
+      "Learner",
+      "Journey",
+      "Region",
+      "City",
+      "Destination",
+      "Scenario",
+      "Lesson",
+      "Objective",
+      "Vocabulary",
+      "Kanji",
+      "Grammar",
+      "Sentence",
+      "Dialogue",
+      "Audio",
+      "Image",
+      "Exercise",
+      "Assessment",
+      "ReviewSchedule",
+      "Progress",
+      "Mastery",
+      "Achievement",
+      "Session",
+      "ProfessionalModule"
+    ],
+    "idScheme": {
+      "vocab": "vocab:<slug>",
+      "kanji": "kanji:<char>",
+      "grammar": "grammar:<Gn-nn>",
+      "scene": "scene:<Dnnn>",
+      "dialogue": "dlg:<Dnnn>-<n>",
+      "exercise": "ex:<scope>-<nn>",
+      "audio": "aud:<scope>",
+      "image": "img:<scope>"
+    },
+    "separation": "static content in content/ and packs; learner data only in IndexedDB; versions tracked separately",
+    "packManifest": "content/packs/index.json with packId, version, files with sha256, requires, licenceIds",
+    "idRemap": "removing an item ID requires an ID remap entry so SRS state survives",
+    "examples": {
+      "vocabulary": {
+        "id": "vocab:omizu",
+        "surface": "お水",
+        "reading": "おみず",
+        "level": "N5",
+        "glosses": [
+          {
+            "lang": "en",
+            "text": "water"
+          }
+        ],
+        "trace": {
+          "stage": "S1",
+          "chapter": "CH02",
+          "destination": "D202"
+        }
+      },
+      "kanji": {
+        "id": "kanji:水",
+        "character": "水",
+        "meanings": [
+          "water"
+        ],
+        "readings": {
+          "on": [
+            "スイ"
+          ],
+          "kun": [
+            "みず"
+          ]
+        },
+        "strokeCount": 4
+      },
+      "grammar": {
+        "id": "grammar:G5-01",
+        "pattern": "X は Y です",
+        "level": "N5",
+        "register": "polite"
+      },
+      "exercise": {
+        "id": "ex:D202-ex-01",
+        "type": "image-recognition",
+        "skill": "recognise",
+        "options": [
+          "お水",
+          "お茶",
+          "お酒",
+          "お湯"
+        ],
+        "answer": [
+          0
+        ]
+      },
+      "audioManifestEntry": {
+        "id": "aud:D202-1-t1",
+        "file": "audio/D202/D202-1-t1.opus",
+        "textHash": "sha256:<computed at build>",
+        "licence": "LIC-AUDIO-GEN"
+      }
+    }
+  },
+  "data_schemas": {
+    "$comment": "Representative JSON Schema 2020-12 fragments; full schemas live in content/schema/ once implemented.",
+    "vocabulary": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "$id": "https://nihon-journey/schema/vocabulary-1.json",
+      "type": "object",
+      "required": [
+        "id",
+        "schemaVersion",
+        "surface",
+        "reading",
+        "pos",
+        "level",
+        "glosses",
+        "trace"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^vocab:[a-z0-9_-]+$"
+        },
+        "schemaVersion": {
+          "type": "string"
+        },
+        "surface": {
+          "type": "string"
+        },
+        "reading": {
+          "type": "string",
+          "pattern": "^[\\u3040-\\u309F\\u30A0-\\u30FFー]+$"
+        },
+        "pos": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "register": {
+          "type": "string"
+        },
+        "level": {
+          "enum": [
+            "S0",
+            "N5",
+            "N4",
+            "N3",
+            "N2"
+          ]
+        },
+        "glosses": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "lang",
+              "text"
+            ]
+          }
+        },
+        "image": {
+          "type": "string"
+        },
+        "audio": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "trace": {
+          "type": "object",
+          "required": [
+            "stage",
+            "chapter",
+            "destination",
+            "scenarios",
+            "exercises"
+          ]
+        },
+        "source": {
+          "type": "object"
+        },
+        "confusables": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "exercise": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "skill",
+        "prompt",
+        "answer",
+        "targets"
+      ],
+      "properties": {
+        "type": {
+          "enum": [
+            "image-recognition",
+            "audio-recognition",
+            "matching",
+            "sentence-building",
+            "listening-discrimination",
+            "cloze",
+            "sign-reading",
+            "response-selection",
+            "shadowing",
+            "speaking",
+            "recall",
+            "kana-input",
+            "typing"
+          ]
+        },
+        "skill": {
+          "enum": [
+            "recognise",
+            "recall",
+            "listen",
+            "produce"
+          ]
+        },
+        "answer": {
+          "type": "array"
+        },
+        "acceptedAnswers": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "distractorRule": {
+          "enum": [
+            "same-category",
+            "similar-sound",
+            "similar-shape",
+            "manual"
+          ]
+        }
+      }
+    },
+    "backup": {
+      "type": "object",
+      "required": [
+        "format",
+        "formatVersion",
+        "schemaVersion",
+        "createdAt",
+        "data",
+        "checksum"
+      ],
+      "properties": {
+        "format": {
+          "const": "nihon-journey-backup"
+        },
+        "formatVersion": {
+          "type": "integer"
+        },
+        "schemaVersion": {
+          "type": "integer"
+        },
+        "checksum": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        }
+      }
+    }
+  },
+  "indexeddb": {
+    "database": "nihon-journey",
+    "version": 1,
+    "stores": [
+      {
+        "name": "profile",
+        "key": "id"
+      },
+      {
+        "name": "settings",
+        "key": "key"
+      },
+      {
+        "name": "items",
+        "key": [
+          "itemId",
+          "skill"
+        ],
+        "indexes": [
+          "due",
+          "itemId",
+          "state"
+        ]
+      },
+      {
+        "name": "reviews",
+        "key": "auto",
+        "indexes": [
+          "itemId",
+          "ts"
+        ]
+      },
+      {
+        "name": "mastery",
+        "key": "id",
+        "indexes": [
+          "type"
+        ]
+      },
+      {
+        "name": "progress",
+        "key": "destinationId",
+        "indexes": [
+          "state"
+        ]
+      },
+      {
+        "name": "sessions",
+        "key": "id",
+        "indexes": [
+          "date"
+        ]
+      },
+      {
+        "name": "achievements",
+        "key": "id"
+      },
+      {
+        "name": "journal",
+        "key": "auto",
+        "indexes": [
+          "ts"
+        ]
+      },
+      {
+        "name": "notes",
+        "key": "auto",
+        "indexes": [
+          "ts"
+        ]
+      },
+      {
+        "name": "packs",
+        "key": "packId"
+      },
+      {
+        "name": "recordings",
+        "key": "auto",
+        "indexes": [
+          "ts"
+        ]
+      },
+      {
+        "name": "meta",
+        "key": "key"
+      }
+    ],
+    "rules": [
+      "all writes in transactions",
+      "review writes update items and append reviews atomically"
+    ]
+  },
+  "offline_strategy": {
+    "precache": "app shell, fonts subset, core images",
+    "packs": "explicit download into cache packs-v<N>, CacheFirst, size shown",
+    "learnerData": "IndexedDB only",
+    "missingPackOffline": "show download prompt, never a blank screen",
+    "iosRisk": "Safari tab: 7-day cap on script-writable storage; home-screen apps exempt but data-loss reports exist; install, request persist(), prompt backups every 7 days",
+    "updates": "prompt before swapping versions"
+  },
+  "backup_strategy": {
+    "format": {
+      "format": "nihon-journey-backup",
+      "formatVersion": 1,
+      "fields": [
+        "schemaVersion",
+        "appVersion",
+        "createdAt",
+        "installId",
+        "contentVersions",
+        "includes",
+        "data",
+        "checksum"
+      ]
+    },
+    "checksum": "SHA-256 of canonical JSON of data with sorted keys",
+    "export": "single read transaction; Blob download; record lastBackupAt",
+    "import": [
+      "parse",
+      "validate format, version, checksum",
+      "migrate in memory",
+      "diff summary",
+      "confirmation",
+      "pre-import snapshot kept 7 days",
+      "single write transaction"
+    ],
+    "reminders": [
+      "7 days without backup",
+      "after chapter gates"
+    ],
+    "gitignore": "*backup*.json",
+    "optional": "File System Access API auto-save where supported"
+  }
+}

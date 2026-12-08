@@ -1,0 +1,898 @@
+{
+  "_meta": {
+    "projectId": "nihon-journey",
+    "specVersion": "1.0.0",
+    "part": 5,
+    "totalParts": 5,
+    "partName": "sources-requirements-delivery",
+    "mergeInstructions": "Run handoff/tools/merge.py. It loads part-01 to part-05, checks that every part has the same projectId and specVersion, merges top-level keys (keys must not collide), and writes handoff/handoff.json with a top-level 'parts' manifest."
+  },
+  "content_sources": [
+    {
+      "id": "SRC-JMDICT",
+      "name": "JMdict / EDICT",
+      "url": "https://www.edrdg.org/edrdg/license.html",
+      "purpose": "words, readings, glosses",
+      "coverage": "about 199,000 entries (March 2023 figure)",
+      "access": "download (XML) and jmdict-simplified JSON",
+      "licence": "CC BY-SA (current statement v4.0; mirrors cite v3.0)",
+      "attribution": "required, EDRDG wording",
+      "restrictions": "share-alike for distributed derivatives; some fields have separate licences",
+      "integration": "build-time import of lesson subset",
+      "licenceId": "LIC-JMDICT"
+    },
+    {
+      "id": "SRC-KANJIDIC2",
+      "name": "KANJIDIC2",
+      "url": "https://www.edrdg.org/wiki/index.php/KANJIDIC_Project",
+      "purpose": "kanji meanings, readings, grade, stroke count",
+      "coverage": "13,108 kanji",
+      "access": "download (XML)",
+      "licence": "CC BY-SA",
+      "attribution": "required",
+      "restrictions": "share-alike; SKIP, Four Corner, Pinyin fields have separate conditions and are not imported",
+      "integration": "build-time import",
+      "licenceId": "LIC-KANJIDIC2"
+    },
+    {
+      "id": "SRC-JMDICT-SIMPLIFIED",
+      "name": "jmdict-simplified",
+      "url": "https://github.com/scriptin/jmdict-simplified",
+      "purpose": "JSON conversion of EDRDG files",
+      "coverage": "JMdict, JMnedict, Kanjidic, Kradfile",
+      "access": "GitHub releases",
+      "licence": "derived files carry original licence; tooling MIT",
+      "attribution": "required",
+      "restrictions": "same as origin",
+      "integration": "convenient build input",
+      "licenceId": "LIC-JMDICT"
+    },
+    {
+      "id": "SRC-KANJIVG",
+      "name": "KanjiVG",
+      "url": "https://kanjivg.tagaini.net/",
+      "purpose": "stroke order SVG",
+      "coverage": "thousands of kanji",
+      "access": "GitHub download",
+      "licence": "CC BY-SA 3.0",
+      "attribution": "required (Ulrich Apel)",
+      "restrictions": "share-alike; unresolved whether learner-traced strokes fall under it, so learner strokes are not exported or shared",
+      "integration": "extract SVGs for used kanji",
+      "licenceId": "LIC-KANJIVG"
+    },
+    {
+      "id": "SRC-KANJIALIVE",
+      "name": "Kanji alive",
+      "url": "https://github.com/kanjialive/kanji-data-media",
+      "purpose": "animations, example audio",
+      "coverage": "about 10,187 audio files, 11,929 stroke images",
+      "access": "GitHub",
+      "licence": "CC BY 4.0",
+      "attribution": "required",
+      "restrictions": "check per-asset notes",
+      "integration": "optional ingest after review",
+      "licenceId": "LIC-KANJIALIVE"
+    },
+    {
+      "id": "SRC-TATOEBA",
+      "name": "Tatoeba",
+      "url": "https://tatoeba.org/oc/downloads",
+      "purpose": "example sentences",
+      "coverage": "large; many Japanese and English sentences from the public-domain Tanaka Corpus",
+      "access": "weekly downloads",
+      "licence": "text CC BY 2.0 FR (some CC0); audio per speaker",
+      "attribution": "required, per-sentence record",
+      "restrictions": "audio may be CC BY-NC or unlicensed; include only CC BY or CC BY-SA clips",
+      "integration": "select sentences, record IDs and authors",
+      "licenceId": "LIC-TATOEBA-TEXT"
+    },
+    {
+      "id": "SRC-BROWSER-TTS",
+      "name": "Browser speechSynthesis",
+      "url": "https://caniuse.com/mdn-api_speechsynthesisvoice",
+      "purpose": "fallback Japanese audio",
+      "coverage": "device voices",
+      "access": "Web API",
+      "licence": "device feature",
+      "attribution": "n/a",
+      "restrictions": "voice availability varies; some Chrome desktop voices need network",
+      "integration": "runtime fallback with voice check",
+      "licenceId": "LIC-NONE"
+    },
+    {
+      "id": "SRC-ORIGINAL",
+      "name": "Original content (dialogues, scenes, exercises)",
+      "url": "n/a",
+      "purpose": "journey content",
+      "coverage": "authored for this project, AI-assisted and validated",
+      "access": "repo",
+      "licence": "CC BY-SA 4.0",
+      "attribution": "project",
+      "restrictions": "none",
+      "integration": "content/packs",
+      "licenceId": "LIC-ORIGINAL"
+    },
+    {
+      "id": "SRC-MARUGOTO",
+      "name": "Marugoto (Japan Foundation)",
+      "url": "https://marugoto.jpf.go.jp/en/sitepolicy/",
+      "purpose": "reference only",
+      "coverage": "course materials",
+      "access": "web",
+      "licence": "copyright held by the Institute; personal use",
+      "attribution": "n/a",
+      "restrictions": "reproduction beyond personal use not allowed; audio not to be made available to third parties",
+      "integration": "EXCLUDED from repo",
+      "licenceId": null
+    },
+    {
+      "id": "SRC-NHK-EASY",
+      "name": "NHK Easy News",
+      "url": "https://www3.nhk.or.jp/news/easy/index.html",
+      "purpose": "reading reference",
+      "coverage": "news",
+      "access": "web",
+      "licence": "no clear redistribution terms found",
+      "attribution": "n/a",
+      "restrictions": "unknown, treated as restricted",
+      "integration": "EXCLUDED from repo",
+      "licenceId": null
+    },
+    {
+      "id": "SRC-JLPT-SAMPLES",
+      "name": "JLPT sample questions",
+      "url": "https://www.jlpt.jp/e/samples/forlearners.html",
+      "purpose": "format reference",
+      "coverage": "one sample per item type",
+      "access": "web",
+      "licence": "copyright held by test organisers",
+      "attribution": "n/a",
+      "restrictions": "do not copy items",
+      "integration": "EXCLUDED; write original items",
+      "licenceId": null
+    },
+    {
+      "id": "SRC-VITE-PWA",
+      "name": "vite-plugin-pwa",
+      "url": "https://github.com/vite-pwa/vite-plugin-pwa",
+      "purpose": "service worker and manifest",
+      "coverage": "tooling",
+      "access": "npm",
+      "licence": "MIT (per repository listing; confirm)",
+      "attribution": "n/a",
+      "restrictions": "none",
+      "integration": "devDependency",
+      "licenceId": "LIC-MIT"
+    },
+    {
+      "id": "SRC-FONTS",
+      "name": "Noto Sans JP and Noto Serif JP",
+      "url": "https://fonts.google.com/noto",
+      "purpose": "typography",
+      "coverage": "Japanese glyphs",
+      "access": "download",
+      "licence": "SIL OFL 1.1 (confirm in font files)",
+      "attribution": "retain notices",
+      "restrictions": "OFL terms on subsetting and renaming",
+      "integration": "WOFF2 subsets",
+      "licenceId": "LIC-OFL"
+    }
+  ],
+  "licensing": {
+    "repoVisibility": "public",
+    "codeLicence": "MIT",
+    "contentLicence": "CC BY-SA 4.0 (derived and original content)",
+    "decisions": [
+      "Only open-licensed or original content in the repo",
+      "Marugoto, Japan Foundation material, NHK, and JLPT test items excluded",
+      "Tatoeba audio only if CC BY or CC BY-SA; per-clip record",
+      "SKIP, Four Corner, Pinyin fields not imported",
+      "Attribution screen and ATTRIBUTION.md required",
+      "CI fails when a content file lacks a licence manifest entry"
+    ],
+    "disclaimer": "Not legal advice; re-read full licence texts before first content release.",
+    "licenceIds": [
+      "LIC-ORIGINAL",
+      "LIC-JMDICT",
+      "LIC-KANJIDIC2",
+      "LIC-KANJIVG",
+      "LIC-KANJIALIVE",
+      "LIC-TATOEBA-TEXT",
+      "LIC-AUDIO-GEN",
+      "LIC-MIT",
+      "LIC-OFL",
+      "LIC-NONE"
+    ]
+  },
+  "requirements": [
+    {
+      "id": "REQ-ONB-001",
+      "text": "First launch runs onboarding: welcome, daily time budget (60/75/90 min), goal dates for N3 and N2 (defaults July and December 2027), audio check (Japanese voice available), storage check",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-ONB-002",
+      "text": "Onboarding offers a 3-minute \"sound check\" listening demo before any reading",
+      "priority": "S"
+    },
+    {
+      "id": "REQ-ONB-003",
+      "text": "Onboarding prompts to install the app (Add to Home Screen on iOS, install prompt on Android) and explains why (storage)",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-PRF-001",
+      "text": "Learner profile stores name, time budget, goal dates, romaji/furigana preferences, audio speed default, theme",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-PRF-002",
+      "text": "Profile edits never reset progress",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-JNY-001",
+      "text": "Journey map shows Japan with five chapters, cities, destination nodes, locked/unlocked/mastered states",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-JNY-002",
+      "text": "Each destination opens a location card (summary, objectives, estimated minutes, mastery state)",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-JNY-003",
+      "text": "Unlocking follows mastery rules (REQ-GAM-001), never completion count alone",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-JNY-004",
+      "text": "Revisit mode lets any unlocked destination be replayed with new variations",
+      "priority": "S"
+    },
+    {
+      "id": "REQ-JNY-005",
+      "text": "Complementary environments (language school, ward office, clinic, office) appear on the map where travel scenes cannot carry a topic",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-LRN-001",
+      "text": "Scene flow stages: Explore, Observe, Listen, Understand, Interact, Practise, Retain, Progress",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-LRN-002",
+      "text": "Explore shows an illustrated or photographic location with tappable objects, signs, and people",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-LRN-003",
+      "text": "Observe presents words with image first; English hidden until tapped; reading shown as kana (with optional furigana over kanji)",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-LRN-004",
+      "text": "Listen provides normal and slow playback, replay, and loop on every spoken item",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-LRN-005",
+      "text": "Understand shows graded dialogues with line-by-line reveal of reading and gloss",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-LRN-006",
+      "text": "Interact runs branching conversations; wrong or impolite choices cause in-scenario consequences, then a retry path",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-LRN-007",
+      "text": "Practise supports: image recognition, audio recognition, matching, sentence building, listening discrimination, cloze, sign reading, response selection, shadowing, speaking, recall",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-LRN-008",
+      "text": "Each lesson declares explicit learning objectives shown before and checked after",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-LRN-009",
+      "text": "New-item budget per session enforced (REQ-SRS-004)",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-LRN-010",
+      "text": "Every exercise has one unambiguous correct answer or an explicit accepted-answer list",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-LRN-011",
+      "text": "Session planner builds the daily plan for the time budget: reviews first, then new content, then a free-exploration slot",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-KNA-001",
+      "text": "Hiragana and katakana trainer: audio, mora timing, dakuten, handakuten, small kana, long vowels, geminates",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-KNA-002",
+      "text": "Romaji support that is removable per learner and phased out by a configurable schedule (default: off for known kana after Chapter 1)",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-KNA-003",
+      "text": "Japanese keyboard input practice with an in-app kana IME fallback when the device keyboard is not Japanese",
+      "priority": "S"
+    },
+    {
+      "id": "REQ-KNJ-001",
+      "text": "Each kanji record holds character, meaning, readings (on/kun), examples, stroke order, exercises, contexts, review intervals",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-KNJ-002",
+      "text": "Kanji are taught reading and recognition first; handwriting practice optional",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-KNJ-003",
+      "text": "Stroke order shown with animation from KanjiVG data",
+      "priority": "S"
+    },
+    {
+      "id": "REQ-KNJ-004",
+      "text": "Furigana can be toggled globally and per scene",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-GRM-001",
+      "text": "Grammar notes open after exposure in a scene; each note links back to example lines",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-GRM-002",
+      "text": "Conjugation drills for verbs and adjectives with register labels",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-GRM-003",
+      "text": "Politeness register tag on every sentence (casual, polite, honorific, humble, business)",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-VOC-001",
+      "text": "Vocabulary traceable to level, chapter, destination, scenario, exercises, review schedule",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-VOC-002",
+      "text": "Confusable items are separated at introduction and contrasted later",
+      "priority": "S"
+    },
+    {
+      "id": "REQ-LST-001",
+      "text": "Listening Lab: minimal pairs (vowel length, geminates, voicing, ん, pitch)",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-LST-002",
+      "text": "Announcement simulator with transport and airport announcements at graded speed",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-SPK-001",
+      "text": "Shadowing: play line, record learner, replay both, self-rate",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-SPK-002",
+      "text": "Optional speech recognition transcription check where supported; UI states clearly that it is transcription, not pronunciation scoring",
+      "priority": "S"
+    },
+    {
+      "id": "REQ-SPK-003",
+      "text": "If recognition is unavailable the same activity falls back to shadowing",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-RDG-001",
+      "text": "Reading content: signs, menus, tickets, notices, messages, stories, articles, workplace text, graded by level",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-WRT-001",
+      "text": "Writing tasks: kana input, sentence construction, short messages, practical forms, emails",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-WRT-002",
+      "text": "Free-text answers are checked against accepted-answer lists with normalisation (kana variants, spaces, punctuation)",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-SRS-001",
+      "text": "Each item has separate schedules per skill: recognise, recall, listen, produce",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-SRS-002",
+      "text": "Scheduler is a documented algorithm (FSRS-style); parameters stored in settings; deterministic and testable",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-SRS-003",
+      "text": "Old items reappear inside new scenes (interleaving)",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-SRS-004",
+      "text": "Defaults: up to 12 new words, 1 grammar point, 3 kanji per session; adjustable",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-SRS-005",
+      "text": "Weakness tracking: recurring mistakes raise review frequency and trigger remedial mini-scenes",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-SRS-006",
+      "text": "Review Centre shows due counts by skill, leech list, forecast",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-GAM-001",
+      "text": "A destination unlocks only when mastery thresholds for its required items are met (default: 80% of required items at \"learned\" state, 2 successful reviews, scenario pass with no more than 2 critical errors)",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-GAM-002",
+      "text": "Mastery score per item, per skill, per destination, per level",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-GAM-003",
+      "text": "XP, streaks, travel stamps, collectible memories, achievements exist but never gate content",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-GAM-004",
+      "text": "Streak freeze and rest days; missing a day never deletes progress",
+      "priority": "S"
+    },
+    {
+      "id": "REQ-GAM-005",
+      "text": "Adaptive difficulty: simplify input after struggle, raise complexity after ease, reintroduce forgotten items",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-JLP-001",
+      "text": "JLPT Progress screen shows coverage per level against the reconstructed lists, labelled as reconstructed",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-JLP-002",
+      "text": "Target-date tracker shows hours needed (as ranges), hours logged, projected date from measured pace, with an honest \"not on track\" state",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-JLP-003",
+      "text": "Mock sections at N5 to N2 style (vocabulary, grammar-reading, listening) written as original items",
+      "priority": "S"
+    },
+    {
+      "id": "REQ-PRO-001",
+      "text": "Professional track appears as a parallel lane; modules unlock by general-proficiency thresholds",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-PRO-002",
+      "text": "Modules cover: self-introduction, role explanation, project discussion, meetings, technical questions, problem reports, requirements, status updates, emails, client communication, architecture discussion, estimates and timelines",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-PRO-003",
+      "text": "IT and SAP Commerce glossary with registers (business, keigo)",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-PRO-004",
+      "text": "Email composer exercises with templates and checks",
+      "priority": "S"
+    },
+    {
+      "id": "REQ-DAT-001",
+      "text": "Static content separated from learner progress",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-DAT-002",
+      "text": "Content is versioned JSON in packs; new packs load without code change",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-DAT-003",
+      "text": "All learner data stored in IndexedDB",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-DAT-004",
+      "text": "Schema migrations versioned and tested",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-BKP-001",
+      "text": "Export complete learner data to a single JSON file; import restores it",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-BKP-002",
+      "text": "Import validates schema version and checksum, shows a diff summary, and requires confirmation before overwrite",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-BKP-003",
+      "text": "Auto-reminder to export every 7 days and after milestones",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-BKP-004",
+      "text": "Optional auto-export to a user-chosen file via the File System Access API where supported",
+      "priority": "C"
+    },
+    {
+      "id": "REQ-AUD-001",
+      "text": "Audio source priority: bundled licensed clip, then device TTS",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-AUD-002",
+      "text": "Every bundled clip has a manifest entry with source, speaker, licence",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-AUD-003",
+      "text": "A voice check screen reports whether a Japanese TTS voice is available",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-AUD-004",
+      "text": "Subtle sound effects and environment ambience are optional and mutable",
+      "priority": "S"
+    },
+    {
+      "id": "REQ-AI-001",
+      "text": "Runtime AI is optional and off by default. No core feature depends on it. If added later, a user-supplied key is stored locally only",
+      "priority": "C"
+    },
+    {
+      "id": "REQ-SCR-001",
+      "text": "The 18 screens in section 7 exist and are reachable by the navigation in section 6",
+      "priority": "M"
+    },
+    {
+      "id": "REQ-SET-001",
+      "text": "Settings: audio, furigana, romaji, theme, motion, text size, SRS parameters, notifications reminders (in-app only), storage and persistence status, about and attributions",
+      "priority": "M"
+    },
+    {
+      "id": "NFR-HOST-001",
+      "text": "Static hosting on GitHub Pages; no backend, database server, or recurring cost",
+      "priority": "M"
+    },
+    {
+      "id": "NFR-PWA-001",
+      "text": "Installable PWA with manifest, icons, service worker",
+      "priority": "M"
+    },
+    {
+      "id": "NFR-OFF-001",
+      "text": "After first load and chapter download, all learning features except optional speech recognition work offline",
+      "priority": "M"
+    },
+    {
+      "id": "NFR-PERF-001",
+      "text": "First contentful paint under 2 s and interactive under 3.5 s on a mid-range phone on 4G (measured with Lighthouse in CI, informative target)",
+      "priority": "M"
+    },
+    {
+      "id": "NFR-PERF-002",
+      "text": "Initial JS under 200 KB gzipped; content loaded per pack",
+      "priority": "M"
+    },
+    {
+      "id": "NFR-SIZE-001",
+      "text": "Total deployed site under 300 MB; individual pack under 40 MB",
+      "priority": "M"
+    },
+    {
+      "id": "NFR-A11Y-001",
+      "text": "WCAG 2.2 AA for contrast, focus, target size (44 px), reduced motion, screen-reader labels, text scaling to 200%",
+      "priority": "M"
+    },
+    {
+      "id": "NFR-MAINT-001",
+      "text": "TypeScript strict mode, unit tests for scheduler, schema, migration, backup",
+      "priority": "M"
+    },
+    {
+      "id": "NFR-SEC-001",
+      "text": "No third-party scripts, no analytics, no network calls at runtime other than static asset fetches",
+      "priority": "M"
+    },
+    {
+      "id": "NFR-PRIV-001",
+      "text": "No personal data leaves the device",
+      "priority": "M"
+    },
+    {
+      "id": "NFR-LIC-001",
+      "text": "CI fails if an asset lacks a licence manifest entry",
+      "priority": "M"
+    },
+    {
+      "id": "NFR-COMPAT-001",
+      "text": "Latest two major versions of Chrome Android and Safari iOS; desktop Chrome and Safari for development",
+      "priority": "M"
+    },
+    {
+      "id": "NFR-I18N-001",
+      "text": "UI in English; learning content in Japanese with English glosses",
+      "priority": "M"
+    }
+  ],
+  "acceptance_criteria": [
+    {
+      "id": "AC-US-001",
+      "story": "US-001",
+      "criteria": "Given a fresh install, when I finish onboarding, then Chapter 1 scene 1 opens and no other chapter is unlocked",
+      "testType": "e2e"
+    },
+    {
+      "id": "AC-US-002",
+      "story": "US-002",
+      "criteria": "Every audio control offers normal and slow; both play without network after the pack is downloaded",
+      "testType": "e2e"
+    },
+    {
+      "id": "AC-US-003",
+      "story": "US-003",
+      "criteria": "Observe shows image and Japanese first; English appears only after a tap and is logged as a \"peek\" that lowers mastery credit",
+      "testType": "e2e"
+    },
+    {
+      "id": "AC-US-004",
+      "story": "US-004",
+      "criteria": "Given a cashier asks about a bag, when I choose an impolite or wrong reply, then the cashier reacts and I get a retry; the choice is logged",
+      "testType": "e2e"
+    },
+    {
+      "id": "AC-US-005",
+      "story": "US-005",
+      "criteria": "Given I have clicked through all scenes without passing the mastery check, then the next destination remains locked",
+      "testType": "e2e"
+    },
+    {
+      "id": "AC-US-006",
+      "story": "US-006",
+      "criteria": "Given a word was learnt in Chapter 1, then it appears in a later scene's practice within its due window",
+      "testType": "e2e"
+    },
+    {
+      "id": "AC-US-007",
+      "story": "US-007",
+      "criteria": "Given a valid export file, when I import it on a fresh install, then all progress, SRS state, and settings match the export (hash equal)",
+      "testType": "e2e"
+    },
+    {
+      "id": "AC-US-008",
+      "story": "US-008",
+      "criteria": "Given airplane mode, when I open the installed app, then the current chapter works fully",
+      "testType": "e2e"
+    },
+    {
+      "id": "AC-US-009",
+      "story": "US-009",
+      "criteria": "Given I set the N3 target to July 2027, then the screen shows hours needed as a range, hours logged, and a projected date; when off track, it says so",
+      "testType": "e2e"
+    },
+    {
+      "id": "AC-US-010",
+      "story": "US-010",
+      "criteria": "Given general proficiency below the unlock threshold, then professional modules above that threshold stay locked and show the requirement",
+      "testType": "e2e"
+    },
+    {
+      "id": "AC-US-011",
+      "story": "US-011",
+      "criteria": "Given a speech check, then the result screen labels it \"transcription check, not pronunciation scoring\"",
+      "testType": "e2e"
+    },
+    {
+      "id": "AC-US-012",
+      "story": "US-012",
+      "criteria": "Given a content item, when I tap Report, then it is stored locally in a \"content issues\" list that can be exported",
+      "testType": "e2e"
+    }
+  ],
+  "testing_strategy": {
+    "layers": [
+      "unit (Vitest)",
+      "content lint",
+      "integration (fake-indexeddb)",
+      "e2e (Playwright Chromium and WebKit)",
+      "PWA (Lighthouse CI)",
+      "accessibility (axe-core)",
+      "manual device checklist",
+      "performance budgets"
+    ],
+    "invariants": [
+      "review never produces a past due date",
+      "import then export gives equal checksum",
+      "unlock never occurs when mastery rules fail",
+      "removing a content ID without remap fails the build"
+    ],
+    "deviceChecklist": [
+      "install on Android and iPhone",
+      "offline start",
+      "TTS Japanese voice present",
+      "recording works",
+      "speech recognition behaviour",
+      "storage persistence status",
+      "background audio behaviour"
+    ]
+  },
+  "deployment": {
+    "host": "GitHub Pages, source GitHub Actions",
+    "workflow": "lint, test, content check, build, budget, upload pages artifact, deploy",
+    "prWorkflow": "tests, content checks, Playwright, Lighthouse without deploying",
+    "versioning": "app vX.Y.Z; content versions tagged separately",
+    "actionVersionsToRecheck": [
+      "actions/checkout",
+      "actions/setup-node",
+      "actions/upload-pages-artifact",
+      "actions/deploy-pages"
+    ]
+  },
+  "risks": [
+    {
+      "id": "RISK-01",
+      "text": "N3 and N2 target dates not achievable at stated hours",
+      "impact": "high",
+      "mitigation": "honest projection, no compression"
+    },
+    {
+      "id": "RISK-02",
+      "text": "Share-alike and per-clip licence errors in a public repo",
+      "impact": "high",
+      "mitigation": "licence manifest and CI guard"
+    },
+    {
+      "id": "RISK-03",
+      "text": "iOS storage eviction loses progress",
+      "impact": "high",
+      "mitigation": "install to Home Screen, persist(), 7-day backup prompts"
+    },
+    {
+      "id": "RISK-04",
+      "text": "Content volume at N2 level is very large",
+      "impact": "high",
+      "mitigation": "content pipeline, coverage dashboard, packs, no fake coverage"
+    },
+    {
+      "id": "RISK-05",
+      "text": "AI-authored Japanese contains errors",
+      "impact": "medium",
+      "mitigation": "lint, reading checks, sampled review, report button"
+    },
+    {
+      "id": "RISK-06",
+      "text": "Japanese TTS voice missing on device",
+      "impact": "medium",
+      "mitigation": "voice check panel, bundled clips for core words"
+    },
+    {
+      "id": "RISK-07",
+      "text": "Speech recognition unavailable or not offline",
+      "impact": "low",
+      "mitigation": "optional, shadowing fallback"
+    },
+    {
+      "id": "RISK-08",
+      "text": "Official JLPT level summary unavailable; reconstructed lists drift",
+      "impact": "medium",
+      "mitigation": "ranges, re-check when site returns"
+    },
+    {
+      "id": "RISK-09",
+      "text": "Bundle or repo exceeds Pages limits",
+      "impact": "medium",
+      "mitigation": "size budgets in CI, pack download"
+    },
+    {
+      "id": "RISK-10",
+      "text": "Service worker update swaps content mid-scene",
+      "impact": "medium",
+      "mitigation": "prompt-based update"
+    },
+    {
+      "id": "RISK-11",
+      "text": "Brand or image licensing problems in scene art",
+      "impact": "medium",
+      "mitigation": "original illustrations, generic signage, image manifest"
+    },
+    {
+      "id": "RISK-12",
+      "text": "Pitch accent data source unresolved",
+      "impact": "low",
+      "mitigation": "author 300 core words, defer rest"
+    },
+    {
+      "id": "RISK-13",
+      "text": "Scope creep from adding Chapter 6",
+      "impact": "medium",
+      "mitigation": "recorded as ADR-010, roadmap phase 9"
+    }
+  ],
+  "implementation_roadmap": {
+    "principle": "Build in vertical slices; each phase must ship working features, never placeholder buttons.",
+    "phases": [
+      {
+        "id": "PH0",
+        "name": "Repo, tooling, PWA shell, CI and Pages deploy",
+        "exit": "installable empty shell served from Pages, offline reload works, licence guard in CI"
+      },
+      {
+        "id": "PH1",
+        "name": "Data layer: IndexedDB, repositories, migrations, backup and restore",
+        "exit": "export then import round trip passes, migration fixtures pass"
+      },
+      {
+        "id": "PH2",
+        "name": "Content schemas, importers, linters, pack builder, coverage report",
+        "exit": "lint passes on a sample pack, coverage.json generated"
+      },
+      {
+        "id": "PH3",
+        "name": "Learning engine: SRS, mastery, planner, scene engine",
+        "exit": "unit and property tests pass, unlock gating verified"
+      },
+      {
+        "id": "PH4",
+        "name": "Core UI: onboarding, dashboard, map, scene player, kana trainer",
+        "exit": "S0 kana flow usable end to end"
+      },
+      {
+        "id": "PH5",
+        "name": "Chapter 1 full content, audio pipeline, review centre",
+        "exit": "Chapter 1 playable with audio, reviews, gate"
+      },
+      {
+        "id": "PH6",
+        "name": "Chapter 2 content, kanji learning, listening lab, grammar library",
+        "exit": "N5 coverage dashboard shows each pattern with scene and exercises"
+      },
+      {
+        "id": "PH7",
+        "name": "JLPT progress, achievements, journal, professional lane P01-P05",
+        "exit": "projected dates screen and honest status work"
+      },
+      {
+        "id": "PH8",
+        "name": "Chapters 3 and 4 content",
+        "exit": "N4 coverage complete, N4 mock"
+      },
+      {
+        "id": "PH9",
+        "name": "Chapters 5 and 6 content, N3 and N2 mocks, professional P06-P14",
+        "exit": "coverage gaps listed explicitly where incomplete"
+      },
+      {
+        "id": "PH10",
+        "name": "Hardening: accessibility, performance, device tests, docs",
+        "exit": "device checklist signed off, Lighthouse budgets met"
+      }
+    ],
+    "contentRule": "Where volume is too large, ship the pipeline and list gaps; never pad with repetitive sample lessons."
+  }
+}

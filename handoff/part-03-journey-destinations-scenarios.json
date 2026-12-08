@@ -1,0 +1,4019 @@
+{
+  "_meta": {
+    "projectId": "nihon-journey",
+    "specVersion": "1.0.0",
+    "part": 3,
+    "totalParts": 5,
+    "partName": "journey-destinations-scenarios",
+    "mergeInstructions": "Run handoff/tools/merge.py. It loads part-01 to part-05, checks that every part has the same projectId and specVersion, merges top-level keys (keys must not collide), and writes handoff/handoff.json with a top-level 'parts' manifest."
+  },
+  "japan_journey": {
+    "narrative": "A software architect arrives in Japan for the first time and gradually becomes a resident and colleague.",
+    "cast": [
+      "Mizuki Sato (hotel clerk, friend)",
+      "Kenji Tanaka (colleague)",
+      "Haruka Ito (language teacher)",
+      "Fumi (Osaka stallholder)"
+    ],
+    "chapters": [
+      {
+        "id": "CH01",
+        "title": "Landing in Japan",
+        "stage": "S0-S1",
+        "destinations": [
+          "D101",
+          "D102",
+          "D103",
+          "D104",
+          "D105",
+          "D106"
+        ],
+        "gate": "CH01-GATE",
+        "gateRule": "Mixed scene of 20 to 30 earlier items plus a level-appropriate mock section (original items); thresholds in journey blueprint."
+      },
+      {
+        "id": "CH02",
+        "title": "Discovering Tokyo",
+        "stage": "S1-S2",
+        "destinations": [
+          "D201",
+          "D202",
+          "D203",
+          "D204",
+          "D205",
+          "D206",
+          "D207",
+          "D208",
+          "D209",
+          "D210",
+          "D211",
+          "D212",
+          "D213",
+          "D214",
+          "D215",
+          "D216",
+          "D217",
+          "D218"
+        ],
+        "gate": "CH02-GATE",
+        "gateRule": "Mixed scene of 20 to 30 earlier items plus a level-appropriate mock section (original items); thresholds in journey blueprint."
+      },
+      {
+        "id": "CH03",
+        "title": "Kyoto",
+        "stage": "S2",
+        "destinations": [
+          "D301",
+          "D302",
+          "D303",
+          "D304",
+          "D305",
+          "D306",
+          "D307",
+          "D308",
+          "D309",
+          "D310"
+        ],
+        "gate": "CH03-GATE",
+        "gateRule": "Mixed scene of 20 to 30 earlier items plus a level-appropriate mock section (original items); thresholds in journey blueprint."
+      },
+      {
+        "id": "CH04",
+        "title": "Osaka",
+        "stage": "S2-S3",
+        "destinations": [
+          "D401",
+          "D402",
+          "D403",
+          "D404",
+          "D405",
+          "D406",
+          "D407"
+        ],
+        "gate": "CH04-GATE",
+        "gateRule": "Mixed scene of 20 to 30 earlier items plus a level-appropriate mock section (original items); thresholds in journey blueprint."
+      },
+      {
+        "id": "CH05",
+        "title": "Beyond the Tourist Experience",
+        "stage": "S3",
+        "destinations": [
+          "D501",
+          "D502",
+          "D503",
+          "D504",
+          "D505",
+          "D506",
+          "D507",
+          "D508",
+          "D509",
+          "D510",
+          "D511",
+          "D512",
+          "D513"
+        ],
+        "gate": "CH05-GATE",
+        "gateRule": "Mixed scene of 20 to 30 earlier items plus a level-appropriate mock section (original items); thresholds in journey blueprint."
+      },
+      {
+        "id": "CH06",
+        "title": "Living in Japan (added by design decision)",
+        "stage": "S3-S4",
+        "destinations": [
+          "D601",
+          "D602",
+          "D603",
+          "D604",
+          "D605",
+          "D606",
+          "D607",
+          "D608",
+          "D609",
+          "D610",
+          "D611",
+          "D612"
+        ],
+        "gate": "CH06-GATE",
+        "gateRule": "Mixed scene of 20 to 30 earlier items plus a level-appropriate mock section (original items); thresholds in journey blueprint."
+      }
+    ],
+    "defaultMastery": "M-DEFAULT: 80% required items learned, 2 successful reviews on separate days, scenario passed with no more than 2 critical errors, one listening and one reading task passed",
+    "freeRoam": "after the final gate, all locations reopen with generated variations",
+    "extraDestinationsRecommended": [
+      "Nikko or Kamakura",
+      "Fukuoka yatai",
+      "Okinawa",
+      "Rural homestay"
+    ],
+    "supplementaryEnvironments": [
+      "Kana Dojo",
+      "Kanji Garden",
+      "Listening Lab",
+      "Counter Dojo",
+      "Grammar Workshop",
+      "Writing Studio",
+      "Reading Room D511",
+      "News Desk D510",
+      "Office lane P01-P14"
+    ],
+    "factCheckNote": "Procedures and chain-store facts in scenes must be re-checked against official sources before release."
+  },
+  "destinations": [
+    {
+      "id": "D101",
+      "chapter": "CH01",
+      "chapterTitle": "Landing in Japan",
+      "city": "Narita and Chiba",
+      "title": "Arrival hall and signs",
+      "stage": "S0-S1",
+      "grammar": [
+        "G5-01",
+        "G5-04",
+        "G5-07",
+        "G5-26"
+      ],
+      "unlock": {
+        "type": "chapter-gate",
+        "requires": null
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "- **Narrative:** the plane lands; the first signs and announcements.",
+        "- **Activities:** read signs (出口 入口 手荷物 税関 乗り換え); listen to a recorded announcement; find the restroom (お手洗い) and information desk (案内所).",
+        "- **Objectives:** greetings; basic questions; first kana; sign recognition.",
+        "- **Vocabulary:** こんにちは, すみません, ありがとう, はい, いいえ, ここ, どこ, トイレ, 出口, 入口, 案内所, 空港.",
+        "- **Grammar:** G5-01, G5-04, G5-07, G5-26.",
+        "- **Dialogue (D101-DLG-1):** You: すみません、お手洗いはどこですか。 Staff: あちらです。 You: ありがとうございます。",
+        "- **Tasks:** tap-the-sign, announcement gist, kana reading of three signs.",
+        "- **Mastery:** kana set A (あ か さ た な) read at 90%; M-DEFAULT.",
+        "- **Unlock:** first scene, always open."
+      ],
+      "scenarioIds": [
+        "sc:D101"
+      ]
+    },
+    {
+      "id": "D102",
+      "chapter": "CH01",
+      "chapterTitle": "Landing in Japan",
+      "city": "Narita and Chiba",
+      "title": "Immigration",
+      "stage": "S0-S1",
+      "grammar": [
+        "G5-01",
+        "G5-02",
+        "G5-05",
+        "G5-13"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D101",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "- **Narrative:** the booth; an officer asks routine questions.",
+        "- **Language:** self-introduction, purpose, length of stay, lodging.",
+        "- **Vocabulary:** パスポート, 観光, 日間, 泊まる (introduced as ホテルです pattern first), 名前, 国.",
+        "- **Grammar:** G5-01, G5-02, G5-05, G5-13.",
+        "- **Dialogue (D102-DLG-1):**",
+        "  - 係官: パスポートを見せてください。",
+        "  - You: はい、どうぞ。",
+        "  - 係官: 日本へ来た目的は何ですか。",
+        "  - You: 観光です。",
+        "  - 係官: 何日間いますか。",
+        "  - You: 十四日間です。",
+        "  - 係官: どこに泊まりますか。",
+        "  - You: 東京のホテルです。",
+        "- **Branching:** answering with the wrong purpose word triggers a clarifying question; silence triggers the officer's slower repeat.",
+        "- **Mastery:** numbers 1 to 20 recall at 80%; self-introduction produced from a choice set; M-DEFAULT."
+      ],
+      "scenarioIds": [
+        "sc:D102"
+      ]
+    },
+    {
+      "id": "D103",
+      "chapter": "CH01",
+      "chapterTitle": "Landing in Japan",
+      "city": "Narita and Chiba",
+      "title": "Baggage claim and customs",
+      "stage": "S0-S1",
+      "grammar": [
+        "G5-07",
+        "G5-08",
+        "G5-30"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D102",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "- **Activities:** find your belt (荷物受取所), declare items (申告するものはありますか。 いいえ、ありません。), fill a customs form (kana and block-letter name, address).",
+        "- **Vocabulary:** 荷物, かばん, 申告, お土産, 食べ物, 現金.",
+        "- **Grammar:** G5-07, G5-08, G5-30.",
+        "- **Tasks:** form completion in Japanese kana; sort items into 申告 / 申告なし."
+      ],
+      "scenarioIds": [
+        "sc:D103"
+      ]
+    },
+    {
+      "id": "D104",
+      "chapter": "CH01",
+      "chapterTitle": "Landing in Japan",
+      "city": "Narita and Chiba",
+      "title": "SIM card and currency exchange",
+      "stage": "S0-S1",
+      "grammar": [
+        "G5-03",
+        "G5-06",
+        "G5-13",
+        "G5-14",
+        "G4-07"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D103",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "- **Activities:** buy a SIM or eSIM at a counter; exchange money; read prices.",
+        "- **Vocabulary:** SIMカード, 両替, 円, いくら, 一日, 一週間, データ, パスポート, 現金, カード.",
+        "- **Grammar:** G5-03, G5-06, G5-13, G5-14.",
+        "- **Dialogue (D104-DLG-1):** You: すみません、このSIMカードはいくらですか。 Staff: 三千円です。 You: カードで払えますか。 Staff: はい、大丈夫です。 (Note: 払えます is potential; shown as a set phrase, G4-07 formally later.)",
+        "- **Mastery:** numbers to 10,000; price reading at 85%."
+      ],
+      "scenarioIds": [
+        "sc:D104"
+      ]
+    },
+    {
+      "id": "D105",
+      "chapter": "CH01",
+      "chapterTitle": "Landing in Japan",
+      "city": "Narita and Chiba",
+      "title": "Train ticket and Narita Express",
+      "stage": "S0-S1",
+      "grammar": [
+        "G5-11",
+        "G5-12",
+        "G5-24"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D104",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "- **Activities:** use the ticket machine or counter; choose Narita Express (N'EX) to Shinjuku; platform and seat.",
+        "- **Vocabulary:** 切符, 電車, ホーム, 番線, 新宿, 東京, 片道, 往復, 指定席, 自由席.",
+        "- **Grammar:** G5-11, G5-12, G5-24.",
+        "- **Dialogue:** You: 新宿まで、片道、大人一枚、お願いします。 Staff: 指定席ですか、自由席ですか。 You: 指定席をお願いします。",
+        "- **Tasks:** ticket machine simulation; read a ticket; platform sign reading."
+      ],
+      "scenarioIds": [
+        "sc:D105"
+      ]
+    },
+    {
+      "id": "D106",
+      "chapter": "CH01",
+      "chapterTitle": "Landing in Japan",
+      "city": "Narita and Chiba",
+      "title": "The train ride to Tokyo",
+      "stage": "S0-S1",
+      "grammar": [
+        "G5-15",
+        "G5-19"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D105",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "- **Activities:** listen to announcements (next stop, doors, caution), find your seat, ask a neighbour.",
+        "- **Vocabulary:** 次, 駅, 到着, 出発, 右側, 左側, ドア, 注意.",
+        "- **Grammar:** G5-15, G5-19.",
+        "- **Mastery (Chapter 1 gate):** gate scene mixing 25 items from D101 to D106; kana A to N read at 90%; unlock Chapter 2."
+      ],
+      "scenarioIds": [
+        "sc:D106"
+      ]
+    },
+    {
+      "id": "D201",
+      "chapter": "CH02",
+      "chapterTitle": "Discovering Tokyo",
+      "city": "Tokyo",
+      "title": "Hotel check-in (Shinjuku)",
+      "stage": "S1-S2",
+      "grammar": [
+        "G5-02",
+        "G5-11",
+        "G5-24",
+        "G5-30",
+        "G4-28"
+      ],
+      "unlock": {
+        "type": "chapter-gate",
+        "requires": "CH01-GATE"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "- **Narrative:** Mizuki checks you in; you meet her again later.",
+        "- **Activities:** reservation check, check-in card, breakfast times, request (towel, late checkout), problem (booking not found).",
+        "- **Vocabulary:** 予約, 名前, 部屋, 鍵, 朝食, 時, 階, タオル, エレベーター.",
+        "- **Grammar:** G5-02, G5-11, G5-24, G5-30, G4-28 (set phrases like かしこまりました).",
+        "- **Dialogue (D201-DLG-1):** 受付: ご予約のお名前をお願いします。 You: アルジュンです。 受付: はい、お待ちしておりました。 朝食は七時から十時までです。",
+        "- **Branching:** booking-not-found path teaches clarifying and requesting a check."
+      ],
+      "scenarioIds": [
+        "sc:D201"
+      ]
+    },
+    {
+      "id": "D202",
+      "chapter": "CH02",
+      "chapterTitle": "Discovering Tokyo",
+      "city": "Tokyo",
+      "title": "Convenience store (7-Eleven, FamilyMart, Lawson)",
+      "stage": "S1-S2",
+      "grammar": [
+        "G5-03",
+        "G5-09",
+        "G5-10",
+        "G5-14",
+        "G5-27",
+        "G5-28",
+        "G5-29"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D201",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "- **Activities:** pick food and drinks, bags, heating, payment (cash, card, IC card, QR), points card, quantities.",
+        "- **Vocabulary:** お水, お茶, おにぎり, お弁当, 袋, 温める, 箸, 現金, カード, ポイントカード, 〜円, 〜個.",
+        "- **Grammar:** G5-03, G5-09, G5-10, G5-14, G5-27, G5-28, G5-29.",
+        "- **Dialogue (D202-DLG-1):**",
+        "  - 店員: いらっしゃいませ。袋はいりますか。",
+        "  - You: はい、お願いします。",
+        "  - 店員: お弁当は温めますか。",
+        "  - You: はい、お願いします。",
+        "  - 店員: お支払いはどうしますか。",
+        "  - You: 現金でお願いします。",
+        "- **Image-first vocabulary example:** photo of bottled water → お水 / おみず (English \"water\" only after a tap).",
+        "- **Tasks:** label reading (賞味期限, 要冷蔵), basket building with spoken quantity."
+      ],
+      "scenarioIds": [
+        "sc:D202"
+      ]
+    },
+    {
+      "id": "D203",
+      "chapter": "CH02",
+      "chapterTitle": "Discovering Tokyo",
+      "city": "Tokyo",
+      "title": "Shinjuku Station",
+      "stage": "S1-S2",
+      "grammar": [
+        "G5-07",
+        "G5-08",
+        "G5-16",
+        "G5-19",
+        "G5-17"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D202",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "- **Activities:** read line boards, exits (東口, 西口, 南口), buy an IC card, ask for directions, announcements.",
+        "- **Vocabulary:** 線, 〜行き, 乗り換え, 改札, 出口, 東口, 西口, 南口, 階段, エスカレーター, 次の電車.",
+        "- **Grammar:** G5-07, G5-08, G5-16, G5-19.",
+        "- **Dialogue:** You: すみません、渋谷へ行きたいです。 駅員: 山手線の外回りです。 三番線です。 You: ありがとうございます。(Uses G5-17 as a set pattern.)",
+        "- **Mastery:** read 10 station boards at 85%; announcement gist at 75%."
+      ],
+      "scenarioIds": [
+        "sc:D203"
+      ]
+    },
+    {
+      "id": "D204",
+      "chapter": "CH02",
+      "chapterTitle": "Discovering Tokyo",
+      "city": "Tokyo",
+      "title": "Shibuya and Hachiko",
+      "stage": "S1-S2",
+      "grammar": [
+        "G5-04",
+        "G5-07",
+        "G5-08",
+        "G5-18"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D203",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "- **Activities:** meet someone at the Hachiko statue; give and follow directions; talk about location.",
+        "- **Vocabulary:** 交差点, 銅像, 待ち合わせ, 前, 後ろ, 隣, 向こう, 渡る.",
+        "- **Grammar:** G5-04, G5-07, G5-08, G5-18."
+      ],
+      "scenarioIds": [
+        "sc:D204"
+      ]
+    },
+    {
+      "id": "D205",
+      "chapter": "CH02",
+      "chapterTitle": "Discovering Tokyo",
+      "city": "Tokyo",
+      "title": "Ramen shop and ticket machine",
+      "stage": "S1-S2",
+      "grammar": [
+        "G5-09",
+        "G5-17",
+        "G5-23"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D204",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "- **Activities:** order via a ticket machine, choose noodles firmness, ask what's in it, special requests, allergy statement.",
+        "- **Vocabulary:** ラーメン, 醤油, 味噌, 塩, 大盛り, 替え玉, 食券, 水, 辛い, 肉, 野菜, アレルギー.",
+        "- **Grammar:** G5-09, G5-17, G5-23.",
+        "- **Dialogue:** 店員: いらっしゃいませ。食券をお願いします。 You: 醤油ラーメンを一つお願いします。 店員: 麺の硬さはどうしますか。 You: 普通でお願いします。"
+      ],
+      "scenarioIds": [
+        "sc:D205"
+      ]
+    },
+    {
+      "id": "D206",
+      "chapter": "CH02",
+      "chapterTitle": "Discovering Tokyo",
+      "city": "Tokyo",
+      "title": "Harajuku and Takeshita Street",
+      "stage": "S1-S2",
+      "grammar": [
+        "G5-18",
+        "G5-21",
+        "G5-22"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D205",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "- **Activities:** crepes, clothes shopping, compliments, inviting a friend.",
+        "- **Vocabulary:** 服, 靴, サイズ, 試着, かわいい, 高い, 安い, 色.",
+        "- **Grammar:** G5-18, G5-21, G5-22."
+      ],
+      "scenarioIds": [
+        "sc:D206"
+      ]
+    },
+    {
+      "id": "D207",
+      "chapter": "CH02",
+      "chapterTitle": "Discovering Tokyo",
+      "city": "Tokyo",
+      "title": "Akihabara arcade",
+      "stage": "S1-S2",
+      "grammar": [
+        "G5-16",
+        "G5-19",
+        "G5-20",
+        "G4-15"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D206",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "- **Activities:** change money into tokens, ask staff how a machine works, read instructions, play a prize game, handle a stuck machine.",
+        "- **Vocabulary:** ゲームセンター, クレーンゲーム, 百円玉, 両替機, 景品, 取る, 押す, 動かない, 店員さん.",
+        "- **Grammar:** G5-16, G5-19, G5-20, G4-15 (preview).",
+        "- **Dialogue:** You: すみません、このゲームはどうやって遊びますか。 店員: 百円を入れて、ボタンを押してください。 You: 機械が動きません。 店員: 少々お待ちください。"
+      ],
+      "scenarioIds": [
+        "sc:D207"
+      ]
+    },
+    {
+      "id": "D208",
+      "chapter": "CH02",
+      "chapterTitle": "Discovering Tokyo",
+      "city": "Tokyo",
+      "title": "Akihabara electronics store",
+      "stage": "S1-S2",
+      "grammar": [
+        "G5-03",
+        "G5-22",
+        "G4-14"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D207",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "- **Activities:** ask about products, tax-free shopping, compare models, warranty.",
+        "- **Vocabulary:** カメラ, パソコン, 充電器, 在庫, 免税, 保証, 新しい, 古い.",
+        "- **Grammar:** G5-03, G5-22, G4-14."
+      ],
+      "scenarioIds": [
+        "sc:D208"
+      ]
+    },
+    {
+      "id": "D209",
+      "chapter": "CH02",
+      "chapterTitle": "Discovering Tokyo",
+      "city": "Tokyo",
+      "title": "Asakusa and Senso-ji",
+      "stage": "S1-S2",
+      "grammar": [
+        "G5-20",
+        "G5-25"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D208",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "- **Activities:** purify at the temizuya, offering, omikuji, photo etiquette, ask permission.",
+        "- **Vocabulary:** 神社, お寺, 手水舎, お賽銭, おみくじ, 写真, 入る, 触る.",
+        "- **Grammar:** G5-20, G5-25.",
+        "- **Cultural note cards:** shrine versus temple etiquette (original text, checked against a reputable source before release [U])."
+      ],
+      "scenarioIds": [
+        "sc:D209"
+      ]
+    },
+    {
+      "id": "D210",
+      "chapter": "CH02",
+      "chapterTitle": "Discovering Tokyo",
+      "city": "Tokyo",
+      "title": "Tsukiji Outer Market",
+      "stage": "S1-S2",
+      "grammar": [
+        "G5-14",
+        "G5-22"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D209",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "- **Activities:** sample food, ask what something is, buy by weight and count.",
+        "- **Vocabulary:** 魚, 寿司, 卵焼き, 〜個, 〜本, 〜パック, おすすめ, 新鮮.",
+        "- **Grammar:** G5-14, G5-22."
+      ],
+      "scenarioIds": [
+        "sc:D210"
+      ]
+    },
+    {
+      "id": "D211",
+      "chapter": "CH02",
+      "chapterTitle": "Discovering Tokyo",
+      "city": "Tokyo",
+      "title": "Ginza",
+      "stage": "S1-S2",
+      "grammar": [
+        "G5-22",
+        "G4-28"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D210",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "- **Activities:** department store, gift wrapping, polite service language.",
+        "- **Vocabulary:** 贈り物, 包装, 袋, 化粧品, 免税, ご自宅用.",
+        "- **Grammar:** G5-22, G4-28 (receiving keigo)."
+      ],
+      "scenarioIds": [
+        "sc:D211"
+      ]
+    },
+    {
+      "id": "D212",
+      "chapter": "CH02",
+      "chapterTitle": "Discovering Tokyo",
+      "city": "Tokyo",
+      "title": "Ueno Park and museum",
+      "stage": "S1-S2",
+      "grammar": [
+        "G5-20",
+        "G5-21",
+        "G4-01"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D211",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "- **Activities:** tickets, \"may I take photos,\" plans for the day; first past-experience sentences.",
+        "- **Vocabulary:** 公園, 美術館, 入場料, 学生, 大人, 撮影禁止, 動物園.",
+        "- **Grammar:** G5-20, G5-21, G4-01."
+      ],
+      "scenarioIds": [
+        "sc:D212"
+      ]
+    },
+    {
+      "id": "D213",
+      "chapter": "CH02",
+      "chapterTitle": "Discovering Tokyo",
+      "city": "Tokyo",
+      "title": "Tokyo Skytree",
+      "stage": "S1-S2",
+      "grammar": [
+        "G5-25",
+        "G4-02"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D212",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "- **Activities:** reserve a time, describe the view, weather.",
+        "- **Vocabulary:** 展望台, 高い, 天気, 晴れ, 曇り, 雨, 見える.",
+        "- **Grammar:** G5-25, G4-02."
+      ],
+      "scenarioIds": [
+        "sc:D213"
+      ]
+    },
+    {
+      "id": "D214",
+      "chapter": "CH02",
+      "chapterTitle": "Discovering Tokyo",
+      "city": "Tokyo",
+      "title": "Tokyo Tower",
+      "stage": "S1-S2",
+      "grammar": [
+        "G4-02",
+        "G4-22"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D213",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "- **Activities:** history in simple sentences, buying souvenirs.",
+        "- **Vocabulary:** 建てる (passive-free), 昔, 夜, ライトアップ, お土産.",
+        "- **Grammar:** G4-02, G4-22."
+      ],
+      "scenarioIds": [
+        "sc:D214"
+      ]
+    },
+    {
+      "id": "D215",
+      "chapter": "CH02",
+      "chapterTitle": "Discovering Tokyo",
+      "city": "Tokyo",
+      "title": "Odaiba",
+      "stage": "S1-S2",
+      "grammar": [
+        "G5-24",
+        "G4-05"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D214",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "- **Activities:** monorail (ゆりかもめ), shopping mall, plan a day trip.",
+        "- **Vocabulary:** 海, 橋, モノレール, 乗り物, 時間がかかる.",
+        "- **Grammar:** G5-24, G4-05."
+      ],
+      "scenarioIds": [
+        "sc:D215"
+      ]
+    },
+    {
+      "id": "D216",
+      "chapter": "CH02",
+      "chapterTitle": "Discovering Tokyo",
+      "city": "Tokyo",
+      "title": "Yamanote Line loop",
+      "stage": "S1-S2",
+      "grammar": [
+        "G5-24",
+        "G4-13"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D215",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "- **Activities:** read the full loop, plan stops, recover from going the wrong way.",
+        "- **Vocabulary:** 外回り, 内回り, 一周, 〜駅, 終電, 始発.",
+        "- **Grammar:** G5-24, G4-13 (preview with たら)."
+      ],
+      "scenarioIds": [
+        "sc:D216"
+      ]
+    },
+    {
+      "id": "D217",
+      "chapter": "CH02",
+      "chapterTitle": "Discovering Tokyo",
+      "city": "Tokyo",
+      "title": "Izakaya evening",
+      "stage": "S1-S2",
+      "grammar": [
+        "G5-17",
+        "G5-23",
+        "G4-03"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D216",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "- **Activities:** group order, sharing plates, 乾杯, splitting the bill.",
+        "- **Vocabulary:** 居酒屋, 飲み物, ビール, 焼き鳥, お通し, 割り勘, お会計.",
+        "- **Grammar:** G5-17, G5-23, G4-03 (casual speech exposure)."
+      ],
+      "scenarioIds": [
+        "sc:D217"
+      ]
+    },
+    {
+      "id": "D218",
+      "chapter": "CH02",
+      "chapterTitle": "Discovering Tokyo",
+      "city": "Tokyo",
+      "title": "Making plans in Shibuya cafe",
+      "stage": "S1-S2",
+      "grammar": [
+        "G5-18",
+        "G5-27",
+        "G4-03",
+        "G4-04"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D217",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "- **Activities:** casual conversation with Mizuki: hobbies, weekend plans, politely declining.",
+        "- **Vocabulary:** 趣味, 週末, 映画, 忙しい, 暇, 一緒に.",
+        "- **Grammar:** G5-18, G5-27, G4-03, G4-04.",
+        "- **Chapter 2 gate:** simulated day in Tokyo with 12 branching decisions; N5 mock (original items) at 70%; unlock Chapter 3."
+      ],
+      "scenarioIds": [
+        "sc:D218"
+      ]
+    },
+    {
+      "id": "D301",
+      "chapter": "CH03",
+      "chapterTitle": "Kyoto",
+      "city": "Kyoto",
+      "title": "Shinkansen to Kyoto",
+      "stage": "S2",
+      "grammar": [
+        "G4-05"
+      ],
+      "unlock": {
+        "type": "chapter-gate",
+        "requires": "CH02-GATE"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "- Reserved and unreserved seats, ekiben, announcements. Vocab: 新幹線, 指定席, 弁当, 窓側, 通路側, 遅れ. Grammar: G4-05."
+      ],
+      "scenarioIds": [
+        "sc:D301"
+      ]
+    },
+    {
+      "id": "D302",
+      "chapter": "CH03",
+      "chapterTitle": "Kyoto",
+      "city": "Kyoto",
+      "title": "Kyoto Station and buses",
+      "stage": "S2",
+      "grammar": [
+        "G4-06",
+        "G5-24"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D301",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "- Bus lines, IC cards on buses, asking drivers. Grammar: G4-06 (なければならない, e.g. 降りる前に), G5-24."
+      ],
+      "scenarioIds": [
+        "sc:D302"
+      ]
+    },
+    {
+      "id": "D303",
+      "chapter": "CH03",
+      "chapterTitle": "Kyoto",
+      "city": "Kyoto",
+      "title": "Fushimi Inari",
+      "stage": "S2",
+      "grammar": [
+        "G4-01",
+        "G4-07",
+        "G4-08"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D302",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "- Hiking, time and distance, vows and offerings, \"have you been?\" Grammar: G4-01, G4-07, G4-08."
+      ],
+      "scenarioIds": [
+        "sc:D303"
+      ]
+    },
+    {
+      "id": "D304",
+      "chapter": "CH03",
+      "chapterTitle": "Kyoto",
+      "city": "Kyoto",
+      "title": "Kiyomizu-dera",
+      "stage": "S2",
+      "grammar": [
+        "G4-10",
+        "G4-12"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D303",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "- Describing views, seasons, intention. Grammar: G4-10, G4-12."
+      ],
+      "scenarioIds": [
+        "sc:D304"
+      ]
+    },
+    {
+      "id": "D305",
+      "chapter": "CH03",
+      "chapterTitle": "Kyoto",
+      "city": "Kyoto",
+      "title": "Arashiyama Bamboo Grove",
+      "stage": "S2",
+      "grammar": [
+        "G4-02",
+        "G4-13"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D304",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "- Descriptive language, nature vocabulary, conditionals for weather. Grammar: G4-02, G4-13."
+      ],
+      "scenarioIds": [
+        "sc:D305"
+      ]
+    },
+    {
+      "id": "D306",
+      "chapter": "CH03",
+      "chapterTitle": "Kyoto",
+      "city": "Kyoto",
+      "title": "Gion and a tea house",
+      "stage": "S2",
+      "grammar": [
+        "G4-11",
+        "G4-30",
+        "G4-28"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D305",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "- Tea ceremony etiquette, giving and receiving, polite requests. Grammar: G4-11, G4-30, G4-28."
+      ],
+      "scenarioIds": [
+        "sc:D306"
+      ]
+    },
+    {
+      "id": "D307",
+      "chapter": "CH03",
+      "chapterTitle": "Kyoto",
+      "city": "Kyoto",
+      "title": "Nishiki Market",
+      "stage": "S2",
+      "grammar": [
+        "G4-14",
+        "G4-15"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D306",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "- Tasting, describing flavours, \"looks tasty,\" \"too salty.\" Grammar: G4-14, G4-15."
+      ],
+      "scenarioIds": [
+        "sc:D307"
+      ]
+    },
+    {
+      "id": "D308",
+      "chapter": "CH03",
+      "chapterTitle": "Kyoto",
+      "city": "Kyoto",
+      "title": "Kaiseki restaurant",
+      "stage": "S2",
+      "grammar": [
+        "G4-07",
+        "G4-16",
+        "G4-17",
+        "G4-28"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D307",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "- Reservation, set course, allergies, polite keigo at table. Grammar: G4-07, G4-16, G4-17, G4-28."
+      ],
+      "scenarioIds": [
+        "sc:D308"
+      ]
+    },
+    {
+      "id": "D309",
+      "chapter": "CH03",
+      "chapterTitle": "Kyoto",
+      "city": "Kyoto",
+      "title": "Ryokan stay",
+      "stage": "S2",
+      "grammar": [
+        "G4-05",
+        "G4-09",
+        "G4-18",
+        "G4-19",
+        "G4-29"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D308",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "- Check-in, futon, bath rules, meal times, requests. Grammar: G4-05, G4-09, G4-18, G4-19, G4-29."
+      ],
+      "scenarioIds": [
+        "sc:D309"
+      ]
+    },
+    {
+      "id": "D310",
+      "chapter": "CH03",
+      "chapterTitle": "Kyoto",
+      "city": "Nara",
+      "title": "Nara day trip",
+      "stage": "S2",
+      "grammar": [
+        "G4-20",
+        "G4-21"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D309",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "- Deer feeding rules, temple history, reasons and consequences. Grammar: G4-20, G4-21.",
+        "- **Chapter 3 gate:** N4 mock sections at 70%; full dialogue with Mizuki by phone; unlock Chapter 4."
+      ],
+      "scenarioIds": [
+        "sc:D310"
+      ]
+    },
+    {
+      "id": "D401",
+      "chapter": "CH04",
+      "chapterTitle": "Osaka",
+      "city": "Osaka",
+      "title": "Dotonbori street food",
+      "stage": "S2-S3",
+      "grammar": [
+        "G4-22"
+      ],
+      "unlock": {
+        "type": "chapter-gate",
+        "requires": "CH03-GATE"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "- Queueing, ordering takoyaki, handling a wait. Grammar: G4-22. Vocabulary: たこ焼き, 並ぶ, 熱い, 爪楊枝."
+      ],
+      "scenarioIds": [
+        "sc:D401"
+      ]
+    },
+    {
+      "id": "D402",
+      "chapter": "CH04",
+      "chapterTitle": "Osaka",
+      "city": "Osaka",
+      "title": "Osaka Castle",
+      "stage": "S2-S3",
+      "grammar": [
+        "G4-23",
+        "G4-24"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D401",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "- History in simple relative clauses, opening hours, rules. Grammar: G4-23, G4-24."
+      ],
+      "scenarioIds": [
+        "sc:D402"
+      ]
+    },
+    {
+      "id": "D403",
+      "chapter": "CH04",
+      "chapterTitle": "Osaka",
+      "city": "Osaka",
+      "title": "Shinsekai and kushikatsu",
+      "stage": "S2-S3",
+      "grammar": [
+        "G4-25",
+        "G4-27"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D402",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "- Local etiquette (no double-dipping rule shown on signs), casual conversation. Grammar: G4-25, G4-27."
+      ],
+      "scenarioIds": [
+        "sc:D403"
+      ]
+    },
+    {
+      "id": "D404",
+      "chapter": "CH04",
+      "chapterTitle": "Osaka",
+      "city": "Osaka",
+      "title": "Kuromon Market",
+      "stage": "S2-S3",
+      "grammar": [
+        "G4-14",
+        "G4-15"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D403",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "- Bargaining language, comparing, recommendations. Grammar: G4-14, G4-15."
+      ],
+      "scenarioIds": [
+        "sc:D404"
+      ]
+    },
+    {
+      "id": "D405",
+      "chapter": "CH04",
+      "chapterTitle": "Osaka",
+      "city": "Osaka",
+      "title": "Universal Studios Japan",
+      "stage": "S2-S3",
+      "grammar": [
+        "G4-18",
+        "G4-21"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D404",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "- Queues, attractions, rules, lost items, regrets (てしまう). Grammar: G4-18, G4-21."
+      ],
+      "scenarioIds": [
+        "sc:D405"
+      ]
+    },
+    {
+      "id": "D406",
+      "chapter": "CH04",
+      "chapterTitle": "Osaka",
+      "city": "Osaka",
+      "title": "Shinsaibashi and Den Den Town",
+      "stage": "S2-S3",
+      "grammar": [
+        "G4-12",
+        "G4-13",
+        "G4-26"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D405",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "- Shopping with conditions, technology vocabulary. Grammar: G4-12, G4-13, G4-26."
+      ],
+      "scenarioIds": [
+        "sc:D406"
+      ]
+    },
+    {
+      "id": "D407",
+      "chapter": "CH04",
+      "chapterTitle": "Osaka",
+      "city": "Osaka",
+      "title": "Kansai-ben with locals (Obaachan Fumi)",
+      "stage": "S2-S3",
+      "grammar": [
+        "G4-03",
+        "G4-04"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D406",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "- Recognition of common Kansai forms (おおきに, ほんま, ええ, あかん, 〜やん, 〜へん) with standard equivalents; exposure not production. Grammar: G4-03, G4-04.",
+        "- **Chapter 4 gate:** N4 full mock at 75% and N3 preview items; unlock Chapter 5. (D408 removed; Hiroshima appears in Chapter 6.)"
+      ],
+      "scenarioIds": [
+        "sc:D407"
+      ]
+    },
+    {
+      "id": "D501",
+      "chapter": "CH05",
+      "chapterTitle": "Beyond the Tourist Experience",
+      "city": "Tokyo",
+      "title": "Language school (Haruka)",
+      "stage": "S3",
+      "grammar": [
+        "G3-01",
+        "G3-04",
+        "G3-13"
+      ],
+      "unlock": {
+        "type": "chapter-gate",
+        "requires": "CH04-GATE"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "Narrative: Placement chat, class rules, homework",
+        "Key tasks: Self-introduction, schedule, asking about homework",
+        "Grammar: G3-01, G3-04, G3-13"
+      ],
+      "scenarioIds": [
+        "sc:D501"
+      ]
+    },
+    {
+      "id": "D502",
+      "chapter": "CH05",
+      "chapterTitle": "Beyond the Tourist Experience",
+      "city": "Tokyo",
+      "title": "Real estate agency",
+      "stage": "S3",
+      "grammar": [
+        "G3-02",
+        "G3-03",
+        "G4-09"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D501",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "Narrative: Renting a room",
+        "Key tasks: Requirements, budget, contract terms, deposit (敷金, 礼金)",
+        "Grammar: G3-02, G3-03, G4-09"
+      ],
+      "scenarioIds": [
+        "sc:D502"
+      ]
+    },
+    {
+      "id": "D503",
+      "chapter": "CH05",
+      "chapterTitle": "Beyond the Tourist Experience",
+      "city": "Tokyo",
+      "title": "Ward office",
+      "stage": "S3",
+      "grammar": [
+        "G3-01",
+        "G3-06",
+        "G3-08",
+        "G3-23"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D502",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "Narrative: Resident registration (住民登録), health insurance",
+        "Key tasks: Forms, queue ticket, documents needed",
+        "Grammar: G3-01, G3-06, G3-08, G3-23"
+      ],
+      "scenarioIds": [
+        "sc:D503"
+      ]
+    },
+    {
+      "id": "D504",
+      "chapter": "CH05",
+      "chapterTitle": "Beyond the Tourist Experience",
+      "city": "Tokyo",
+      "title": "Clinic",
+      "stage": "S3",
+      "grammar": [
+        "G3-11",
+        "G3-12",
+        "G4-17",
+        "G4-23"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D503",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "Narrative: Fever, describing symptoms",
+        "Key tasks: Reception, symptoms, instructions, prescription",
+        "Grammar: G3-11, G3-12, G4-17, G4-23"
+      ],
+      "scenarioIds": [
+        "sc:D504"
+      ]
+    },
+    {
+      "id": "D505",
+      "chapter": "CH05",
+      "chapterTitle": "Beyond the Tourist Experience",
+      "city": "Tokyo",
+      "title": "Pharmacy",
+      "stage": "S3",
+      "grammar": [
+        "G3-11",
+        "G3-12"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D504",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "Narrative: Dosing instructions",
+        "Key tasks: Reading labels, asking about side effects",
+        "Grammar: G3-11, G3-12"
+      ],
+      "scenarioIds": [
+        "sc:D505"
+      ]
+    },
+    {
+      "id": "D506",
+      "chapter": "CH05",
+      "chapterTitle": "Beyond the Tourist Experience",
+      "city": "Tokyo",
+      "title": "Bank and post office",
+      "stage": "S3",
+      "grammar": [
+        "G3-25"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D505",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "Narrative: Opening an account, sending a parcel",
+        "Key tasks: Forms, ID, fees, delivery options",
+        "Grammar: G3-25"
+      ],
+      "scenarioIds": [
+        "sc:D506"
+      ]
+    },
+    {
+      "id": "D507",
+      "chapter": "CH05",
+      "chapterTitle": "Beyond the Tourist Experience",
+      "city": "Tokyo",
+      "title": "Phone calls and reservations",
+      "stage": "S3",
+      "grammar": [
+        "G3-14",
+        "G3-22",
+        "G3-26",
+        "G3-30"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D506",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "Narrative: Booking an appointment by phone",
+        "Key tasks: Business-light keigo, repeating info",
+        "Grammar: G3-14, G3-22, G3-26, G3-30"
+      ],
+      "scenarioIds": [
+        "sc:D507"
+      ]
+    },
+    {
+      "id": "D508",
+      "chapter": "CH05",
+      "chapterTitle": "Beyond the Tourist Experience",
+      "city": "Tokyo",
+      "title": "Emergency and earthquake",
+      "stage": "S3",
+      "grammar": [
+        "G3-12",
+        "G4-22",
+        "G4-26"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D507",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "Narrative: Earthquake drill, calling 119/110",
+        "Key tasks: Short clear statements, evacuation signs",
+        "Grammar: G3-12, G4-22, G4-26"
+      ],
+      "scenarioIds": [
+        "sc:D508"
+      ]
+    },
+    {
+      "id": "D509",
+      "chapter": "CH05",
+      "chapterTitle": "Beyond the Tourist Experience",
+      "city": "Tokyo",
+      "title": "Making friends",
+      "stage": "S3",
+      "grammar": [
+        "G3-15",
+        "G3-16",
+        "G3-17",
+        "G3-18",
+        "G3-24",
+        "G3-27",
+        "G3-28",
+        "G3-29",
+        "G3-30"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D508",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "Narrative: Hobby circle and home visit",
+        "Key tasks: Opinions, feelings, small talk, invitations",
+        "Grammar: G3-15 to G3-18, G3-24, G3-27 to G3-30"
+      ],
+      "scenarioIds": [
+        "sc:D509"
+      ]
+    },
+    {
+      "id": "D510",
+      "chapter": "CH05",
+      "chapterTitle": "Beyond the Tourist Experience",
+      "city": "Tokyo",
+      "title": "News Desk",
+      "stage": "S3",
+      "grammar": [
+        "G3-06",
+        "G3-07",
+        "G3-10",
+        "G3-19",
+        "G3-20",
+        "G3-31",
+        "G3-32"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D509",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "Narrative: News broadcast in simplified original text",
+        "Key tasks: Gist, numbers, cause and effect",
+        "Grammar: G3-06, G3-07, G3-10, G3-19, G3-20, G3-31, G3-32"
+      ],
+      "scenarioIds": [
+        "sc:D510"
+      ]
+    },
+    {
+      "id": "D511",
+      "chapter": "CH05",
+      "chapterTitle": "Beyond the Tourist Experience",
+      "city": "Tokyo",
+      "title": "Library and bookshop (Reading Room)",
+      "stage": "S3",
+      "grammar": [
+        "G3-05",
+        "G3-21",
+        "G3-33",
+        "G3-34"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D510",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "Narrative: Graded reading",
+        "Key tasks: Articles, essays, notices",
+        "Grammar: G3-05, G3-21, G3-33, G3-34"
+      ],
+      "scenarioIds": [
+        "sc:D511"
+      ]
+    },
+    {
+      "id": "D512",
+      "chapter": "CH05",
+      "chapterTitle": "Beyond the Tourist Experience",
+      "city": "Hakone",
+      "title": "Hakone onsen trip",
+      "stage": "S3",
+      "grammar": [
+        "G3-05",
+        "G3-09",
+        "G3-17"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D511",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "Narrative: Weekend away",
+        "Key tasks: Bathing rules, travel plans",
+        "Grammar: G3-05, G3-09, G3-17"
+      ],
+      "scenarioIds": [
+        "sc:D512"
+      ]
+    },
+    {
+      "id": "D513",
+      "chapter": "CH05",
+      "chapterTitle": "Beyond the Tourist Experience",
+      "city": "Sapporo",
+      "title": "Sapporo in winter",
+      "stage": "S3",
+      "grammar": [
+        "G3-09",
+        "G3-17"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D512",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "Narrative: Weather, snow festival",
+        "Key tasks: Descriptions and preferences",
+        "Grammar: G3-09, G3-17"
+      ],
+      "scenarioIds": [
+        "sc:D513"
+      ]
+    },
+    {
+      "id": "D601",
+      "chapter": "CH06",
+      "chapterTitle": "Living in Japan (added by design decision)",
+      "city": "Tokyo",
+      "title": "Neighbourhood meeting",
+      "stage": "S3-S4",
+      "grammar": [
+        "G2-01",
+        "G2-02"
+      ],
+      "unlock": {
+        "type": "chapter-gate",
+        "requires": "CH05-GATE"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "Narrative: Discussing garbage rules and noise",
+        "Key tasks: Opinions, agreement, polite disagreement",
+        "Grammar: G2-01, G2-02"
+      ],
+      "scenarioIds": [
+        "sc:D601"
+      ]
+    },
+    {
+      "id": "D602",
+      "chapter": "CH06",
+      "chapterTitle": "Living in Japan (added by design decision)",
+      "city": "Tokyo",
+      "title": "Job onboarding",
+      "stage": "S3-S4",
+      "grammar": [
+        "G2-03",
+        "G2-04"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D601",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "Narrative: First day, rules, introductions",
+        "Key tasks: Formal introductions, instructions",
+        "Grammar: G2-03, G2-04"
+      ],
+      "scenarioIds": [
+        "sc:D602"
+      ]
+    },
+    {
+      "id": "D603",
+      "chapter": "CH06",
+      "chapterTitle": "Living in Japan (added by design decision)",
+      "city": "Tokyo",
+      "title": "Weekly team meeting (Office lane)",
+      "stage": "S3-S4",
+      "grammar": [
+        "G2-05",
+        "G2-06",
+        "G2-07"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D602",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "Narrative: Status and questions",
+        "Key tasks: Reporting, asking, hedging",
+        "Grammar: G2-05 to G2-07"
+      ],
+      "scenarioIds": [
+        "sc:D603"
+      ]
+    },
+    {
+      "id": "D604",
+      "chapter": "CH06",
+      "chapterTitle": "Living in Japan (added by design decision)",
+      "city": "Tokyo",
+      "title": "Customer service",
+      "stage": "S3-S4",
+      "grammar": [
+        "G2-08",
+        "G2-09"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D603",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "Narrative: A complaint or return",
+        "Key tasks: Explain a problem, request action",
+        "Grammar: G2-08, G2-09"
+      ],
+      "scenarioIds": [
+        "sc:D604"
+      ]
+    },
+    {
+      "id": "D605",
+      "chapter": "CH06",
+      "chapterTitle": "Living in Japan (added by design decision)",
+      "city": "Tokyo",
+      "title": "Mobile phone contract",
+      "stage": "S3-S4",
+      "grammar": [
+        "G2-10",
+        "G2-11"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D604",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "Narrative: Plans and fine print",
+        "Key tasks: Reading terms",
+        "Grammar: G2-10, G2-11"
+      ],
+      "scenarioIds": [
+        "sc:D605"
+      ]
+    },
+    {
+      "id": "D606",
+      "chapter": "CH06",
+      "chapterTitle": "Living in Japan (added by design decision)",
+      "city": "Tokyo",
+      "title": "Local festival committee",
+      "stage": "S3-S4",
+      "grammar": [
+        "G2-12",
+        "G2-13"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D605",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "Narrative: Planning and roles",
+        "Key tasks: Delegating, scheduling",
+        "Grammar: G2-12, G2-13"
+      ],
+      "scenarioIds": [
+        "sc:D606"
+      ]
+    },
+    {
+      "id": "D607",
+      "chapter": "CH06",
+      "chapterTitle": "Living in Japan (added by design decision)",
+      "city": "Tokyo",
+      "title": "Theatre and museum",
+      "stage": "S3-S4",
+      "grammar": [
+        "G2-14",
+        "G2-15"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D606",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "Narrative: Reviews and critique",
+        "Key tasks: Describing and evaluating",
+        "Grammar: G2-14, G2-15"
+      ],
+      "scenarioIds": [
+        "sc:D607"
+      ]
+    },
+    {
+      "id": "D608",
+      "chapter": "CH06",
+      "chapterTitle": "Living in Japan (added by design decision)",
+      "city": "Hiroshima",
+      "title": "Business trip: Hiroshima",
+      "stage": "S3-S4",
+      "grammar": [
+        "G2-16",
+        "G2-17",
+        "G2-18"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D607",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "Narrative: Shinkansen, hotel, client dinner",
+        "Key tasks: Travel keigo, Miyajima outing",
+        "Grammar: G2-16 to G2-18"
+      ],
+      "scenarioIds": [
+        "sc:D608"
+      ]
+    },
+    {
+      "id": "D609",
+      "chapter": "CH06",
+      "chapterTitle": "Living in Japan (added by design decision)",
+      "city": "Tokyo",
+      "title": "Tax and pension",
+      "stage": "S3-S4",
+      "grammar": [
+        "G2-19",
+        "G2-20",
+        "G2-21"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D608",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "Narrative: Letters and forms",
+        "Key tasks: Reading official letters",
+        "Grammar: G2-19 to G2-21"
+      ],
+      "scenarioIds": [
+        "sc:D609"
+      ]
+    },
+    {
+      "id": "D610",
+      "chapter": "CH06",
+      "chapterTitle": "Living in Japan (added by design decision)",
+      "city": "Tokyo",
+      "title": "Editorial study group",
+      "stage": "S3-S4",
+      "grammar": [
+        "G2-22",
+        "G2-25",
+        "G2-26",
+        "G2-27",
+        "G2-28",
+        "G2-29",
+        "G2-30",
+        "G2-31",
+        "G2-32",
+        "G2-33",
+        "G2-34",
+        "G2-35",
+        "G2-36",
+        "G2-37",
+        "G2-38",
+        "G2-39",
+        "G2-40"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D609",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "Narrative: Newspaper-style reading and debate",
+        "Key tasks: Argument structure",
+        "Grammar: G2-22, G2-25 to G2-40"
+      ],
+      "scenarioIds": [
+        "sc:D610"
+      ]
+    },
+    {
+      "id": "D611",
+      "chapter": "CH06",
+      "chapterTitle": "Living in Japan (added by design decision)",
+      "city": "Tokyo",
+      "title": "Business dinner",
+      "stage": "S3-S4",
+      "grammar": [
+        "G2-23",
+        "G2-24",
+        "G2-27"
+      ],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D610",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "Narrative: Etiquette, keigo, small talk",
+        "Key tasks: Toasts, refusals, hierarchy",
+        "Grammar: G2-23, G2-24, G2-27"
+      ],
+      "scenarioIds": [
+        "sc:D611"
+      ]
+    },
+    {
+      "id": "D612",
+      "chapter": "CH06",
+      "chapterTitle": "Living in Japan (added by design decision)",
+      "city": "Tokyo",
+      "title": "Capstone: a week in Japan",
+      "stage": "S3-S4",
+      "grammar": [],
+      "unlock": {
+        "type": "mastery",
+        "requires": "D611",
+        "rule": "M-DEFAULT"
+      },
+      "mastery": {
+        "rule": "M-DEFAULT",
+        "minLearnedPct": 80,
+        "minSuccessfulReviews": 2,
+        "maxCriticalErrors": 2,
+        "listeningTask": true,
+        "readingTask": true
+      },
+      "blueprint": [
+        "Narrative: Integrated week mixing all skills",
+        "Key tasks: 12 scenarios, no hints, mixed review",
+        "Grammar: all stages"
+      ],
+      "scenarioIds": [
+        "sc:D612"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "sc:D101",
+      "destination": "D101",
+      "title": "Arrival hall and signs",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G5-01",
+        "G5-04",
+        "G5-07",
+        "G5-26"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D102",
+      "destination": "D102",
+      "title": "Immigration",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "example-complete",
+      "grammar": [
+        "G5-01",
+        "G5-02",
+        "G5-05",
+        "G5-13"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only.",
+      "objectives": [
+        "Answer routine immigration questions",
+        "Say a number of days",
+        "Name your lodging"
+      ],
+      "dialogue": [
+        {
+          "speaker": "officer",
+          "ja": "パスポートを見せてください。",
+          "reading": "パスポートをみせてください。",
+          "register": "polite"
+        },
+        {
+          "speaker": "player",
+          "ja": "はい、どうぞ。",
+          "reading": "はい、どうぞ。",
+          "register": "polite"
+        },
+        {
+          "speaker": "officer",
+          "ja": "日本へ来た目的は何ですか。",
+          "reading": "にほんへきたもくてきはなんですか。",
+          "register": "polite"
+        },
+        {
+          "speaker": "player",
+          "ja": "観光です。",
+          "reading": "かんこうです。",
+          "register": "polite"
+        },
+        {
+          "speaker": "officer",
+          "ja": "何日間いますか。",
+          "reading": "なんにちかんいますか。",
+          "register": "polite"
+        },
+        {
+          "speaker": "player",
+          "ja": "十四日間です。",
+          "reading": "じゅうよっかかんです。",
+          "register": "polite"
+        },
+        {
+          "speaker": "officer",
+          "ja": "どこに泊まりますか。",
+          "reading": "どこにとまりますか。",
+          "register": "polite"
+        },
+        {
+          "speaker": "player",
+          "ja": "東京のホテルです。",
+          "reading": "とうきょうのホテルです。",
+          "register": "polite"
+        }
+      ],
+      "branching": [
+        {
+          "at": 2,
+          "wrongChoice": "いいえ、いりません。",
+          "consequence": "officer-clarifies-slowly"
+        }
+      ]
+    },
+    {
+      "id": "sc:D103",
+      "destination": "D103",
+      "title": "Baggage claim and customs",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G5-07",
+        "G5-08",
+        "G5-30"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D104",
+      "destination": "D104",
+      "title": "SIM card and currency exchange",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G5-03",
+        "G5-06",
+        "G5-13",
+        "G5-14",
+        "G4-07"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D105",
+      "destination": "D105",
+      "title": "Train ticket and Narita Express",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G5-11",
+        "G5-12",
+        "G5-24"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D106",
+      "destination": "D106",
+      "title": "The train ride to Tokyo",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G5-15",
+        "G5-19"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D201",
+      "destination": "D201",
+      "title": "Hotel check-in (Shinjuku)",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "example-complete",
+      "grammar": [
+        "G5-02",
+        "G5-11",
+        "G5-24",
+        "G5-30",
+        "G4-28"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only.",
+      "objectives": [
+        "Give your name for a reservation",
+        "Understand breakfast times",
+        "Handle a missing booking"
+      ],
+      "dialogue": [
+        {
+          "speaker": "reception",
+          "ja": "ご予約のお名前をお願いします。",
+          "reading": "ごよやくのおなまえをおねがいします。",
+          "register": "honorific"
+        },
+        {
+          "speaker": "player",
+          "ja": "アルジュンです。",
+          "reading": "アルジュンです。",
+          "register": "polite"
+        },
+        {
+          "speaker": "reception",
+          "ja": "はい、お待ちしておりました。朝食は七時から十時までです。",
+          "reading": "はい、おまちしておりました。ちょうしょくはしちじからじゅうじまでです。",
+          "register": "humble"
+        }
+      ]
+    },
+    {
+      "id": "sc:D202",
+      "destination": "D202",
+      "title": "Convenience store (7-Eleven, FamilyMart, Lawson)",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "example-complete",
+      "grammar": [
+        "G5-03",
+        "G5-09",
+        "G5-10",
+        "G5-14",
+        "G5-27",
+        "G5-28",
+        "G5-29"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only.",
+      "objectives": [
+        "Answer the cashier about a bag, heating, and payment",
+        "Understand prices and quantities"
+      ],
+      "dialogue": [
+        {
+          "speaker": "clerk",
+          "ja": "いらっしゃいませ。袋はいりますか。",
+          "reading": "いらっしゃいませ。ふくろはいりますか。",
+          "register": "polite"
+        },
+        {
+          "speaker": "player",
+          "ja": "はい、お願いします。",
+          "reading": "はい、おねがいします。",
+          "register": "polite"
+        },
+        {
+          "speaker": "clerk",
+          "ja": "お弁当は温めますか。",
+          "reading": "おべんとうはあたためますか。",
+          "register": "polite"
+        },
+        {
+          "speaker": "player",
+          "ja": "はい、お願いします。",
+          "reading": "はい、おねがいします。",
+          "register": "polite"
+        },
+        {
+          "speaker": "clerk",
+          "ja": "お支払いはどうしますか。",
+          "reading": "おしはらいはどうしますか。",
+          "register": "polite"
+        },
+        {
+          "speaker": "player",
+          "ja": "現金でお願いします。",
+          "reading": "げんきんでおねがいします。",
+          "register": "polite"
+        }
+      ],
+      "consequences": [
+        "bag-added",
+        "bento-heated",
+        "paid-cash"
+      ]
+    },
+    {
+      "id": "sc:D203",
+      "destination": "D203",
+      "title": "Shinjuku Station",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G5-07",
+        "G5-08",
+        "G5-16",
+        "G5-19",
+        "G5-17"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D204",
+      "destination": "D204",
+      "title": "Shibuya and Hachiko",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G5-04",
+        "G5-07",
+        "G5-08",
+        "G5-18"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D205",
+      "destination": "D205",
+      "title": "Ramen shop and ticket machine",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G5-09",
+        "G5-17",
+        "G5-23"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D206",
+      "destination": "D206",
+      "title": "Harajuku and Takeshita Street",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G5-18",
+        "G5-21",
+        "G5-22"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D207",
+      "destination": "D207",
+      "title": "Akihabara arcade",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G5-16",
+        "G5-19",
+        "G5-20",
+        "G4-15"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D208",
+      "destination": "D208",
+      "title": "Akihabara electronics store",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G5-03",
+        "G5-22",
+        "G4-14"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D209",
+      "destination": "D209",
+      "title": "Asakusa and Senso-ji",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G5-20",
+        "G5-25"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D210",
+      "destination": "D210",
+      "title": "Tsukiji Outer Market",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G5-14",
+        "G5-22"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D211",
+      "destination": "D211",
+      "title": "Ginza",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G5-22",
+        "G4-28"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D212",
+      "destination": "D212",
+      "title": "Ueno Park and museum",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G5-20",
+        "G5-21",
+        "G4-01"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D213",
+      "destination": "D213",
+      "title": "Tokyo Skytree",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G5-25",
+        "G4-02"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D214",
+      "destination": "D214",
+      "title": "Tokyo Tower",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G4-02",
+        "G4-22"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D215",
+      "destination": "D215",
+      "title": "Odaiba",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G5-24",
+        "G4-05"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D216",
+      "destination": "D216",
+      "title": "Yamanote Line loop",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G5-24",
+        "G4-13"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D217",
+      "destination": "D217",
+      "title": "Izakaya evening",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G5-17",
+        "G5-23",
+        "G4-03"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D218",
+      "destination": "D218",
+      "title": "Making plans in Shibuya cafe",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G5-18",
+        "G5-27",
+        "G4-03",
+        "G4-04"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D301",
+      "destination": "D301",
+      "title": "Shinkansen to Kyoto",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G4-05"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D302",
+      "destination": "D302",
+      "title": "Kyoto Station and buses",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G4-06",
+        "G5-24"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D303",
+      "destination": "D303",
+      "title": "Fushimi Inari",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G4-01",
+        "G4-07",
+        "G4-08"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D304",
+      "destination": "D304",
+      "title": "Kiyomizu-dera",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G4-10",
+        "G4-12"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D305",
+      "destination": "D305",
+      "title": "Arashiyama Bamboo Grove",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G4-02",
+        "G4-13"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D306",
+      "destination": "D306",
+      "title": "Gion and a tea house",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G4-11",
+        "G4-30",
+        "G4-28"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D307",
+      "destination": "D307",
+      "title": "Nishiki Market",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G4-14",
+        "G4-15"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D308",
+      "destination": "D308",
+      "title": "Kaiseki restaurant",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G4-07",
+        "G4-16",
+        "G4-17",
+        "G4-28"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D309",
+      "destination": "D309",
+      "title": "Ryokan stay",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G4-05",
+        "G4-09",
+        "G4-18",
+        "G4-19",
+        "G4-29"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D310",
+      "destination": "D310",
+      "title": "Nara day trip",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G4-20",
+        "G4-21"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D401",
+      "destination": "D401",
+      "title": "Dotonbori street food",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G4-22"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D402",
+      "destination": "D402",
+      "title": "Osaka Castle",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G4-23",
+        "G4-24"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D403",
+      "destination": "D403",
+      "title": "Shinsekai and kushikatsu",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G4-25",
+        "G4-27"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D404",
+      "destination": "D404",
+      "title": "Kuromon Market",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G4-14",
+        "G4-15"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D405",
+      "destination": "D405",
+      "title": "Universal Studios Japan",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G4-18",
+        "G4-21"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D406",
+      "destination": "D406",
+      "title": "Shinsaibashi and Den Den Town",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G4-12",
+        "G4-13",
+        "G4-26"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D407",
+      "destination": "D407",
+      "title": "Kansai-ben with locals (Obaachan Fumi)",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G4-03",
+        "G4-04"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D501",
+      "destination": "D501",
+      "title": "Language school (Haruka)",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G3-01",
+        "G3-04",
+        "G3-13"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D502",
+      "destination": "D502",
+      "title": "Real estate agency",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G3-02",
+        "G3-03",
+        "G4-09"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D503",
+      "destination": "D503",
+      "title": "Ward office",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G3-01",
+        "G3-06",
+        "G3-08",
+        "G3-23"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D504",
+      "destination": "D504",
+      "title": "Clinic",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G3-11",
+        "G3-12",
+        "G4-17",
+        "G4-23"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D505",
+      "destination": "D505",
+      "title": "Pharmacy",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G3-11",
+        "G3-12"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D506",
+      "destination": "D506",
+      "title": "Bank and post office",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G3-25"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D507",
+      "destination": "D507",
+      "title": "Phone calls and reservations",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G3-14",
+        "G3-22",
+        "G3-26",
+        "G3-30"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D508",
+      "destination": "D508",
+      "title": "Emergency and earthquake",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G3-12",
+        "G4-22",
+        "G4-26"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D509",
+      "destination": "D509",
+      "title": "Making friends",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G3-15",
+        "G3-16",
+        "G3-17",
+        "G3-18",
+        "G3-24",
+        "G3-27",
+        "G3-28",
+        "G3-29",
+        "G3-30"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D510",
+      "destination": "D510",
+      "title": "News Desk",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G3-06",
+        "G3-07",
+        "G3-10",
+        "G3-19",
+        "G3-20",
+        "G3-31",
+        "G3-32"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D511",
+      "destination": "D511",
+      "title": "Library and bookshop (Reading Room)",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G3-05",
+        "G3-21",
+        "G3-33",
+        "G3-34"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D512",
+      "destination": "D512",
+      "title": "Hakone onsen trip",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G3-05",
+        "G3-09",
+        "G3-17"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D513",
+      "destination": "D513",
+      "title": "Sapporo in winter",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G3-09",
+        "G3-17"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D601",
+      "destination": "D601",
+      "title": "Neighbourhood meeting",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G2-01",
+        "G2-02"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D602",
+      "destination": "D602",
+      "title": "Job onboarding",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G2-03",
+        "G2-04"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D603",
+      "destination": "D603",
+      "title": "Weekly team meeting (Office lane)",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G2-05",
+        "G2-06",
+        "G2-07"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D604",
+      "destination": "D604",
+      "title": "Customer service",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G2-08",
+        "G2-09"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D605",
+      "destination": "D605",
+      "title": "Mobile phone contract",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G2-10",
+        "G2-11"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D606",
+      "destination": "D606",
+      "title": "Local festival committee",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G2-12",
+        "G2-13"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D607",
+      "destination": "D607",
+      "title": "Theatre and museum",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G2-14",
+        "G2-15"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D608",
+      "destination": "D608",
+      "title": "Business trip: Hiroshima",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G2-16",
+        "G2-17",
+        "G2-18"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D609",
+      "destination": "D609",
+      "title": "Tax and pension",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G2-19",
+        "G2-20",
+        "G2-21"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D610",
+      "destination": "D610",
+      "title": "Editorial study group",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G2-22",
+        "G2-25",
+        "G2-26",
+        "G2-27",
+        "G2-28",
+        "G2-29",
+        "G2-30",
+        "G2-31",
+        "G2-32",
+        "G2-33",
+        "G2-34",
+        "G2-35",
+        "G2-36",
+        "G2-37",
+        "G2-38",
+        "G2-39",
+        "G2-40"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D611",
+      "destination": "D611",
+      "title": "Business dinner",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [
+        "G2-23",
+        "G2-24",
+        "G2-27"
+      ],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    },
+    {
+      "id": "sc:D612",
+      "destination": "D612",
+      "title": "Capstone: a week in Japan",
+      "stages": [
+        "explore",
+        "observe",
+        "listen",
+        "understand",
+        "interact",
+        "practise",
+        "retain",
+        "progress"
+      ],
+      "contentStatus": "outline",
+      "grammar": [],
+      "notes": "Authored in the content pipeline from the destination blueprint; this record fixes IDs and links only."
+    }
+  ]
+}

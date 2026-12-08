@@ -1,0 +1,425 @@
+{
+  "_meta": {
+    "projectId": "nihon-journey",
+    "specVersion": "1.0.0",
+    "part": 1,
+    "totalParts": 5,
+    "partName": "project-research-methodology",
+    "mergeInstructions": "Run handoff/tools/merge.py. It loads part-01 to part-05, checks that every part has the same projectId and specVersion, merges top-level keys (keys must not collide), and writes handoff/handoff.json with a top-level 'parts' manifest."
+  },
+  "project": {
+    "id": "nihon-journey",
+    "name": "Nihon Journey",
+    "specVersion": "1.0.0",
+    "specDate": "2026-12-08",
+    "summary": "Immersive, offline-first PWA that teaches Japanese (JLPT N5 to N2 plus professional track) through a virtual journey across Japan.",
+    "scope": {
+      "users": "single learner, personal use",
+      "hosting": "GitHub Pages, public repository",
+      "backend": "none",
+      "paidServices": "none",
+      "repoContent": "code and licensed or original content, all in the repo"
+    },
+    "deliverables": [
+      "docs/A-research-report.md",
+      "docs/B-prd.md",
+      "docs/C-curriculum.md",
+      "docs/D-journey-blueprint.md",
+      "docs/E-ux-ui-spec.md",
+      "docs/F-technical-architecture.md",
+      "handoff/handoff.json",
+      "docs/H-claude-code-prompt.md"
+    ],
+    "labels": {
+      "V": "verified from retrieved source",
+      "R": "research-based recommendation",
+      "D": "design decision",
+      "U": "unverified or incomplete"
+    }
+  },
+  "research": {
+    "palteca": {
+      "verifiedFacts": [
+        "Palteca is a Spanish-only subscription app; its method page offers the method only for Spanish.",
+        "Published principles: comprehensible input, affective filter, spaced repetition on the forgetting curve, item limits per session, ordering of related items, images for memory, minimal-pair listening, grammar as accelerator.",
+        "The method page does not describe lesson structure, progression, or assessment."
+      ],
+      "unverified": [
+        "'Scientifically proven' has no cited study of Palteca itself",
+        "In-text citation numbers do not match the reference list",
+        "Von Restorff and elaborative encoding claims are uncited",
+        "The method page was read through a summarising fetch; re-read the original"
+      ],
+      "consequence": "No Palteca method exists for Japanese; published principles are adapted and the rest is designed from scratch."
+    },
+    "jlpt": {
+      "verified": [
+        "Five levels N1 to N5; N4/N5 basic Japanese learnt mainly in class; N1/N2 broad everyday scenes; N3 bridging level.",
+        "2026 sittings were 5 July and 6 December.",
+        "N3, N4, N5 have a separate vocabulary section; N1 and N2 combine vocabulary, grammar and reading."
+      ],
+      "unavailable": [
+        "Official summary of linguistic competence per level (site in maintenance on 2026-12-08)"
+      ],
+      "listsPolicy": "No official vocabulary, kanji or grammar lists since 2010; lists are reconstructed and treated as ranges."
+    },
+    "feasibility": {
+      "asOf": "2026-12-08",
+      "assumptions": [
+        "No prior Japanese",
+        "60 to 90 minutes every day",
+        "Next sittings assumed first Sunday of July and December 2027 (unconfirmed)"
+      ],
+      "hoursAvailable": {
+        "toJuly2027": {
+          "days": 208,
+          "at60min": 208,
+          "at90min": 312
+        },
+        "toDecember2027": {
+          "days": 362,
+          "at60min": 362,
+          "at90min": 543
+        }
+      },
+      "thirdPartyHoursNeeded": {
+        "N5": "150-300",
+        "N4": "575-1000",
+        "N3": "950-1700",
+        "N2": "1600-2800"
+      },
+      "verdicts": {
+        "N5": "achievable by July 2027",
+        "N4": "borderline for December 2027, low end only",
+        "N3": "not feasible by July 2027",
+        "N2": "not feasible by December 2027"
+      },
+      "fsiReference": "FSI category IV: about 88 weeks / 2200 class hours for professional working proficiency; not the same target as JLPT.",
+      "decision": "Keep the learner's dates as targets, show the shortfall and a projected date, do not compress the curriculum."
+    },
+    "citations": [
+      {
+        "id": "CIT-01",
+        "title": "The Palteca Method",
+        "url": "https://palteca.com/method"
+      },
+      {
+        "id": "CIT-02",
+        "title": "Meet Palteca",
+        "url": "https://palteca.com/?p=7487"
+      },
+      {
+        "id": "CIT-03",
+        "title": "Palteca App Store listing",
+        "url": "https://apps.apple.com/us/app/6494988466"
+      },
+      {
+        "id": "CIT-04",
+        "title": "JLPT: Select a suitable level",
+        "url": "https://www.jlpt.jp/e/about/points.html"
+      },
+      {
+        "id": "CIT-05",
+        "title": "JLPT FAQ (2026 dates, sections)",
+        "url": "https://jlpt.jp/e/faq/"
+      },
+      {
+        "id": "CIT-06",
+        "title": "JLPT test sections",
+        "url": "https://jlpt.jp/e/guideline/testsections.html"
+      },
+      {
+        "id": "CIT-07",
+        "title": "JLPT CEFR reference",
+        "url": "https://jlpt.jp/e/about/cefr_reference.html"
+      },
+      {
+        "id": "CIT-08",
+        "title": "FSI language categories (archived)",
+        "url": "https://webarchive.library.unt.edu/web/20210105072258/https://www.state.gov/foreign-language-training"
+      },
+      {
+        "id": "CIT-09",
+        "title": "Web storage for the web (web.dev)",
+        "url": "https://web.dev/articles/storage-for-the-web"
+      },
+      {
+        "id": "CIT-10",
+        "title": "MDN storage quotas and eviction",
+        "url": "https://developer.mozilla.org/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria"
+      },
+      {
+        "id": "CIT-11",
+        "title": "Can I use: Speech Recognition API",
+        "url": "https://caniuse.com/speech-recognition"
+      },
+      {
+        "id": "CIT-12",
+        "title": "WebKit bug 250665 ja-JP voices",
+        "url": "https://bugs.webkit.org/show_bug.cgi?id=250665"
+      },
+      {
+        "id": "CIT-13",
+        "title": "GitHub Pages limits",
+        "url": "https://docs.github.com/de/enterprise-cloud@latest/pages/getting-started-with-github-pages/github-pages-limits"
+      },
+      {
+        "id": "CIT-14",
+        "title": "EDRDG licence statement",
+        "url": "https://www.edrdg.org/edrdg/license.html"
+      },
+      {
+        "id": "CIT-15",
+        "title": "Tatoeba downloads and licence",
+        "url": "https://tatoeba.org/oc/downloads"
+      },
+      {
+        "id": "CIT-16",
+        "title": "KanjiVG",
+        "url": "https://kanjivg.tagaini.net/"
+      },
+      {
+        "id": "CIT-17",
+        "title": "Marugoto terms of use",
+        "url": "https://marugoto.jpf.go.jp/en/sitepolicy/"
+      },
+      {
+        "id": "CIT-18",
+        "title": "Third-party JLPT hour estimates",
+        "url": "https://www.japanesepod101.com/blog/?p=6999"
+      },
+      {
+        "id": "CIT-19",
+        "title": "vite-plugin-pwa docs index",
+        "url": "https://docsearch.algolia.com/mcp/docs/repo/vite-pwa/vite-plugin-pwa"
+      },
+      {
+        "id": "CIT-20",
+        "title": "Deploy React Vite PWA to GitHub Pages",
+        "url": "https://dev.to/iamfranco/deploy-react-vite-pwa-to-github-pages-35i"
+      }
+    ],
+    "incomplete": [
+      "Official JLPT level summary",
+      "2027 JLPT dates and regional availability",
+      "Full licence texts for JMdict, KANJIDIC2, KanjiVG",
+      "Background audio behaviour on iOS and Android",
+      "SpeechRecognition in an installed iOS PWA on current iOS",
+      "Original Palteca method page read directly"
+    ]
+  },
+  "methodology": {
+    "name": "Palteca-principled Japanese immersion",
+    "adaptationMatrix": [
+      {
+        "principle": "Comprehensible input",
+        "adaptation": "i+1 scenes with image, audio, furigana; English hidden by default",
+        "feature": "Scene viewer with tap-to-reveal",
+        "outcome": "Reading and listening without translating each word"
+      },
+      {
+        "principle": "Low affective filter",
+        "adaptation": "No timers on first exposure, listen-only mode, consequences instead of failure screens",
+        "feature": "Gentle feedback",
+        "outcome": "Sustained 60 to 90 minute sessions"
+      },
+      {
+        "principle": "Spaced repetition",
+        "adaptation": "FSRS-style scheduler per item and per skill",
+        "feature": "Review Centre",
+        "outcome": "Retention across kana, vocabulary, kanji, grammar"
+      },
+      {
+        "principle": "Item limits per session",
+        "adaptation": "12 new words, 1 grammar point, 3 kanji by default",
+        "feature": "Session planner",
+        "outcome": "Avoids overload"
+      },
+      {
+        "principle": "Order of related items",
+        "adaptation": "Separate confusables at introduction, contrast later",
+        "feature": "Confusable queue",
+        "outcome": "Less interference"
+      },
+      {
+        "principle": "Images for meaning",
+        "adaptation": "Image-first cards for concrete items",
+        "feature": "Vocabulary cards",
+        "outcome": "Meaning without English first"
+      },
+      {
+        "principle": "Minimal-pair listening",
+        "adaptation": "Vowel length, geminates, voicing, ん, pitch pairs",
+        "feature": "Listening Lab",
+        "outcome": "Better mora and phoneme discrimination"
+      },
+      {
+        "principle": "Grammar as accelerator",
+        "adaptation": "Notes after exposure, linked to examples",
+        "feature": "Contextual grammar cards",
+        "outcome": "Explicit knowledge supporting acquisition"
+      },
+      {
+        "principle": "Enjoyable and useful from day one",
+        "adaptation": "Real tasks from first scene",
+        "feature": "Journey scenes with consequences",
+        "outcome": "Motivation and transfer"
+      }
+    ],
+    "japaneseExtras": [
+      "kana trainer with mora timing",
+      "reading-first kanji path",
+      "pitch accent awareness",
+      "particle and conjugation drills",
+      "register labels on every sentence"
+    ],
+    "limitations": [
+      "Comprehensible input alone is contested; output and interaction practice added",
+      "Minimal-pair evidence cited by Palteca concerns Japanese learners of English",
+      "Kanji cannot be acquired from audio; explicit spaced teaching required",
+      "Browser pronunciation scoring is not available"
+    ]
+  },
+  "learner_profile": {
+    "nativeLanguage": "English",
+    "level": "absolute beginner",
+    "dailyMinutes": [
+      60,
+      90
+    ],
+    "preferredStyle": [
+      "visual",
+      "contextual",
+      "auditory",
+      "interactive"
+    ],
+    "technology": [
+      "mobile first",
+      "offline capable",
+      "fast",
+      "clean"
+    ],
+    "background": "SAP Commerce / enterprise commerce architecture",
+    "targets": [
+      {
+        "level": "N5",
+        "date": null,
+        "note": "foundation"
+      },
+      {
+        "level": "N4",
+        "date": null,
+        "note": "elementary"
+      },
+      {
+        "level": "N3",
+        "date": "2027-07",
+        "feasibility": "not feasible at stated hours"
+      },
+      {
+        "level": "N2",
+        "date": "2027-12",
+        "feasibility": "not feasible at stated hours"
+      }
+    ]
+  },
+  "learning_objectives": {
+    "skills": [
+      "conversation",
+      "listening",
+      "reading",
+      "writing and typing",
+      "hiragana and katakana",
+      "kanji recognition and reading",
+      "grammar and sentence construction",
+      "pronunciation and discrimination",
+      "practical travel Japanese",
+      "professional Japanese"
+    ],
+    "successDefinition": [
+      "Install on phone",
+      "Start at Narita",
+      "Progress through Japan",
+      "Learn with images, audio, contexts and conversations",
+      "Build vocabulary",
+      "Understand grammar",
+      "Read kana and kanji",
+      "Listen to native Japanese",
+      "Speak and construct sentences",
+      "Use Japanese in everyday situations",
+      "Prepare for N5 to N2",
+      "Develop professional Japanese",
+      "Track progress",
+      "Learn offline",
+      "Back up and restore",
+      "No recurring infrastructure cost"
+    ]
+  },
+  "assumptions": [
+    {
+      "id": "ASM-01",
+      "text": "Single learner; no accounts or sharing."
+    },
+    {
+      "id": "ASM-02",
+      "text": "Repo is public; content in it is effectively redistributed, so only open-licensed or original content is included."
+    },
+    {
+      "id": "ASM-03",
+      "text": "2027 JLPT sittings fall on the first Sunday of July and December; unconfirmed."
+    },
+    {
+      "id": "ASM-04",
+      "text": "Third-party hour estimates are ranges, not official."
+    },
+    {
+      "id": "ASM-05",
+      "text": "Device Japanese TTS is available on the learner's phone or can be installed."
+    },
+    {
+      "id": "ASM-06",
+      "text": "Chapter 6 is added by design decision to carry N2 content."
+    },
+    {
+      "id": "ASM-07",
+      "text": "AI-assisted content is validated by lint and sampled human review before being marked reviewed."
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "OQ-01",
+      "text": "Which source and licence for bundled native-sounding audio (open TTS model versus licensed clips)?",
+      "blocking": false
+    },
+    {
+      "id": "OQ-02",
+      "text": "Which open source for pitch accent data?",
+      "blocking": false
+    },
+    {
+      "id": "OQ-03",
+      "text": "Which reconstructed JLPT lists, and are they licence-compatible?",
+      "blocking": false
+    },
+    {
+      "id": "OQ-04",
+      "text": "Official JLPT level summary wording once the site returns.",
+      "blocking": false
+    },
+    {
+      "id": "OQ-05",
+      "text": "Does SpeechRecognition work in the installed iOS PWA on current iOS?",
+      "blocking": false
+    },
+    {
+      "id": "OQ-06",
+      "text": "Who reviews Japanese content for naturalness (self, tutor, community)?",
+      "blocking": false
+    },
+    {
+      "id": "OQ-07",
+      "text": "FSRS library licence or in-house implementation.",
+      "blocking": false
+    }
+  ]
+}
