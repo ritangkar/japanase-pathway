@@ -310,6 +310,16 @@ export async function lintContent(c, { checkReadings = true } = {}) {
     if (e.type === 'image-recognition' && !e.prompt?.image) err(w, 'image-recognition needs prompt.image');
   }
 
+  // ---- mastery needs a listening task and a reading task (M-DEFAULT): every scene's practice must offer both
+  const LISTEN_T = new Set(['audio-recognition', 'listening-discrimination']);
+  const READ_T = new Set(['sign-reading', 'cloze']);
+  for (const s of scenes) {
+    const types = (s.practise ?? []).map((id) => byId(id)?.type);
+    if (!types.some((t) => LISTEN_T.has(t)))
+      err(s.id, 'practise has no listening exercise (audio-recognition or listening-discrimination)');
+    if (!types.some((t) => READ_T.has(t))) err(s.id, 'practise has no reading exercise (sign-reading or cloze)');
+  }
+
   // ---- dialogue graphs
   for (const s of scenes) {
     for (const d of s.dialogues ?? []) {
@@ -367,6 +377,11 @@ export async function lintContent(c, { checkReadings = true } = {}) {
     for (const l of s.listen ?? [])
       textsWithReading.push({ where: `${s.id}/listen/${l.id}`, ja: l.ja, reading: l.reading });
   }
+  // A vocabulary item's declared reading override also applies wherever that word appears in a longer text, so the
+  // analyser's known misreading of the word is not reported again for every sentence that uses it.
+  const overridden = c.vocab.filter((v) => v.readingOverride).sort((a, b) => b.surface.length - a.surface.length);
+  const withDeclaredReadings = (ja, own) =>
+    own ? ja : overridden.reduce((t, v) => t.split(v.surface).join(v.reading), ja);
   let overrides = 0;
   if (tk) {
     for (const x of textsWithReading) {
@@ -374,7 +389,7 @@ export async function lintContent(c, { checkReadings = true } = {}) {
         if (/[一-鿿]/.test(x.ja)) err(x.where, 'text with kanji has no reading');
         continue;
       }
-      const pred = predictReading(tk, x.ja);
+      const pred = predictReading(tk, withDeclaredReadings(x.ja, x.override));
       const want = normKana(x.reading);
       if (pred === null) warn(x.where, `reading could not be checked automatically for "${x.ja}"`);
       else if (pred !== want) {

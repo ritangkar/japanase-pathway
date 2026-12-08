@@ -118,6 +118,20 @@ export function Journey() {
                 );
               })}
             </ul>
+            <a
+              class="card"
+              style={{ display: 'block', textDecoration: 'none', color: 'inherit' }}
+              href={`#/gate/${ch.gate}`}
+            >
+              <strong>Chapter gate</strong>
+              <span class="muted small">
+                {' '}
+                ·{' '}
+                {ch.destinations.every((d) => states.value[d] === 'mastered')
+                  ? 'open: a mixed review of the whole chapter'
+                  : 'opens when every destination above is mastered'}
+              </span>
+            </a>
           </section>
         ))}
       </div>

@@ -56,6 +56,16 @@
       "path": "content/id-registry.json",
       "licence": "LIC-ORIGINAL",
       "author": "project"
+    },
+    {
+      "path": "content/packs/**",
+      "licence": "LIC-ORIGINAL",
+      "author": "project"
+    },
+    {
+      "path": "content/images/**",
+      "licence": "LIC-ORIGINAL",
+      "author": "project"
     }
   ]
 }

@@ -6,6 +6,7 @@ import { Onboarding } from './ui/screens/Onboarding';
 import { Today } from './ui/screens/Today';
 import { Journey } from './ui/screens/Journey';
 import { Scene } from './ui/screens/Scene';
+import { Gate } from './ui/screens/Gate';
 import { ReviewHub, ReviewSession } from './ui/screens/Review';
 import { ProgressTab } from './ui/screens/ProgressTab';
 import { KanaHub, KanaLearn, MoraTrainer } from './ui/screens/Kana';
@@ -46,6 +47,7 @@ function Screen() {
   if (path === '/onboarding') return <Onboarding />;
   if (a === 'journey') return <Journey />;
   if (a === 'scene' && b) return <Scene id={b} />;
+  if (a === 'gate' && b) return <Gate gateId={b} />;
   if (a === 'review') return b === 'session' ? <ReviewSession /> : <ReviewHub />;
   if (a === 'kana') {
     if (b === 'moras') return <MoraTrainer />;
@@ -96,7 +98,7 @@ export function App() {
     location.replace('#/onboarding');
     return null;
   }
-  const hideTabs = path === '/onboarding' || segments[0] === 'scene';
+  const hideTabs = path === '/onboarding' || segments[0] === 'scene' || segments[0] === 'gate';
   return (
     <>
       {skip}

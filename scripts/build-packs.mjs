@@ -63,7 +63,7 @@ for (const p of c.packs) {
     const arel = `${p.packId}/${p.version}/${asset}`;
     await mkdir(dirname(join(out, 'packs', arel)), { recursive: true });
     await copyFile(join(root, asset), join(out, 'packs', arel));
-    fileList.push({ path: arel, sha256: sha256(data.toString('latin1')), bytes: data.length });
+    fileList.push({ path: arel, sha256: sha256(data), bytes: data.length });
     if (asset.startsWith('audio/')) audioBytes += data.length;
   }
   audioTotal += audioBytes;

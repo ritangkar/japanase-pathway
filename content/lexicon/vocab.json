@@ -1,1 +1,1993 @@
-[]
+[
+  {
+    "id": "vocab:konnichiha",
+    "schemaVersion": "1.0.0",
+    "surface": "こんにちは",
+    "reading": "こんにちは",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "greeting",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "hello (daytime)"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D101",
+      "scenarios": ["sc:D101"],
+      "exercises": ["ex:D101-konnichiha"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:sumimasen",
+    "schemaVersion": "1.0.0",
+    "surface": "すみません",
+    "reading": "すみません",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "greeting",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "excuse me; sorry"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D101",
+      "scenarios": ["sc:D101"],
+      "exercises": ["ex:D101-sumimasen"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:arigatou",
+    "schemaVersion": "1.0.0",
+    "surface": "ありがとう",
+    "reading": "ありがとう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "greeting",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "thank you"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D101",
+      "scenarios": ["sc:D101"],
+      "exercises": ["ex:D101-arigatou"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:hai",
+    "schemaVersion": "1.0.0",
+    "surface": "はい",
+    "reading": "はい",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "greeting",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "yes"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D101",
+      "scenarios": ["sc:D101"],
+      "exercises": ["ex:D101-hai"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:iie",
+    "schemaVersion": "1.0.0",
+    "surface": "いいえ",
+    "reading": "いいえ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "greeting",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "no"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D101",
+      "scenarios": ["sc:D101"],
+      "exercises": ["ex:D101-iie"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:koko",
+    "schemaVersion": "1.0.0",
+    "surface": "ここ",
+    "reading": "ここ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "place-word",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "here"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D101",
+      "scenarios": ["sc:D101"],
+      "exercises": ["ex:D101-koko"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:doko",
+    "schemaVersion": "1.0.0",
+    "surface": "どこ",
+    "reading": "どこ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "place-word",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "where"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D101",
+      "scenarios": ["sc:D101"],
+      "exercises": ["ex:D101-doko"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:toire",
+    "schemaVersion": "1.0.0",
+    "surface": "トイレ",
+    "reading": "トイレ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "place",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "toilet"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D101",
+      "scenarios": ["sc:D101"],
+      "exercises": ["ex:D101-toire"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:otearai",
+    "schemaVersion": "1.0.0",
+    "surface": "お手洗い",
+    "reading": "おてあらい",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "place",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "restroom (polite)"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D101",
+      "scenarios": ["sc:D101"],
+      "exercises": ["ex:D101-otearai"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:deguchi",
+    "schemaVersion": "1.0.0",
+    "surface": "出口",
+    "reading": "でぐち",
+    "readingOverride": {
+      "analyser": "いでぐち",
+      "reason": "IPAdic reads 出口 as いでぐち"
+    },
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "place",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "exit"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D101",
+      "scenarios": ["sc:D101"],
+      "exercises": ["ex:D101-deguchi"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:iriguchi",
+    "schemaVersion": "1.0.0",
+    "surface": "入口",
+    "reading": "いりぐち",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "place",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "entrance"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D101",
+      "scenarios": ["sc:D101"],
+      "exercises": ["ex:D101-iriguchi"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:annaijo",
+    "schemaVersion": "1.0.0",
+    "surface": "案内所",
+    "reading": "あんないじょ",
+    "readingOverride": {
+      "analyser": "あんないしょ",
+      "reason": "IPAdic gives しょ; the word is あんないじょ"
+    },
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "place",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "information desk"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D101",
+      "scenarios": ["sc:D101"],
+      "exercises": ["ex:D101-annaijo"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kuukou",
+    "schemaVersion": "1.0.0",
+    "surface": "空港",
+    "reading": "くうこう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "place",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "airport"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D101",
+      "scenarios": ["sc:D101"],
+      "exercises": ["ex:D101-kuukou"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:pasupooto",
+    "schemaVersion": "1.0.0",
+    "surface": "パスポート",
+    "reading": "パスポート",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "thing",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "passport"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D102",
+      "scenarios": ["sc:D102"],
+      "exercises": ["ex:D102-pasupooto"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kankou",
+    "schemaVersion": "1.0.0",
+    "surface": "観光",
+    "reading": "かんこう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "purpose",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "sightseeing"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D102",
+      "scenarios": ["sc:D102"],
+      "exercises": ["ex:D102-kankou"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:namae",
+    "schemaVersion": "1.0.0",
+    "surface": "名前",
+    "reading": "なまえ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "thing",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "name"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D102",
+      "scenarios": ["sc:D102"],
+      "exercises": ["ex:D102-namae"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kuni",
+    "schemaVersion": "1.0.0",
+    "surface": "国",
+    "reading": "くに",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "place",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "country"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D102",
+      "scenarios": ["sc:D102"],
+      "exercises": ["ex:D102-kuni"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:nihon",
+    "schemaVersion": "1.0.0",
+    "surface": "日本",
+    "reading": "にほん",
+    "readingOverride": {
+      "analyser": "にっぽん",
+      "reason": "IPAdic prefers にっぽん; にほん is the everyday spoken reading"
+    },
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "place",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "Japan"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D102",
+      "scenarios": ["sc:D102"],
+      "exercises": ["ex:D102-nihon"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:tokyo",
+    "schemaVersion": "1.0.0",
+    "surface": "東京",
+    "reading": "とうきょう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "place",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "Tokyo"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D102",
+      "scenarios": ["sc:D102"],
+      "exercises": ["ex:D102-tokyo"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:hoteru",
+    "schemaVersion": "1.0.0",
+    "surface": "ホテル",
+    "reading": "ホテル",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "place",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "hotel"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D102",
+      "scenarios": ["sc:D102"],
+      "exercises": ["ex:D102-hoteru"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:watashi",
+    "schemaVersion": "1.0.0",
+    "surface": "私",
+    "reading": "わたし",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "person",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "I; me"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D102",
+      "scenarios": ["sc:D102"],
+      "exercises": ["ex:D102-watashi"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:nichikan",
+    "schemaVersion": "1.0.0",
+    "surface": "日間",
+    "reading": "にちかん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "counter",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "number of days (suffix)"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D102",
+      "scenarios": ["sc:D102"],
+      "exercises": ["ex:D102-nichikan"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:ichi",
+    "schemaVersion": "1.0.0",
+    "surface": "一",
+    "reading": "いち",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "number",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "one"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D102",
+      "scenarios": ["sc:D102"],
+      "exercises": ["ex:D102-ichi"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:ni",
+    "schemaVersion": "1.0.0",
+    "surface": "二",
+    "reading": "に",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "number",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "two"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D102",
+      "scenarios": ["sc:D102"],
+      "exercises": ["ex:D102-ni"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:san",
+    "schemaVersion": "1.0.0",
+    "surface": "三",
+    "reading": "さん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "number",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "three"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D102",
+      "scenarios": ["sc:D102"],
+      "exercises": ["ex:D102-san"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:yon",
+    "schemaVersion": "1.0.0",
+    "surface": "四",
+    "reading": "よん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "number",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "four"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D102",
+      "scenarios": ["sc:D102"],
+      "exercises": ["ex:D102-yon"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:go",
+    "schemaVersion": "1.0.0",
+    "surface": "五",
+    "reading": "ご",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "number",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "five"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D102",
+      "scenarios": ["sc:D102"],
+      "exercises": ["ex:D102-go"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:roku",
+    "schemaVersion": "1.0.0",
+    "surface": "六",
+    "reading": "ろく",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "number",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "six"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D102",
+      "scenarios": ["sc:D102"],
+      "exercises": ["ex:D102-roku"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:nana",
+    "schemaVersion": "1.0.0",
+    "surface": "七",
+    "reading": "なな",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "number",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "seven"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D102",
+      "scenarios": ["sc:D102"],
+      "exercises": ["ex:D102-nana"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:hachi",
+    "schemaVersion": "1.0.0",
+    "surface": "八",
+    "reading": "はち",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "number",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "eight"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D102",
+      "scenarios": ["sc:D102"],
+      "exercises": ["ex:D102-hachi"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kyuu",
+    "schemaVersion": "1.0.0",
+    "surface": "九",
+    "reading": "きゅう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "number",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "nine"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D102",
+      "scenarios": ["sc:D102"],
+      "exercises": ["ex:D102-kyuu"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:juu",
+    "schemaVersion": "1.0.0",
+    "surface": "十",
+    "reading": "じゅう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "number",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "ten"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D102",
+      "scenarios": ["sc:D102"],
+      "exercises": ["ex:D102-juu"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:nimotsu",
+    "schemaVersion": "1.0.0",
+    "surface": "荷物",
+    "reading": "にもつ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "thing",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "luggage"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D103",
+      "scenarios": ["sc:D103"],
+      "exercises": ["ex:D103-nimotsu"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kaban",
+    "schemaVersion": "1.0.0",
+    "surface": "かばん",
+    "reading": "かばん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "thing",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "bag"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D103",
+      "scenarios": ["sc:D103"],
+      "exercises": ["ex:D103-kaban"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:shinkoku",
+    "schemaVersion": "1.0.0",
+    "surface": "申告",
+    "reading": "しんこく",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "thing",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "declaration"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D103",
+      "scenarios": ["sc:D103"],
+      "exercises": ["ex:D103-shinkoku"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:omiyage",
+    "schemaVersion": "1.0.0",
+    "surface": "お土産",
+    "reading": "おみやげ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "thing",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "souvenir"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D103",
+      "scenarios": ["sc:D103"],
+      "exercises": ["ex:D103-omiyage"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:tabemono",
+    "schemaVersion": "1.0.0",
+    "surface": "食べ物",
+    "reading": "たべもの",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "thing",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "food"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D103",
+      "scenarios": ["sc:D103"],
+      "exercises": ["ex:D103-tabemono"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:genkin",
+    "schemaVersion": "1.0.0",
+    "surface": "現金",
+    "reading": "げんきん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "thing",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "cash"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D103",
+      "scenarios": ["sc:D103"],
+      "exercises": ["ex:D103-genkin"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:ue",
+    "schemaVersion": "1.0.0",
+    "surface": "上",
+    "reading": "うえ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "position",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "above; on"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D103",
+      "scenarios": ["sc:D103"],
+      "exercises": ["ex:D103-ue"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:shita",
+    "schemaVersion": "1.0.0",
+    "surface": "下",
+    "reading": "した",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "position",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "below; under"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D103",
+      "scenarios": ["sc:D103"],
+      "exercises": ["ex:D103-shita"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:naka",
+    "schemaVersion": "1.0.0",
+    "surface": "中",
+    "reading": "なか",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "position",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "inside"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D103",
+      "scenarios": ["sc:D103"],
+      "exercises": ["ex:D103-naka"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:mae",
+    "schemaVersion": "1.0.0",
+    "surface": "前",
+    "reading": "まえ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "position",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "in front of"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D103",
+      "scenarios": ["sc:D103"],
+      "exercises": ["ex:D103-mae"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:en",
+    "schemaVersion": "1.0.0",
+    "surface": "円",
+    "reading": "えん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "money",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "yen"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D104",
+      "scenarios": ["sc:D104"],
+      "exercises": ["ex:D104-en"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:ikura",
+    "schemaVersion": "1.0.0",
+    "surface": "いくら",
+    "reading": "いくら",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "place-word",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "how much"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D104",
+      "scenarios": ["sc:D104"],
+      "exercises": ["ex:D104-ikura"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:ryougae",
+    "schemaVersion": "1.0.0",
+    "surface": "両替",
+    "reading": "りょうがえ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "thing",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "currency exchange"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D104",
+      "scenarios": ["sc:D104"],
+      "exercises": ["ex:D104-ryougae"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kaado",
+    "schemaVersion": "1.0.0",
+    "surface": "カード",
+    "reading": "カード",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "thing",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "card"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D104",
+      "scenarios": ["sc:D104"],
+      "exercises": ["ex:D104-kaado"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:deeta",
+    "schemaVersion": "1.0.0",
+    "surface": "データ",
+    "reading": "データ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "thing",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "data"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D104",
+      "scenarios": ["sc:D104"],
+      "exercises": ["ex:D104-deeta"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:sen",
+    "schemaVersion": "1.0.0",
+    "surface": "千",
+    "reading": "せん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "number",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "thousand"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D104",
+      "scenarios": ["sc:D104"],
+      "exercises": ["ex:D104-sen"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:hyaku",
+    "schemaVersion": "1.0.0",
+    "surface": "百",
+    "reading": "ひゃく",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "number",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "hundred"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D104",
+      "scenarios": ["sc:D104"],
+      "exercises": ["ex:D104-hyaku"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:man",
+    "schemaVersion": "1.0.0",
+    "surface": "万",
+    "reading": "まん",
+    "readingOverride": {
+      "analyser": "ばん",
+      "reason": "IPAdic reads a lone 万 as ばん; the number word is まん"
+    },
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "number",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "ten thousand"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D104",
+      "scenarios": ["sc:D104"],
+      "exercises": ["ex:D104-man"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kore",
+    "schemaVersion": "1.0.0",
+    "surface": "これ",
+    "reading": "これ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "place-word",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "this one"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D104",
+      "scenarios": ["sc:D104"],
+      "exercises": ["ex:D104-kore"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:isshuukan",
+    "schemaVersion": "1.0.0",
+    "surface": "一週間",
+    "reading": "いっしゅうかん",
+    "readingOverride": {
+      "analyser": "いちしゅうかん",
+      "reason": "IPAdic spells it out; speech assimilates to いっしゅうかん"
+    },
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "time",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "one week"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D104",
+      "scenarios": ["sc:D104"],
+      "exercises": ["ex:D104-isshuukan"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kippu",
+    "schemaVersion": "1.0.0",
+    "surface": "切符",
+    "reading": "きっぷ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "thing",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "ticket"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D105",
+      "scenarios": ["sc:D105"],
+      "exercises": ["ex:D105-kippu"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:densha",
+    "schemaVersion": "1.0.0",
+    "surface": "電車",
+    "reading": "でんしゃ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "thing",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "train"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D105",
+      "scenarios": ["sc:D105"],
+      "exercises": ["ex:D105-densha"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:hoomu",
+    "schemaVersion": "1.0.0",
+    "surface": "ホーム",
+    "reading": "ホーム",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "place",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "platform"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D105",
+      "scenarios": ["sc:D105"],
+      "exercises": ["ex:D105-hoomu"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:bansen",
+    "schemaVersion": "1.0.0",
+    "surface": "番線",
+    "reading": "ばんせん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "counter",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "platform number"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D105",
+      "scenarios": ["sc:D105"],
+      "exercises": ["ex:D105-bansen"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:shinjuku",
+    "schemaVersion": "1.0.0",
+    "surface": "新宿",
+    "reading": "しんじゅく",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "place",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "Shinjuku"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D105",
+      "scenarios": ["sc:D105"],
+      "exercises": ["ex:D105-shinjuku"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:katamichi",
+    "schemaVersion": "1.0.0",
+    "surface": "片道",
+    "reading": "かたみち",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "ticket-type",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "one way"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D105",
+      "scenarios": ["sc:D105"],
+      "exercises": ["ex:D105-katamichi"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:oufuku",
+    "schemaVersion": "1.0.0",
+    "surface": "往復",
+    "reading": "おうふく",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "ticket-type",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "round trip"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D105",
+      "scenarios": ["sc:D105"],
+      "exercises": ["ex:D105-oufuku"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:shiteiseki",
+    "schemaVersion": "1.0.0",
+    "surface": "指定席",
+    "reading": "していせき",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "ticket-type",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "reserved seat"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D105",
+      "scenarios": ["sc:D105"],
+      "exercises": ["ex:D105-shiteiseki"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:jiyuuseki",
+    "schemaVersion": "1.0.0",
+    "surface": "自由席",
+    "reading": "じゆうせき",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "ticket-type",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "non-reserved seat"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D105",
+      "scenarios": ["sc:D105"],
+      "exercises": ["ex:D105-jiyuuseki"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:otona",
+    "schemaVersion": "1.0.0",
+    "surface": "大人",
+    "reading": "おとな",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "person",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "adult"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D105",
+      "scenarios": ["sc:D105"],
+      "exercises": ["ex:D105-otona"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:onegai",
+    "schemaVersion": "1.0.0",
+    "surface": "お願い",
+    "reading": "おねがい",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "greeting",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "request; please"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D105",
+      "scenarios": ["sc:D105"],
+      "exercises": ["ex:D105-onegai"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:tsugi",
+    "schemaVersion": "1.0.0",
+    "surface": "次",
+    "reading": "つぎ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "train",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "next"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D106",
+      "scenarios": ["sc:D106"],
+      "exercises": ["ex:D106-tsugi"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:eki",
+    "schemaVersion": "1.0.0",
+    "surface": "駅",
+    "reading": "えき",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "train",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "station"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D106",
+      "scenarios": ["sc:D106"],
+      "exercises": ["ex:D106-eki"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:touchaku",
+    "schemaVersion": "1.0.0",
+    "surface": "到着",
+    "reading": "とうちゃく",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "train",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "arrival"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D106",
+      "scenarios": ["sc:D106"],
+      "exercises": ["ex:D106-touchaku"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:shuppatsu",
+    "schemaVersion": "1.0.0",
+    "surface": "出発",
+    "reading": "しゅっぱつ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "train",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "departure"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D106",
+      "scenarios": ["sc:D106"],
+      "exercises": ["ex:D106-shuppatsu"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:migi",
+    "schemaVersion": "1.0.0",
+    "surface": "右",
+    "reading": "みぎ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "position",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "right"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D106",
+      "scenarios": ["sc:D106"],
+      "exercises": ["ex:D106-migi"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:hidari",
+    "schemaVersion": "1.0.0",
+    "surface": "左",
+    "reading": "ひだり",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "position",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "left"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D106",
+      "scenarios": ["sc:D106"],
+      "exercises": ["ex:D106-hidari"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:doa",
+    "schemaVersion": "1.0.0",
+    "surface": "ドア",
+    "reading": "ドア",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "train",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "door"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D106",
+      "scenarios": ["sc:D106"],
+      "exercises": ["ex:D106-doa"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:chuui",
+    "schemaVersion": "1.0.0",
+    "surface": "注意",
+    "reading": "ちゅうい",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "train",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "caution"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D106",
+      "scenarios": ["sc:D106"],
+      "exercises": ["ex:D106-chuui"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:basho",
+    "schemaVersion": "1.0.0",
+    "surface": "場所",
+    "reading": "ばしょ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "place-word",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "place; spot"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D106",
+      "scenarios": ["sc:D106"],
+      "exercises": ["ex:D106-basho"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:seki",
+    "schemaVersion": "1.0.0",
+    "surface": "席",
+    "reading": "せき",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "S0",
+    "category": "train",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "seat"
+      }
+    ],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D106",
+      "scenarios": ["sc:D106"],
+      "exercises": ["ex:D106-seki"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  }
+]

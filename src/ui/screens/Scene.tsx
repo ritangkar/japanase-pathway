@@ -5,16 +5,19 @@ import { db } from '../../state/app';
 import { lookup, mediaUrl, packForDestination, sceneFor } from '../../content/store';
 import type { Choice, Scene as SceneT, Turn } from '../../content/types';
 import { destById } from '../../journey/ref';
+import { shuffle } from '../../quiz/build';
 import { exerciseQuestion, LISTENING_TYPES, READING_TYPES } from '../../quiz/exercise';
 import { recordSceneResult } from '../../domain/engine';
 import { refreshAll } from '../../state/progress';
 import { logActiveMinutes } from '../../state/activity';
 
-type StageId = 'explore' | 'observe' | 'listen' | 'dialogue' | 'practise' | 'retain' | 'culture';
+type StageId = 'explore' | 'observe' | 'listen' | 'understand' | 'dialogue' | 'practise' | 'retain' | 'culture';
+const SPEAKERS: Record<string, string> = { player: 'You', staff: 'Staff', officer: 'Officer' };
 const TITLES: Record<StageId, string> = {
   explore: 'Explore',
   observe: 'Observe',
   listen: 'Listen',
+  understand: 'Understand',
   dialogue: 'Talk',
   practise: 'Practise',
   retain: 'Retain',
@@ -26,6 +29,8 @@ function stagesOf(s: SceneT): StageId[] {
   if (s.explore.hotspots.length || s.explore.image) out.push('explore');
   if (s.observe.length) out.push('observe');
   if (s.listen?.length) out.push('listen');
+  if (lookup().grammar.size && [...lookup().grammar.values()].some((g) => g.firstScene === s.destination))
+    out.push('understand');
   if (s.dialogues.length) out.push('dialogue');
   if (s.practise.length) out.push('practise');
   if (s.retain?.length) out.push('retain');
@@ -73,21 +78,55 @@ function Explore({ scene, packId, next }: { scene: SceneT; packId: string; next:
 }
 
 function Observe({ ids, next }: { ids: string[]; next: () => void }) {
-  const { sentences } = lookup();
+  const { vocab } = lookup();
   return (
     <div class="stack">
-      <p class="muted">Read each line, listen, and notice how it is built.</p>
+      <p class="muted">Read each word, listen, and notice how it looks.</p>
       {ids.map((id) => {
-        const s = sentences.get(id);
-        if (!s) return null;
+        const v = vocab.get(id);
+        if (!v) return null;
         return (
           <Card key={id}>
-            <Ja text={s.ja} reading={s.reading} />
-            <p class="muted">{s.en}</p>
-            <AudioControls text={s.reading || s.ja} />
+            <Ja text={v.surface} reading={v.reading} />
+            <p class="muted">{v.glosses[0]?.text}</p>
+            <AudioControls text={v.reading} />
           </Card>
         );
       })}
+      <AudioNotice />
+      <Button block onClick={next}>
+        Continue
+      </Button>
+    </div>
+  );
+}
+
+function Understand({ destination, next }: { destination: string; next: () => void }) {
+  const { grammar, sentences } = lookup();
+  const points = [...grammar.values()].filter((g) => g.firstScene === destination);
+  return (
+    <div class="stack">
+      {points.map((g) => (
+        <Card key={g.id}>
+          <h3 lang="ja">{g.pattern}</h3>
+          <p>{g.summary}</p>
+          {g.notes.map((n, k) => (
+            <p class="muted" key={k}>
+              {n.text}
+            </p>
+          ))}
+          {g.examples.map((sid) => {
+            const s = sentences.get(sid);
+            return s ? (
+              <div key={sid}>
+                <Ja text={s.ja} reading={s.reading} />
+                <p class="muted small">{s.en}</p>
+                <AudioControls text={s.reading || s.ja} />
+              </div>
+            ) : null;
+          })}
+        </Card>
+      ))}
       <AudioNotice />
       <Button block onClick={next}>
         Continue
@@ -127,6 +166,7 @@ function Dialogue({ scene, onCritical, next }: { scene: SceneT; onCritical: () =
   const byId = useMemo(() => new Map(dlg.turns.map((t) => [t.id, t])), [dlg]);
   const [cur, setCur] = useState<Turn | undefined>(byId.get(dlg.start));
   const [picked, setPicked] = useState<Choice | null>(null);
+  const shuffled = useMemo(() => shuffle(cur?.choices ?? []), [cur]);
   if (!cur) return <Banner kind="warn">This dialogue is malformed.</Banner>;
   const go = (id?: string) => {
     setPicked(null);
@@ -140,16 +180,20 @@ function Dialogue({ scene, onCritical, next }: { scene: SceneT; onCritical: () =
   };
   return (
     <div class="stack">
-      <Card>
-        <p class="label">{cur.speaker}</p>
-        {cur.ja && <Ja text={cur.ja} reading={cur.reading ?? ''} />}
-        {cur.en && <p class="muted">{cur.en}</p>}
-        {cur.ja && <AudioControls text={cur.reading ?? cur.ja} />}
-      </Card>
+      {cur.ja ? (
+        <Card>
+          <p class="label">{SPEAKERS[cur.speaker] ?? cur.speaker}</p>
+          <Ja text={cur.ja} reading={cur.reading ?? ''} />
+          {cur.en && <p class="muted">{cur.en}</p>}
+          <AudioControls text={cur.reading ?? cur.ja} />
+        </Card>
+      ) : (
+        !picked && <p class="label">Your turn: choose a reply</p>
+      )}
       <AudioNotice />
       {cur.choices && !picked && (
         <div class="choices" role="group" aria-label="Your reply">
-          {cur.choices.map((c) => (
+          {shuffled.map((c) => (
             <button key={c.id} class="choice" lang="ja" onClick={() => choose(c)}>
               {c.ja}
             </button>
@@ -253,6 +297,7 @@ export function Scene({ id }: { id: string }) {
         {stage === 'explore' && <Explore scene={scene} packId={pack.packId} next={advance} />}
         {stage === 'observe' && <Observe ids={scene.observe} next={advance} />}
         {stage === 'listen' && scene.listen && <Listen items={scene.listen} next={advance} />}
+        {stage === 'understand' && <Understand destination={id} next={advance} />}
         {stage === 'dialogue' && <Dialogue scene={scene} onCritical={() => setCritical((n) => n + 1)} next={advance} />}
         {stage === 'practise' &&
           (result ? (

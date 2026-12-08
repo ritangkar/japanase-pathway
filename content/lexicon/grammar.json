@@ -1,1 +1,327 @@
-[]
+[
+  {
+    "id": "grammar:G5-01",
+    "pattern": "X は Y です",
+    "level": "N5",
+    "register": "polite",
+    "summary": "Says what X is, politely. Add か to ask a question.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "は marks the topic (read \"wa\"); です makes the sentence polite; か at the end makes it a question."
+      }
+    ],
+    "examples": ["sent:G5-01-1", "sent:G5-01-2", "sent:G5-01-3"],
+    "firstScene": "D101",
+    "recycledIn": ["D102", "D104"],
+    "exercises": ["ex:G5-01-1"],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D101",
+      "scenarios": ["sc:D101"],
+      "exercises": ["ex:G5-01-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G5-04",
+    "pattern": "ここ そこ あそこ どこ",
+    "level": "N5",
+    "register": "polite",
+    "summary": "Words for places: here, there, over there, where.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "ここ is near the speaker, そこ near the listener, あそこ away from both, どこ asks where."
+      }
+    ],
+    "examples": ["sent:G5-04-1", "sent:G5-04-2"],
+    "firstScene": "D101",
+    "recycledIn": ["D105"],
+    "exercises": ["ex:G5-04-1"],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D101",
+      "scenarios": ["sc:D101"],
+      "exercises": ["ex:G5-04-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G5-07",
+    "pattern": "あります / ありません",
+    "level": "N5",
+    "register": "polite",
+    "summary": "Says that a thing exists (あります) or does not (ありません).",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "Use に for where it is: ここにお手洗いがあります。 For things that do not move; people and animals use います (later)."
+      }
+    ],
+    "examples": ["sent:G5-07-1", "sent:G5-07-2"],
+    "firstScene": "D101",
+    "recycledIn": ["D105"],
+    "exercises": ["ex:G5-07-1"],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D101",
+      "scenarios": ["sc:D101"],
+      "exercises": ["ex:G5-07-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G5-26",
+    "pattern": "どこ ですか",
+    "level": "N5",
+    "register": "polite",
+    "summary": "Asks where something is.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "Put the thing first, then は, then どこですか。"
+      }
+    ],
+    "examples": ["sent:G5-26-1", "sent:G5-26-2"],
+    "firstScene": "D101",
+    "recycledIn": ["D104"],
+    "exercises": ["ex:G5-26-1"],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D101",
+      "scenarios": ["sc:D101"],
+      "exercises": ["ex:G5-26-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G5-02",
+    "pattern": "ではありません",
+    "level": "N5",
+    "register": "polite",
+    "summary": "The polite negative of です: is not.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "X ではありません means \"X is not\". In speech じゃありません is also common."
+      }
+    ],
+    "examples": ["sent:G5-02-1", "sent:G5-02-2"],
+    "firstScene": "D102",
+    "recycledIn": ["D104"],
+    "exercises": ["ex:G5-02-1"],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D102",
+      "scenarios": ["sc:D102"],
+      "exercises": ["ex:G5-02-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G5-05",
+    "pattern": "X の Y",
+    "level": "N5",
+    "register": "polite",
+    "summary": "の joins two nouns: X's Y, or Y of X.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "東京のホテル is \"a hotel in Tokyo\"; 私の名前 is \"my name\"."
+      }
+    ],
+    "examples": ["sent:G5-05-1", "sent:G5-05-2"],
+    "firstScene": "D102",
+    "recycledIn": ["D104"],
+    "exercises": ["ex:G5-05-1"],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D102",
+      "scenarios": ["sc:D102"],
+      "exercises": ["ex:G5-05-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G5-08",
+    "pattern": "Position words",
+    "level": "N5",
+    "register": "polite",
+    "summary": "Say where something is relative to something else.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "X の 上 / 下 / 中 / 前 に あります: on / under / inside / in front of X."
+      }
+    ],
+    "examples": ["sent:G5-08-1", "sent:G5-08-2"],
+    "firstScene": "D103",
+    "recycledIn": ["D104"],
+    "exercises": ["ex:G5-08-1"],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D103",
+      "scenarios": ["sc:D103"],
+      "exercises": ["ex:G5-08-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G5-03",
+    "pattern": "これ それ あれ",
+    "level": "N5",
+    "register": "polite",
+    "summary": "Words for things: this, that, that over there.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "これ is near you, それ is near the listener, あれ is away from both. Use them for items, not places."
+      }
+    ],
+    "examples": ["sent:G5-03-1", "sent:G5-03-2"],
+    "firstScene": "D104",
+    "recycledIn": ["D105"],
+    "exercises": ["ex:G5-03-1"],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D104",
+      "scenarios": ["sc:D104"],
+      "exercises": ["ex:G5-03-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G5-06",
+    "pattern": "も と",
+    "level": "N5",
+    "register": "polite",
+    "summary": "も means also; と joins nouns: A and B.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "カードも現金もあります。 means you have both. パスポートとカード is \"a passport and a card\"."
+      }
+    ],
+    "examples": ["sent:G5-06-1", "sent:G5-06-2"],
+    "firstScene": "D104",
+    "recycledIn": ["D105"],
+    "exercises": ["ex:G5-06-1"],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D104",
+      "scenarios": ["sc:D104"],
+      "exercises": ["ex:G5-06-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G5-13",
+    "pattern": "Numbers and prices",
+    "level": "N5",
+    "register": "polite",
+    "summary": "Count with 一 二 三 …, and say prices with 円.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "千 is thousand, 万 is ten thousand: 千円, 一万円. Money words end in 円."
+      }
+    ],
+    "examples": ["sent:G5-13-1", "sent:G5-13-2"],
+    "firstScene": "D104",
+    "recycledIn": ["D105"],
+    "exercises": ["ex:G5-13-1"],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D104",
+      "scenarios": ["sc:D104"],
+      "exercises": ["ex:G5-13-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G5-11",
+    "pattern": "ます form",
+    "level": "N5",
+    "register": "polite",
+    "summary": "The polite present form of a verb.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "かいます means \"I buy / I will buy\". The ます ending makes a verb polite."
+      }
+    ],
+    "examples": ["sent:G5-11-1", "sent:G5-11-2"],
+    "firstScene": "D105",
+    "recycledIn": ["D106"],
+    "exercises": ["ex:G5-11-1"],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D105",
+      "scenarios": ["sc:D105"],
+      "exercises": ["ex:G5-11-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G5-12",
+    "pattern": "Particles を に で へ から まで",
+    "level": "N5",
+    "register": "polite",
+    "summary": "Small words that mark each noun's role.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "を marks what you act on, で the place where, まで up to."
+      }
+    ],
+    "examples": ["sent:G5-12-1", "sent:G5-12-2"],
+    "firstScene": "D105",
+    "recycledIn": ["D106"],
+    "exercises": ["ex:G5-12-1"],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D105",
+      "scenarios": ["sc:D105"],
+      "exercises": ["ex:G5-12-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G5-15",
+    "pattern": "てください",
+    "level": "N5",
+    "register": "polite",
+    "summary": "Politely asks someone to do something.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "Take the て-form of a verb and add ください: まってください, please wait."
+      }
+    ],
+    "examples": ["sent:G5-15-1", "sent:G5-15-2"],
+    "firstScene": "D106",
+    "recycledIn": ["D201"],
+    "exercises": ["ex:G5-15-1"],
+    "trace": {
+      "stage": "S0",
+      "chapter": "CH01",
+      "destination": "D106",
+      "scenarios": ["sc:D106"],
+      "exercises": ["ex:G5-15-1"]
+    },
+    "reviewStatus": "unreviewed"
+  }
+]

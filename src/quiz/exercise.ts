@@ -1,12 +1,13 @@
 import type { Exercise } from '../content/types';
 import type { Question } from './build';
 
-/** Exercise types the app scores. Shadowing and speaking are recorded practice with no automatic score. */
+/**
+ * Exercise types the app scores. Shadowing and speaking are recorded practice with no automatic score. Matching and
+ * sentence-building have no runner yet, so content must not rely on them (the linter does not forbid them; coverage notes do).
+ */
 export const SCORED_TYPES = new Set([
   'image-recognition',
   'audio-recognition',
-  'matching',
-  'sentence-building',
   'listening-discrimination',
   'cloze',
   'sign-reading',

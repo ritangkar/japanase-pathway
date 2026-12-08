@@ -42,6 +42,19 @@ const vocabEx = words.map(([id, surface], i) => ({
   feedback: { wrong: `Look again: ${surface} is read ${words[i][2]}.` },
   reviewStatus: 'unreviewed',
 }));
+const listenEx = {
+  id: 'ex:D101-listen-1',
+  type: 'audio-recognition',
+  skill: 'listen',
+  prompt: { tts: 'おてあらい', instruction: 'Listen and choose the word.' },
+  options: ['お手洗い', '出口', '入口'],
+  answer: [0],
+  distractorRule: 'manual',
+  distractorNote: 'Other places named in this scene.',
+  targets: ['vocab:otearai'],
+  feedback: { wrong: 'You heard おてあらい: the restroom.' },
+  reviewStatus: 'unreviewed',
+};
 const particleEx = {
   id: 'ex:G5-01-1',
   type: 'cloze',
@@ -188,7 +201,7 @@ const scene = {
       ],
     },
   ],
-  practise: [...vocabEx.map((e) => e.id), 'ex:G5-01-1'],
+  practise: [...vocabEx.map((e) => e.id), 'ex:G5-01-1', 'ex:D101-listen-1'],
   retain: ['vocab:deguchi', 'grammar:G5-01'],
   mastery: {
     requiredItems: ['vocab:deguchi', 'vocab:otearai', 'grammar:G5-01'],
@@ -214,7 +227,7 @@ export function validContent() {
         title: 'Chapter 1',
         destinations: ['D101'],
         scenes: [scene],
-        exercises: [...vocabEx, particleEx],
+        exercises: [...vocabEx, particleEx, listenEx],
       },
     ],
     audio: {

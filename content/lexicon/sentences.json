@@ -1,1 +1,299 @@
-[]
+[
+  {
+    "id": "sent:G5-01-1",
+    "ja": "ここは出口です。",
+    "reading": "ここはでぐちです。",
+    "register": "polite",
+    "en": "This is the exit.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-01-2",
+    "ja": "お手洗いはあちらです。",
+    "reading": "おてあらいはあちらです。",
+    "register": "polite",
+    "en": "The restroom is over there.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-01-3",
+    "ja": "ここは空港ですか。",
+    "reading": "ここはくうこうですか。",
+    "register": "polite",
+    "en": "Is this the airport?",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-04-1",
+    "ja": "ここは入口です。",
+    "reading": "ここはいりぐちです。",
+    "register": "polite",
+    "en": "This is the entrance.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-04-2",
+    "ja": "案内所はどこですか。",
+    "reading": "あんないじょはどこですか。",
+    "register": "polite",
+    "en": "Where is the information desk?",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-07-1",
+    "ja": "ここにお手洗いがあります。",
+    "reading": "ここにおてあらいがあります。",
+    "register": "polite",
+    "en": "There is a restroom here.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-07-2",
+    "ja": "ここに案内所はありません。",
+    "reading": "ここにあんないじょはありません。",
+    "register": "polite",
+    "en": "There is no information desk here.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-26-1",
+    "ja": "出口はどこですか。",
+    "reading": "でぐちはどこですか。",
+    "register": "polite",
+    "en": "Where is the exit?",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-26-2",
+    "ja": "お手洗いはどこですか。",
+    "reading": "おてあらいはどこですか。",
+    "register": "polite",
+    "en": "Where is the restroom?",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-02-1",
+    "ja": "私は観光ではありません。",
+    "reading": "わたしはかんこうではありません。",
+    "register": "polite",
+    "en": "I am not here for sightseeing.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-02-2",
+    "ja": "ここは日本ではありません。",
+    "reading": "ここはにほんではありません。",
+    "register": "polite",
+    "en": "This is not Japan.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-05-1",
+    "ja": "私の名前です。",
+    "reading": "わたしのなまえです。",
+    "register": "polite",
+    "en": "It is my name.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-05-2",
+    "ja": "東京のホテルです。",
+    "reading": "とうきょうのホテルです。",
+    "register": "polite",
+    "en": "It is a hotel in Tokyo.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-08-1",
+    "ja": "かばんの中に食べ物があります。",
+    "reading": "かばんのなかにたべものがあります。",
+    "register": "polite",
+    "en": "There is food in the bag.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-08-2",
+    "ja": "荷物の上にかばんがあります。",
+    "reading": "にもつのうえにかばんがあります。",
+    "register": "polite",
+    "en": "There is a bag on top of the luggage.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-03-1",
+    "ja": "これはいくらですか。",
+    "reading": "これはいくらですか。",
+    "register": "polite",
+    "en": "How much is this?",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-03-2",
+    "ja": "これはデータのカードです。",
+    "reading": "これはデータのカードです。",
+    "register": "polite",
+    "en": "This is a data card.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-06-1",
+    "ja": "カードも現金もあります。",
+    "reading": "カードもげんきんもあります。",
+    "register": "polite",
+    "en": "I have both a card and cash.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-06-2",
+    "ja": "パスポートとカードです。",
+    "reading": "パスポートとカードです。",
+    "register": "polite",
+    "en": "A passport and a card.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-13-1",
+    "ja": "千円です。",
+    "reading": "せんえんです。",
+    "register": "polite",
+    "en": "It is 1,000 yen.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-13-2",
+    "ja": "一週間のデータです。",
+    "reading": "いっしゅうかんのデータです。",
+    "register": "polite",
+    "en": "It is a one-week data plan.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-11-1",
+    "ja": "電車にのります。",
+    "reading": "でんしゃにのります。",
+    "register": "polite",
+    "en": "I take the train.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-11-2",
+    "ja": "切符をかいます。",
+    "reading": "きっぷをかいます。",
+    "register": "polite",
+    "en": "I buy a ticket.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-12-1",
+    "ja": "新宿までいきます。",
+    "reading": "しんじゅくまでいきます。",
+    "register": "polite",
+    "en": "I am going as far as Shinjuku.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-12-2",
+    "ja": "ホームでまちます。",
+    "reading": "ホームでまちます。",
+    "register": "polite",
+    "en": "I wait on the platform.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-15-1",
+    "ja": "ここでまってください。",
+    "reading": "ここでまってください。",
+    "register": "polite",
+    "en": "Please wait here.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-15-2",
+    "ja": "次の駅でおりてください。",
+    "reading": "つぎのえきでおりてください。",
+    "register": "polite",
+    "en": "Please get off at the next station.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  }
+]

@@ -19,7 +19,8 @@
     "content:audio": "node scripts/build-audio.mjs",
     "content:registry": "node scripts/update-registry.mjs",
     "content:coverage": "node scripts/coverage.mjs",
-    "journey:ref": "node scripts/make-journey-ref.mjs"
+    "journey:ref": "node scripts/make-journey-ref.mjs",
+    "author:ch01": "node scripts/author/ch01.mjs && prettier --write content"
   },
   "repository": {
     "type": "git",

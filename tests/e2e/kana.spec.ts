@@ -39,17 +39,20 @@ test('S0: learn the あ row, finish the quiz, and see answers persist after relo
   expect(reviews).toBeGreaterThanOrEqual(5);
 });
 
-test('Review hub, Journey map and Progress render honestly with no content installed', async ({ page }) => {
+test('Journey, Progress and Review state what exists and what does not', async ({ page }) => {
   await onboard(page);
   await page.goto(`${BASE}#/journey`);
-  await expect(page.getByText(/Lesson content is not published yet/)).toBeVisible();
-  await page
-    .getByRole('button', { name: /Immigration|Arrival hall/ })
-    .first()
-    .click();
+  await expect(page.getByText('0 of 66 destinations mastered')).toBeVisible();
+  await page.getByRole('button', { name: /Immigration/ }).click();
   await expect(page.getByRole('dialog')).toBeVisible();
+  await expect(page.getByText('Master “Arrival hall and signs” first.')).toBeVisible();
+  await page.keyboard.press('Escape');
+  // A destination with no authored content says so instead of offering a fake start button.
+  await page.getByRole('button', { name: /Hotel check-in/ }).click();
+  await expect(page.getByText('Pass the Landing in Japan gate first.')).toBeVisible();
+  await page.keyboard.press('Escape');
   await page.goto(`${BASE}#/progress`);
-  await expect(page.getByText(/No chapter content is published yet/)).toBeVisible();
+  await expect(page.getByText('6 have lesson content')).toBeVisible();
   await page.goto(`${BASE}#/review`);
-  await expect(page.getByRole('button', { name: 'Nothing due' }).or(page.getByText('Nothing due'))).toBeVisible();
+  await expect(page.getByText('0 due now')).toBeVisible();
 });

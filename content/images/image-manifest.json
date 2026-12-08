@@ -1,4 +1,47 @@
 {
   "schemaVersion": "1.0.0",
-  "images": []
+  "images": [
+    {
+      "id": "img:d101-arrivals",
+      "file": "images/d101-arrivals.svg",
+      "alt": "Arrivals hall at Narita: overhead signs for the exit, the information desk and the restroom.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:d102-immigration",
+      "file": "images/d102-immigration.svg",
+      "alt": "An immigration booth with a desk, a passport on the counter and an officer behind glass.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:d103-customs",
+      "file": "images/d103-customs.svg",
+      "alt": "A baggage claim belt with suitcases, and a customs counter with a bag open on the table.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:d104-counter",
+      "file": "images/d104-counter.svg",
+      "alt": "A service counter with a price board listing data plans and a currency exchange window.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:d105-ticket",
+      "file": "images/d105-ticket.svg",
+      "alt": "A ticket counter with a board showing Shinjuku, one-way and round-trip fares, and platform numbers.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:d106-train",
+      "file": "images/d106-train.svg",
+      "alt": "Inside a train carriage: seats, a door on the right, and an information display showing the next station.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    }
+  ]
 }
