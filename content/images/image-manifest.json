@@ -42,6 +42,27 @@
       "alt": "Inside a train carriage: seats, a door on the right, and an information display showing the next station.",
       "source": "original",
       "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:d201-hotel",
+      "file": "images/d201-hotel.svg",
+      "alt": "A hotel lobby with a reception desk, an elevator and a key on the counter.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:d202-konbini",
+      "file": "images/d202-konbini.svg",
+      "alt": "A convenience store shelf with rice balls, bottled tea and water, and a register.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:d203-station",
+      "file": "images/d203-station.svg",
+      "alt": "A station concourse with a line board, stairs and signs for the east, west and south exits.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
     }
   ]
 }

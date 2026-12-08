@@ -1,16 +1,24 @@
-// npm run author:ch01 — turns scripts/author/ch01-*.mjs into the committed content JSON and SVG scenes.
+// npm run author:ch01 | author:ch02 — turns scripts/author/<ch>-data.mjs and <ch>-scenes.mjs into the committed content JSON and SVG scenes.
 // The generated files under content/ are the source of truth for the app; this script is an authoring aid.
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { VOCAB, SENT, GRAMMAR } from './ch01-data.mjs';
-import { SCENES } from './ch01-scenes.mjs';
+const ch = process.argv[2] ?? 'ch01';
+const { VOCAB, SENT, GRAMMAR, META } = await import(`./${ch}-data.mjs`);
+const { SCENES } = await import(`./${ch}-scenes.mjs`);
+const readJson = (p, d) => {
+  try {
+    return JSON.parse(readFileSync(p, 'utf8'));
+  } catch {
+    return d;
+  }
+};
 
 const DESTS = Object.keys(VOCAB);
 const STAGES = ['explore', 'observe', 'listen', 'understand', 'interact', 'practise', 'retain', 'progress'];
 const KANJI = /[一-鿿]/;
 const write = (p, v) => writeFileSync(p, JSON.stringify(v, null, 2) + '\n');
 const trace = (dest, exercises) => ({
-  stage: 'S0',
-  chapter: 'CH01',
+  stage: META.stage,
+  chapter: META.chapter,
   destination: dest,
   scenarios: [`sc:${dest}`],
   exercises,
@@ -20,7 +28,11 @@ const trace = (dest, exercises) => ({
 const vocab = [];
 const exercises = [];
 const exByDest = Object.fromEntries(DESTS.map((d) => [d, []]));
-const seenBefore = []; // vocab of earlier destinations, newest first
+// vocab of earlier destinations and chapters, newest first
+const seenBefore = readJson('content/lexicon/vocab.json', [])
+  .filter((v) => v.trace.chapter !== META.chapter)
+  .map((v) => [v.id.slice(6), v.surface, v.reading, v.glosses[0].text, v.category])
+  .reverse();
 for (const dest of DESTS) {
   const here = VOCAB[dest];
   const pool = (kanjiClass, selfId) => {
@@ -79,9 +91,9 @@ for (const dest of DESTS) {
       surface,
       reading,
       ...(extra.override ? { readingOverride: { analyser: extra.override[0], reason: extra.override[1] } } : {}),
-      pos: ['noun'],
+      pos: extra.pos ?? ['noun'],
       register: 'neutral',
-      level: 'S0',
+      level: META.level,
       category,
       glosses: [{ lang: 'en', text: gloss }],
       trace: trace(dest, [exId]),
@@ -157,7 +169,7 @@ for (const dest of DESTS) {
         speaker: 'staff',
         ja: st[1],
         reading: st[2],
-        register: 'polite',
+        register: st[3] ?? 'polite',
         ...(last ? { end: true } : { next }),
       });
     } else {
@@ -220,6 +232,31 @@ for (const dest of DESTS) {
     const v = vocab.find((x) => x.id === sit[2]);
     if (!v) throw new Error(`${dest}: unknown target ${sit[2]}`);
   }
+  // every scene needs a listening exercise for the mastery rule; add one from its own spoken lines if none exists
+  const hasListening = exByDest[dest].some((id) => exercises.find((e) => e.id === id)?.type === 'audio-recognition');
+  if (!hasListening) {
+    const lines = [
+      ...S.listen.map((l) => [l[0], l[1], l[2]]),
+      ...steps.filter((x) => x[0] === 's').map((x) => [x[1], x[2], '']),
+    ];
+    const uniq = [...new Map(lines.map((l) => [l[0], l])).values()].slice(0, 4);
+    if (uniq.length < 3) throw new Error(`${dest}: needs three distinct spoken lines for a listening exercise`);
+    const exId = `ex:${dest}-lst1`;
+    exercises.push({
+      id: exId,
+      type: 'audio-recognition',
+      skill: 'listen',
+      prompt: { tts: uniq[0][1], instruction: 'Listen, then choose the line you heard.' },
+      options: uniq.map((l) => l[0]),
+      answer: [0],
+      distractorRule: 'manual',
+      distractorNote: 'Other lines spoken in this same scene.',
+      targets: [S.required.find((r) => r.startsWith('vocab:'))],
+      feedback: { wrong: `You heard: ${uniq[0][0]}${uniq[0][2] ? ` (${uniq[0][2]})` : ''}` },
+      reviewStatus: 'unreviewed',
+    });
+    exByDest[dest].push(exId);
+  }
   const g = grammar.filter((x) => x.firstScene === dest);
   const vocabIds = VOCAB[dest].map((w) => `vocab:${w[0]}`);
   scenes.push({
@@ -257,17 +294,25 @@ for (const dest of DESTS) {
   images.push({ id: imgId, file, alt, source: 'original', licence: 'LIC-ORIGINAL' });
 }
 
-// ---- write
-write('content/lexicon/vocab.json', vocab);
-write('content/lexicon/grammar.json', grammar);
-write('content/lexicon/sentences.json', sentences);
-write('content/images/image-manifest.json', { schemaVersion: '1.0.0', images });
-mkdirSync('content/packs/ch01', { recursive: true });
-write('content/packs/ch01/pack.json', {
-  packId: 'ch01-narita',
+// ---- write (merged with other chapters' content)
+const mine = (x) => x.trace?.chapter === META.chapter;
+const merge = (path, fresh, keep) => write(path, [...readJson(path, []).filter(keep), ...fresh]);
+merge('content/lexicon/vocab.json', vocab, (x) => !mine(x));
+merge('content/lexicon/grammar.json', grammar, (x) => !mine(x));
+const sentIds = new Set(sentences.map((x) => x.id));
+merge('content/lexicon/sentences.json', sentences, (x) => !sentIds.has(x.id));
+const imgIds = new Set(images.map((x) => x.id));
+const im = readJson('content/images/image-manifest.json', { schemaVersion: '1.0.0', images: [] });
+write('content/images/image-manifest.json', {
   schemaVersion: '1.0.0',
-  version: '0.1.0',
-  title: 'Chapter 1: Landing in Japan',
+  images: [...im.images.filter((x) => !imgIds.has(x.id)), ...images],
+});
+mkdirSync(`content/packs/${ch}`, { recursive: true });
+write(`content/packs/${ch}/pack.json`, {
+  packId: META.packId,
+  schemaVersion: '1.0.0',
+  version: META.version,
+  title: META.title,
   destinations: DESTS,
   scenes,
   exercises,

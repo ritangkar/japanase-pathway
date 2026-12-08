@@ -52,7 +52,7 @@ test('Journey, Progress and Review state what exists and what does not', async (
   await expect(page.getByText('Pass the Landing in Japan gate first.')).toBeVisible();
   await page.keyboard.press('Escape');
   await page.goto(`${BASE}#/progress`);
-  await expect(page.getByText('6 have lesson content')).toBeVisible();
+  await expect(page.getByText('9 have lesson content')).toBeVisible();
   await page.goto(`${BASE}#/review`);
   await expect(page.getByText('0 due now')).toBeVisible();
 });

@@ -1,5 +1,5 @@
 import type { Exercise } from '../content/types';
-import type { Question } from './build';
+import { shuffle, type Question } from './build';
 
 /**
  * Exercise types the app scores. Shadowing and speaking are recorded practice with no automatic score. Matching and
@@ -44,7 +44,8 @@ export function exerciseQuestion(e: Exercise, imageUrl?: string): Question | nul
       ...base,
       kind: 'choice',
       prompt,
-      options: e.options.map((label, i) => ({ id: String(i), label, ja: isJa(label) })),
+      // authored order is not display order: the correct option must not sit in a predictable place
+      options: shuffle(e.options.map((label, i) => ({ id: String(i), label, ja: isJa(label) }))),
       answerId: String(idx),
     };
   }

@@ -295,5 +295,225 @@
       "licence": "LIC-ORIGINAL"
     },
     "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-24-1",
+    "ja": "チェックインしてから、部屋へいきます。",
+    "reading": "チェックインしてから、へやへいきます。",
+    "register": "polite",
+    "en": "After checking in, I go to the room.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-24-2",
+    "ja": "朝食のあとで、鍵をかえします。",
+    "reading": "ちょうしょくのあとで、かぎをかえします。",
+    "register": "polite",
+    "en": "After breakfast, I return the key.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-30-1",
+    "ja": "ロビーにひとがいます。",
+    "reading": "ロビーにひとがいます。",
+    "register": "polite",
+    "en": "There is a person in the lobby.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-30-2",
+    "ja": "部屋にタオルがありません。",
+    "reading": "へやにタオルがありません。",
+    "register": "polite",
+    "en": "There is no towel in the room.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-09-1",
+    "ja": "このおにぎりは大きいです。",
+    "reading": "このおにぎりはおおきいです。",
+    "register": "polite",
+    "en": "This rice ball is big.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-09-2",
+    "ja": "このお茶は冷たくありません。",
+    "reading": "このおちゃはつめたくありません。",
+    "register": "polite",
+    "en": "This tea is not cold.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-10-1",
+    "ja": "この店は便利です。",
+    "reading": "このみせはべんりです。",
+    "register": "polite",
+    "en": "This shop is convenient.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-10-2",
+    "ja": "この店はきれいではありません。",
+    "reading": "このみせはきれいではありません。",
+    "register": "polite",
+    "en": "This shop is not clean.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-14-1",
+    "ja": "おにぎりを二個ください。",
+    "reading": "おにぎりをにこください。",
+    "register": "polite",
+    "en": "Two rice balls, please.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-14-2",
+    "ja": "お水を一つください。",
+    "reading": "おみずをひとつください。",
+    "register": "polite",
+    "en": "One water, please.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-27-1",
+    "ja": "このお茶は安いですね。",
+    "reading": "このおちゃはやすいですね。",
+    "register": "polite",
+    "en": "This tea is cheap, isn't it?",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-27-2",
+    "ja": "この店は便利ですよ。",
+    "reading": "このみせはべんりですよ。",
+    "register": "polite",
+    "en": "This shop is convenient, you know.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-28-1",
+    "ja": "いらっしゃいませ。",
+    "reading": "いらっしゃいませ。",
+    "register": "honorific",
+    "en": "Welcome (said by shop staff).",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-28-2",
+    "ja": "ありがとう。",
+    "reading": "ありがとう。",
+    "register": "casual",
+    "en": "Thanks (casual; with strangers use ありがとうございます).",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-29-1",
+    "ja": "はい、お願いします。",
+    "reading": "はい、おねがいします。",
+    "register": "polite",
+    "en": "Yes, please.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-29-2",
+    "ja": "いいえ、大丈夫です。",
+    "reading": "いいえ、だいじょうぶです。",
+    "register": "polite",
+    "en": "No, thank you; I am fine.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-16-1",
+    "ja": "私はここでまっています。",
+    "reading": "わたしはここでまっています。",
+    "register": "polite",
+    "en": "I am waiting here.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-16-2",
+    "ja": "ドアがあいています。",
+    "reading": "ドアがあいています。",
+    "register": "polite",
+    "en": "The door is open.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-19-1",
+    "ja": "ホームでたべないでください。",
+    "reading": "ホームでたべないでください。",
+    "register": "polite",
+    "en": "Please do not eat on the platform.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-19-2",
+    "ja": "ドアにさわらないでください。",
+    "reading": "ドアにさわらないでください。",
+    "register": "polite",
+    "en": "Please do not touch the door.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
   }
 ]

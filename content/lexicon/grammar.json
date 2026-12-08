@@ -323,5 +323,255 @@
       "exercises": ["ex:G5-15-1"]
     },
     "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G5-24",
+    "pattern": "てから / あとで",
+    "level": "N5",
+    "register": "polite",
+    "summary": "Says what comes first and what comes next.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "Verb て-form + から means \"after doing\". Noun の + あとで also means \"after\". まえに means \"before\"."
+      }
+    ],
+    "examples": ["sent:G5-24-1", "sent:G5-24-2"],
+    "firstScene": "D201",
+    "recycledIn": ["D216"],
+    "exercises": ["ex:G5-24-1"],
+    "trace": {
+      "stage": "S1",
+      "chapter": "CH02",
+      "destination": "D201",
+      "scenarios": ["sc:D201"],
+      "exercises": ["ex:G5-24-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G5-30",
+    "pattern": "います / あります",
+    "level": "N5",
+    "register": "polite",
+    "summary": "います is for people and animals; あります is for things; ありません says none.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "ロビーにひとがいます (a person). 部屋にタオルがあります (a thing). The negative of あります is ありません."
+      }
+    ],
+    "examples": ["sent:G5-30-1", "sent:G5-30-2"],
+    "firstScene": "D201",
+    "recycledIn": ["D203"],
+    "exercises": ["ex:G5-30-1"],
+    "trace": {
+      "stage": "S1",
+      "chapter": "CH02",
+      "destination": "D201",
+      "scenarios": ["sc:D201"],
+      "exercises": ["ex:G5-30-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G5-09",
+    "pattern": "い-adjectives",
+    "level": "N5",
+    "register": "polite",
+    "summary": "Adjectives ending in い: です makes them polite; くありません is the negative.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "大きい → 大きいです (is big); 大きくありません (is not big). Drop い and add く before ありません."
+      }
+    ],
+    "examples": ["sent:G5-09-1", "sent:G5-09-2"],
+    "firstScene": "D202",
+    "recycledIn": ["D205", "D210"],
+    "exercises": ["ex:G5-09-1"],
+    "trace": {
+      "stage": "S1",
+      "chapter": "CH02",
+      "destination": "D202",
+      "scenarios": ["sc:D202"],
+      "exercises": ["ex:G5-09-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G5-10",
+    "pattern": "な-adjectives",
+    "level": "N5",
+    "register": "polite",
+    "summary": "Describing words that take な before a noun and ではありません for \"not\".",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "便利です (is convenient); 便利ではありません (is not). Before a noun: 便利な店."
+      }
+    ],
+    "examples": ["sent:G5-10-1", "sent:G5-10-2"],
+    "firstScene": "D202",
+    "recycledIn": ["D209"],
+    "exercises": ["ex:G5-10-1"],
+    "trace": {
+      "stage": "S1",
+      "chapter": "CH02",
+      "destination": "D202",
+      "scenarios": ["sc:D202"],
+      "exercises": ["ex:G5-10-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G5-14",
+    "pattern": "Counters",
+    "level": "N5",
+    "register": "polite",
+    "summary": "Count things with a counter word after the number.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "個 counts small items: 二個 (two). The general-purpose つ series is 一つ, 二つ, …"
+      }
+    ],
+    "examples": ["sent:G5-14-1", "sent:G5-14-2"],
+    "firstScene": "D202",
+    "recycledIn": ["D205", "D210"],
+    "exercises": ["ex:G5-14-1"],
+    "trace": {
+      "stage": "S1",
+      "chapter": "CH02",
+      "destination": "D202",
+      "scenarios": ["sc:D202"],
+      "exercises": ["ex:G5-14-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G5-27",
+    "pattern": "ね / よ",
+    "level": "N5",
+    "register": "polite",
+    "summary": "Sentence-final particles: ね seeks agreement, よ tells something new.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "おいしいですね \"it's delicious, isn't it?\" versus おいしいですよ \"it IS delicious, I tell you\"."
+      }
+    ],
+    "examples": ["sent:G5-27-1", "sent:G5-27-2"],
+    "firstScene": "D202",
+    "recycledIn": ["D218"],
+    "exercises": ["ex:G5-27-1"],
+    "trace": {
+      "stage": "S1",
+      "chapter": "CH02",
+      "destination": "D202",
+      "scenarios": ["sc:D202"],
+      "exercises": ["ex:G5-27-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G5-28",
+    "pattern": "いらっしゃいませ",
+    "level": "N5",
+    "register": "polite",
+    "summary": "Shop and hotel staff use respectful set phrases; you reply plainly and politely.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "Staff say いらっしゃいませ (welcome). You do not repeat it. With strangers use ありがとうございます rather than casual ありがとう."
+      }
+    ],
+    "examples": ["sent:G5-28-1", "sent:G5-28-2"],
+    "firstScene": "D202",
+    "recycledIn": ["D308"],
+    "exercises": ["ex:G5-28-1"],
+    "trace": {
+      "stage": "S1",
+      "chapter": "CH02",
+      "destination": "D202",
+      "scenarios": ["sc:D202"],
+      "exercises": ["ex:G5-28-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G5-29",
+    "pattern": "はい / いいえ, 大丈夫です",
+    "level": "N5",
+    "register": "polite",
+    "summary": "Accepting, declining and offering politely.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "はい、お願いします accepts. いいえ、大丈夫です declines politely. 大丈夫 also means \"fine\"."
+      }
+    ],
+    "examples": ["sent:G5-29-1", "sent:G5-29-2"],
+    "firstScene": "D202",
+    "recycledIn": ["D205"],
+    "exercises": ["ex:G5-29-1"],
+    "trace": {
+      "stage": "S1",
+      "chapter": "CH02",
+      "destination": "D202",
+      "scenarios": ["sc:D202"],
+      "exercises": ["ex:G5-29-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G5-16",
+    "pattern": "ています",
+    "level": "N5",
+    "register": "polite",
+    "summary": "Something is happening now, or is in a state.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "まっています = is waiting. あいています = is open. て-form + います."
+      }
+    ],
+    "examples": ["sent:G5-16-1", "sent:G5-16-2"],
+    "firstScene": "D203",
+    "recycledIn": ["D207"],
+    "exercises": ["ex:G5-16-1"],
+    "trace": {
+      "stage": "S1",
+      "chapter": "CH02",
+      "destination": "D203",
+      "scenarios": ["sc:D203"],
+      "exercises": ["ex:G5-16-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G5-19",
+    "pattern": "ないでください",
+    "level": "N5",
+    "register": "polite",
+    "summary": "Politely asks someone not to do something.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "ない-form + でください. さわる → さわらないでください."
+      }
+    ],
+    "examples": ["sent:G5-19-1", "sent:G5-19-2"],
+    "firstScene": "D203",
+    "recycledIn": ["D207"],
+    "exercises": ["ex:G5-19-1"],
+    "trace": {
+      "stage": "S1",
+      "chapter": "CH02",
+      "destination": "D203",
+      "scenarios": ["sc:D203"],
+      "exercises": ["ex:G5-19-1"]
+    },
+    "reviewStatus": "unreviewed"
   }
 ]

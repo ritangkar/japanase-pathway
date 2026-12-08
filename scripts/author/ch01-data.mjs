@@ -1,6 +1,15 @@
 // Authoring source for Chapter 1 (D101-D106). `npm run author:ch01` turns this into the committed JSON under content/.
 // All Japanese here was written for this project (LIC-ORIGINAL) and is unreviewed by a native speaker.
 
+export const META = {
+  chapter: 'CH01',
+  stage: 'S0',
+  level: 'S0',
+  packId: 'ch01-narita',
+  version: '0.1.0',
+  title: 'Chapter 1: Landing in Japan',
+};
+
 // [id, surface, reading, gloss, category, extra]
 export const VOCAB = {
   D101: [
