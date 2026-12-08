@@ -515,5 +515,159 @@
       "licence": "LIC-ORIGINAL"
     },
     "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-17-1",
+    "ja": "ラーメンがたべたいです。",
+    "reading": "ラーメンがたべたいです。",
+    "register": "polite",
+    "en": "I want to eat ramen.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-17-2",
+    "ja": "お水がのみたいです。",
+    "reading": "おみずがのみたいです。",
+    "register": "polite",
+    "en": "I want to drink water.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-23-1",
+    "ja": "辛いですから、水をください。",
+    "reading": "からいですから、みずをください。",
+    "register": "polite",
+    "en": "It is spicy, so please give me water.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-23-2",
+    "ja": "ラーメンがすきですが、肉はたべません。",
+    "reading": "ラーメンがすきですが、にくはたべません。",
+    "register": "polite",
+    "en": "I like ramen, but I do not eat meat.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-18-1",
+    "ja": "いっしょに店へ行きましょう。",
+    "reading": "いっしょにみせへいきましょう。",
+    "register": "polite",
+    "en": "Let us go to the shop together.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-18-2",
+    "ja": "いっしょに服をみませんか。",
+    "reading": "いっしょにふくをみませんか。",
+    "register": "polite",
+    "en": "Would you like to look at clothes together?",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-21-1",
+    "ja": "服をかいに店へ行きます。",
+    "reading": "ふくをかいにみせへいきます。",
+    "register": "polite",
+    "en": "I go to the shop to buy clothes.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-21-2",
+    "ja": "写真をとりに神社へ行きます。",
+    "reading": "しゃしんをとりにじんじゃへいきます。",
+    "register": "polite",
+    "en": "I go to the shrine to take photos.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-20-1",
+    "ja": "ここで写真をとってもいいですか。",
+    "reading": "ここでしゃしんをとってもいいですか。",
+    "register": "polite",
+    "en": "May I take photos here?",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-20-2",
+    "ja": "ここに入ってはいけません。",
+    "reading": "ここにはいってはいけません。",
+    "register": "polite",
+    "en": "You must not enter here.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-25-1",
+    "ja": "このお寺は古いとおもいます。",
+    "reading": "このおてらはふるいとおもいます。",
+    "register": "polite",
+    "en": "I think this temple is old.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-25-2",
+    "ja": "あの店は新しいでしょう。",
+    "reading": "あのみせはあたらしいでしょう。",
+    "register": "polite",
+    "en": "That shop is probably new.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-22-1",
+    "ja": "この魚は寿司よりたかいです。",
+    "reading": "このさかなはすしよりたかいです。",
+    "register": "polite",
+    "en": "This fish is more expensive than sushi.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G5-22-2",
+    "ja": "こちらのほうが安いです。",
+    "reading": "こちらのほうがやすいです。",
+    "register": "polite",
+    "en": "This one is cheaper.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
   }
 ]

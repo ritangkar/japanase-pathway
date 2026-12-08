@@ -573,5 +573,180 @@
       "exercises": ["ex:G5-19-1"]
     },
     "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G5-17",
+    "pattern": "たいです",
+    "level": "N5",
+    "register": "polite",
+    "summary": "Says what you want to do.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "Verb stem + たい + です: たべたいです = \"I want to eat\"."
+      }
+    ],
+    "examples": ["sent:G5-17-1", "sent:G5-17-2"],
+    "firstScene": "D205",
+    "recycledIn": ["D206"],
+    "exercises": ["ex:G5-17-1"],
+    "trace": {
+      "stage": "S1",
+      "chapter": "CH02",
+      "destination": "D205",
+      "scenarios": ["sc:D205"],
+      "exercises": ["ex:G5-17-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G5-23",
+    "pattern": "から / が",
+    "level": "N5",
+    "register": "polite",
+    "summary": "から gives a reason; が at the end of a clause means \"but\".",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "辛いですから \"because it is spicy\"; すきですが \"I like it, but\"."
+      }
+    ],
+    "examples": ["sent:G5-23-1", "sent:G5-23-2"],
+    "firstScene": "D205",
+    "recycledIn": ["D206"],
+    "exercises": ["ex:G5-23-1"],
+    "trace": {
+      "stage": "S1",
+      "chapter": "CH02",
+      "destination": "D205",
+      "scenarios": ["sc:D205"],
+      "exercises": ["ex:G5-23-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G5-18",
+    "pattern": "ませんか / ましょう",
+    "level": "N5",
+    "register": "polite",
+    "summary": "Invites someone politely.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "ませんか is a soft invitation; ましょう is \"let us\"."
+      }
+    ],
+    "examples": ["sent:G5-18-1", "sent:G5-18-2"],
+    "firstScene": "D206",
+    "recycledIn": ["D207"],
+    "exercises": ["ex:G5-18-1"],
+    "trace": {
+      "stage": "S1",
+      "chapter": "CH02",
+      "destination": "D206",
+      "scenarios": ["sc:D206"],
+      "exercises": ["ex:G5-18-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G5-21",
+    "pattern": "に行く",
+    "level": "N5",
+    "register": "polite",
+    "summary": "Says the purpose of going somewhere.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "Verb stem + に + 行きます: 服をかいに行きます."
+      }
+    ],
+    "examples": ["sent:G5-21-1", "sent:G5-21-2"],
+    "firstScene": "D206",
+    "recycledIn": ["D207"],
+    "exercises": ["ex:G5-21-1"],
+    "trace": {
+      "stage": "S1",
+      "chapter": "CH02",
+      "destination": "D206",
+      "scenarios": ["sc:D206"],
+      "exercises": ["ex:G5-21-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G5-20",
+    "pattern": "てもいいです / てはいけません",
+    "level": "N5",
+    "register": "polite",
+    "summary": "Asks permission, and says something is not allowed.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "ても いいですか = may I; ては いけません = must not."
+      }
+    ],
+    "examples": ["sent:G5-20-1", "sent:G5-20-2"],
+    "firstScene": "D209",
+    "recycledIn": ["D211"],
+    "exercises": ["ex:G5-20-1"],
+    "trace": {
+      "stage": "S1",
+      "chapter": "CH02",
+      "destination": "D209",
+      "scenarios": ["sc:D209"],
+      "exercises": ["ex:G5-20-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G5-25",
+    "pattern": "と思います / でしょう",
+    "level": "N5",
+    "register": "polite",
+    "summary": "Gives an opinion or a guess.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "Plain form + と思います \"I think\". でしょう \"probably\"."
+      }
+    ],
+    "examples": ["sent:G5-25-1", "sent:G5-25-2"],
+    "firstScene": "D209",
+    "recycledIn": ["D213"],
+    "exercises": ["ex:G5-25-1"],
+    "trace": {
+      "stage": "S1",
+      "chapter": "CH02",
+      "destination": "D209",
+      "scenarios": ["sc:D209"],
+      "exercises": ["ex:G5-25-1"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "grammar:G5-22",
+    "pattern": "より / のほうが",
+    "level": "N5",
+    "register": "polite",
+    "summary": "Compares two things.",
+    "notes": [
+      {
+        "lang": "en",
+        "text": "A より B が … \"B is more … than A\"; Bのほうが … \"B is more …\"."
+      }
+    ],
+    "examples": ["sent:G5-22-1", "sent:G5-22-2"],
+    "firstScene": "D210",
+    "recycledIn": ["D211"],
+    "exercises": ["ex:G5-22-1"],
+    "trace": {
+      "stage": "S1",
+      "chapter": "CH02",
+      "destination": "D210",
+      "scenarios": ["sc:D210"],
+      "exercises": ["ex:G5-22-1"]
+    },
+    "reviewStatus": "unreviewed"
   }
 ]

@@ -5,12 +5,14 @@ export const META = {
   level: 'N5',
   packId: 'ch02-tokyo',
   version: '0.1.0',
-  title: 'Chapter 2: Discovering Tokyo (D201 to D203)',
+  title: 'Chapter 2: Discovering Tokyo (D201 to D210)',
 };
 const ADJ_I = { pos: ['adjective-i'] };
 const ADJ_NA = { pos: ['adjective-na'] };
 
-export const VOCAB = {
+import { VOCAB2, SENT2, GRAMMAR2 } from './ch02b-data.mjs';
+
+const VOCAB1 = {
   D201: [
     ['yoyaku', '予約', 'よやく', 'reservation', 'hotel'],
     ['heya', '部屋', 'へや', 'room', 'hotel'],
@@ -40,14 +42,6 @@ export const VOCAB = {
   ],
   D203: [
     ['sen2', '線', 'せん', 'line (railway)', 'station'],
-    [
-      'yuki',
-      '行き',
-      'ゆき',
-      'bound for',
-      'station',
-      { override: ['いき', 'IPAdic reads 行き as いき; on station boards it is ゆき'] },
-    ],
     ['norikae', '乗り換え', 'のりかえ', 'transfer', 'station'],
     ['kaisatsu', '改札', 'かいさつ', 'ticket gate', 'station'],
     ['higashiguchi', '東口', 'ひがしぐち', 'east exit', 'station'],
@@ -67,7 +61,7 @@ export const VOCAB = {
   ],
 };
 
-export const SENT = {
+const SENT1 = {
   'G5-24-1': [
     'チェックインしてから、部屋へいきます。',
     'チェックインしてから、へやへいきます。',
@@ -116,7 +110,7 @@ export const SENT = {
 };
 
 // id -> [pattern, summary, note, firstScene, recycledIn, [clozeText, options, answerIdx, distractorNote, wrongFeedback]]
-export const GRAMMAR = {
+const GRAMMAR1 = {
   'G5-24': [
     'てから / あとで',
     'Says what comes first and what comes next.',
@@ -258,3 +252,7 @@ export const GRAMMAR = {
     ],
   ],
 };
+
+export const VOCAB = { ...VOCAB1, ...VOCAB2 };
+export const SENT = { ...SENT1, ...SENT2 };
+export const GRAMMAR = { ...GRAMMAR1, ...GRAMMAR2 };

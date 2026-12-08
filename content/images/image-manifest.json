@@ -63,6 +63,55 @@
       "alt": "A station concourse with a line board, stairs and signs for the east, west and south exits.",
       "source": "original",
       "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:d204-shibuya",
+      "file": "images/d204-shibuya.svg",
+      "alt": "The Shibuya crossing seen from the station front, with a bronze dog statue beside a meeting spot.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:d205-ramen",
+      "file": "images/d205-ramen.svg",
+      "alt": "A ramen shop entrance with a ticket machine showing buttons for ramen, extra noodles and water.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:d206-harajuku",
+      "file": "images/d206-harajuku.svg",
+      "alt": "A narrow shopping street with racks of clothes, shoes and a price sign.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:d207-arcade",
+      "file": "images/d207-arcade.svg",
+      "alt": "A game arcade with a prize machine, a change machine and a staff member.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:d208-electronics",
+      "file": "images/d208-electronics.svg",
+      "alt": "An electronics store with cameras and laptops on shelves and a tax-free sign.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:d209-asakusa",
+      "file": "images/d209-asakusa.svg",
+      "alt": "The gate and path of a temple in Asakusa with a sign about photos.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:d210-market",
+      "file": "images/d210-market.svg",
+      "alt": "A market stall with fish on ice, sushi and rolled omelette on skewers.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
     }
   ]
 }

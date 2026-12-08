@@ -1,5 +1,7 @@
 // Scene data for Chapter 2 (D201 to D203). Format as in ch01-scenes.mjs.
-export const SCENES = {
+import { SCENES2 } from './ch02b-scenes.mjs';
+
+const SCENES1 = {
   D201: {
     title: 'Hotel check-in (Shinjuku)',
     image: ['img:d201-hotel', 'A hotel lobby with a reception desk, an elevator and a key on the counter.'],
@@ -173,3 +175,5 @@ export const SCENES = {
     ],
   },
 };
+
+export const SCENES = { ...SCENES1, ...SCENES2 };
