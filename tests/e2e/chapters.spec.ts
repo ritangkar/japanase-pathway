@@ -4,6 +4,7 @@ import { test, expect, type Page } from '@playwright/test';
 import { readFileSync } from 'node:fs';
 import AxeBuilder from '@axe-core/playwright';
 import { BASE, onboard } from './helpers';
+import { CAPSTONE_IDS } from '../../src/work/capstone';
 import { ANNOUNCEMENTS } from '../../src/work/announcements';
 import { SCENARIOS } from '../../src/work/emailScenarios';
 
@@ -190,6 +191,38 @@ async function playAnnouncements(page: Page) {
   }
 }
 
+async function playCapstone(page: Page) {
+  await page.goto(`${BASE}#/capstone`);
+  await expect(page.getByRole('heading', { name: 'A week in Japan' })).toBeVisible();
+  await page.getByRole('button', { name: 'Begin' }).click();
+  for (const id of CAPSTONE_IDS) {
+    const right = (sceneOf(id).dialogues[0]?.turns ?? []).flatMap((t) =>
+      (t.choices ?? []).filter((c) => c.correct).map((c) => c.ja),
+    );
+    for (let n = 0; n < 30; n++) {
+      if (await page.getByText(`Conversation ${CAPSTONE_IDS.indexOf(id) + 2} of 12`).isVisible()) break;
+      if (await page.getByRole('heading', { name: /Capstone passed|Not passed yet/ }).isVisible()) break;
+      let clicked = false;
+      for (const ja of right) {
+        const b = page.getByRole('button', { name: ja, exact: true });
+        if ((await b.count()) > 0) {
+          await b.click();
+          clicked = true;
+          break;
+        }
+      }
+      if (!clicked) await page.getByRole('button', { name: 'Continue' }).click();
+    }
+    // no hints: no English line is ever shown during a conversation
+    await expect(page.getByText('Good reply.')).toHaveCount(0);
+  }
+  await expect(page.getByRole('heading', { name: 'Capstone passed' })).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+  expect(
+    (await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze()).violations,
+  ).toEqual([]);
+}
+
 async function playEmailComposer(page: Page) {
   await page.goto(`${BASE}#/work/email`);
   await expect(page.getByRole('heading', { name: 'Email composer' })).toBeVisible();
@@ -251,13 +284,21 @@ test('later chapters unlock from real evidence and their scenes play', async ({ 
   await playScene(page, 'D601');
   await playEmailComposer(page);
   await playAnnouncements(page);
-  // Professional lane: P01 opened with the Chapter 1 gate, and plays like any scene.
-  await downloadFor(page, /P01 Introducing yourself professionally/);
-  await playScene(page, 'P01');
-  // A module behind a gate that is not passed stays locked.
+  // Before the Chapter 6 gate is passed, P14 and the capstone stay closed.
   await page.goto(`${BASE}#/journey`);
   await page.getByRole('button', { name: /P14 Presenting and Q&A/ }).click();
   await expect(page.getByText('Pass the Living in Japan (added by design decision) gate first.')).toBeVisible();
+  await page.goto(`${BASE}#/capstone`);
+  await expect(page.getByText(/opens with destination D612/)).toBeVisible();
+  await seedChapter(page, 6);
+  await playCapstone(page);
+  // Professional lane: P01 opened with the Chapter 1 gate, and plays like any scene.
+  await downloadFor(page, /P01 Introducing yourself professionally/);
+  await playScene(page, 'P01');
+  // P14 opened with the Chapter 6 gate that the seed just passed (it was locked before).
+  await page.goto(`${BASE}#/journey`);
+  await page.getByRole('button', { name: /P14 Presenting and Q&A/ }).click();
+  await expect(page.getByRole('link', { name: 'Start scene' })).toBeVisible();
 });
 
 // Plays every authored scene (66 destinations and 14 professional modules). About ten minutes, so it runs on demand:

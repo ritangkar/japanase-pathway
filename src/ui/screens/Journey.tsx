@@ -134,6 +134,16 @@ export function Journey() {
             </a>
           </section>
         ))}
+        <a class="card" style={{ display: 'block', textDecoration: 'none', color: 'inherit' }} href="#/capstone">
+          <strong>Capstone: a week in Japan</strong>
+          <span class="muted small">
+            {' '}
+            ·{' '}
+            {states.value['D612'] && states.value['D612'] !== 'locked'
+              ? 'twelve unaided conversations'
+              : 'opens with destination D612'}
+          </span>
+        </a>
         <section aria-labelledby="h-prof">
           <h2 id="h-prof">Professional Japanese</h2>
           <p class="muted small">

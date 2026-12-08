@@ -5,6 +5,7 @@ import { TabBar, Toast } from './ui/components';
 import { Onboarding } from './ui/screens/Onboarding';
 import { Today } from './ui/screens/Today';
 import { Announcements } from './ui/screens/Announcements';
+import { Capstone } from './ui/screens/Capstone';
 import { Email } from './ui/screens/Email';
 import { Journey } from './ui/screens/Journey';
 import { Scene } from './ui/screens/Scene';
@@ -67,6 +68,7 @@ function Screen() {
     return b ? <KanjiDetail ch={decodeURIComponent(b)} /> : <KanjiList />;
   }
   if (a === 'work' && b === 'email') return <Email />;
+  if (a === 'capstone') return <Capstone />;
   if (a === 'lab' && b === 'announcements') return <Announcements />;
   if (a === 'lab') return <ListeningLab />;
   if (a === 'mock') return <Mock />;
