@@ -1631,6 +1631,489 @@
       "source": "KanjiVG",
       "licence": "LIC-KANJIVG",
       "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:d501-school",
+      "file": "images/d501-school.svg",
+      "alt": "A classroom with a whiteboard, desks and a teacher greeting a new student.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:d502-fudousan",
+      "file": "images/d502-fudousan.svg",
+      "alt": "A real estate counter with a list of rooms, rents and deposits.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:d503-kuyakusho",
+      "file": "images/d503-kuyakusho.svg",
+      "alt": "A ward office hall with a queue-ticket machine and numbered service windows.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:d504-byouin",
+      "file": "images/d504-byouin.svg",
+      "alt": "A clinic reception desk with an insurance card and a thermometer.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:d505-yakkyoku",
+      "file": "images/d505-yakkyoku.svg",
+      "alt": "A pharmacy counter with a prescription slip and medicine bags.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:d506-ginkou",
+      "file": "images/d506-ginkou.svg",
+      "alt": "A bank counter with a passbook, a form and a fee notice.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:d507-denwa",
+      "file": "images/d507-denwa.svg",
+      "alt": "A person on the phone writing down an appointment time.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:d508-jishin",
+      "file": "images/d508-jishin.svg",
+      "alt": "An evacuation drill with a green emergency-exit sign.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:d509-tomodachi",
+      "file": "images/d509-tomodachi.svg",
+      "alt": "A home entrance where a host welcomes a guest in slippers.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:d510-nyuusu",
+      "file": "images/d510-nyuusu.svg",
+      "alt": "A news desk with a weather map showing a typhoon.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:d511-toshokan",
+      "file": "images/d511-toshokan.svg",
+      "alt": "A library counter with returned books and a newspaper rack.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:d512-hakone",
+      "file": "images/d512-hakone.svg",
+      "alt": "A ropeway station and an outdoor hot-spring sign beside a mountain.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:d513-sapporo",
+      "file": "images/d513-sapporo.svg",
+      "alt": "A snowy street with a snow sculpture and people in coats and gloves.",
+      "source": "original",
+      "licence": "LIC-ORIGINAL"
+    },
+    {
+      "id": "img:kvg-06821",
+      "file": "kanji-strokes/06821.svg",
+      "alt": "Stroke order of 校, 10 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-05148",
+      "file": "kanji-strokes/05148.svg",
+      "alt": "Stroke order of 先, 6 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-05bbf",
+      "file": "kanji-strokes/05bbf.svg",
+      "alt": "Stroke order of 宿, 11 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-0984c",
+      "file": "kanji-strokes/0984c.svg",
+      "alt": "Stroke order of 題, 18 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-06388",
+      "file": "kanji-strokes/06388.svg",
+      "alt": "Stroke order of 授, 11 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-0696d",
+      "file": "kanji-strokes/0696d.svg",
+      "alt": "Stroke order of 業, 13 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-06559",
+      "file": "kanji-strokes/06559.svg",
+      "alt": "Stroke order of 教, 11 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-05ba4",
+      "file": "kanji-strokes/05ba4.svg",
+      "alt": "Stroke order of 室, 9 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-09045",
+      "file": "kanji-strokes/09045.svg",
+      "alt": "Stroke order of 遅, 12 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-05bb6",
+      "file": "kanji-strokes/05bb6.svg",
+      "alt": "Stroke order of 家, 10 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-0533a",
+      "file": "kanji-strokes/0533a.svg",
+      "alt": "Stroke order of 区, 4 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-05f79",
+      "file": "kanji-strokes/05f79.svg",
+      "alt": "Stroke order of 役, 7 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-04f4f",
+      "file": "kanji-strokes/04f4f.svg",
+      "alt": "Stroke order of 住, 7 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-06c11",
+      "file": "kanji-strokes/06c11.svg",
+      "alt": "Stroke order of 民, 5 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-04fdd",
+      "file": "kanji-strokes/04fdd.svg",
+      "alt": "Stroke order of 保, 9 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-0967a",
+      "file": "kanji-strokes/0967a.svg",
+      "alt": "Stroke order of 険, 11 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-0756a",
+      "file": "kanji-strokes/0756a.svg",
+      "alt": "Stroke order of 番, 12 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-053f7",
+      "file": "kanji-strokes/053f7.svg",
+      "alt": "Stroke order of 号, 5 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-066f8",
+      "file": "kanji-strokes/066f8.svg",
+      "alt": "Stroke order of 書, 10 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-075c5",
+      "file": "kanji-strokes/075c5.svg",
+      "alt": "Stroke order of 病, 10 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-09662",
+      "file": "kanji-strokes/09662.svg",
+      "alt": "Stroke order of 院, 10 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-0982d",
+      "file": "kanji-strokes/0982d.svg",
+      "alt": "Stroke order of 頭, 16 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-075db",
+      "file": "kanji-strokes/075db.svg",
+      "alt": "Stroke order of 痛, 12 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-085ac",
+      "file": "kanji-strokes/085ac.svg",
+      "alt": "Stroke order of 薬, 16 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-098f2",
+      "file": "kanji-strokes/098f2.svg",
+      "alt": "Stroke order of 飲, 12 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-09280",
+      "file": "kanji-strokes/09280.svg",
+      "alt": "Stroke order of 銀, 14 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-08a71",
+      "file": "kanji-strokes/08a71.svg",
+      "alt": "Stroke order of 話, 13 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-078ba",
+      "file": "kanji-strokes/078ba.svg",
+      "alt": "Stroke order of 確, 15 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-08a8d",
+      "file": "kanji-strokes/08a8d.svg",
+      "alt": "Stroke order of 認, 14 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-05730",
+      "file": "kanji-strokes/05730.svg",
+      "alt": "Stroke order of 地, 6 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-09707",
+      "file": "kanji-strokes/09707.svg",
+      "alt": "Stroke order of 震, 15 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-0706b",
+      "file": "kanji-strokes/0706b.svg",
+      "alt": "Stroke order of 火, 4 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-053cb",
+      "file": "kanji-strokes/053cb.svg",
+      "alt": "Stroke order of 友, 4 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-09054",
+      "file": "kanji-strokes/09054.svg",
+      "alt": "Stroke order of 達, 12 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-0610f",
+      "file": "kanji-strokes/0610f.svg",
+      "alt": "Stroke order of 意, 13 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-0697d",
+      "file": "kanji-strokes/0697d.svg",
+      "alt": "Stroke order of 楽, 13 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-0767a",
+      "file": "kanji-strokes/0767a.svg",
+      "alt": "Stroke order of 発, 9 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-08868",
+      "file": "kanji-strokes/08868.svg",
+      "alt": "Stroke order of 表, 8 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-05897",
+      "file": "kanji-strokes/05897.svg",
+      "alt": "Stroke order of 増, 14 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-06e1b",
+      "file": "kanji-strokes/06e1b.svg",
+      "alt": "Stroke order of 減, 12 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-053f0",
+      "file": "kanji-strokes/053f0.svg",
+      "alt": "Stroke order of 台, 5 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-098a8",
+      "file": "kanji-strokes/098a8.svg",
+      "alt": "Stroke order of 風, 9 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-0539f",
+      "file": "kanji-strokes/0539f.svg",
+      "alt": "Stroke order of 原, 10 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-056e0",
+      "file": "kanji-strokes/056e0.svg",
+      "alt": "Stroke order of 因, 6 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-056f3",
+      "file": "kanji-strokes/056f3.svg",
+      "alt": "Stroke order of 図, 7 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-0805e",
+      "file": "kanji-strokes/0805e.svg",
+      "alt": "Stroke order of 聞, 14 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-08a18",
+      "file": "kanji-strokes/08a18.svg",
+      "alt": "Stroke order of 記, 10 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-08fd4",
+      "file": "kanji-strokes/08fd4.svg",
+      "alt": "Stroke order of 返, 7 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
+    },
+    {
+      "id": "img:kvg-096ea",
+      "file": "kanji-strokes/096ea.svg",
+      "alt": "Stroke order of 雪, 11 strokes",
+      "source": "KanjiVG",
+      "licence": "LIC-KANJIVG",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, CC BY-SA 3.0"
     }
   ]
 }

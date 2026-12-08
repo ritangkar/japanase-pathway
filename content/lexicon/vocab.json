@@ -8682,5 +8682,2200 @@
       "skills": ["recognise", "recall"]
     },
     "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:gakkou",
+    "schemaVersion": "1.0.0",
+    "surface": "学校",
+    "reading": "がっこう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "school",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "school"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D501",
+      "scenarios": ["sc:D501"],
+      "exercises": ["ex:D501-gakkou"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:sensei",
+    "schemaVersion": "1.0.0",
+    "surface": "先生",
+    "reading": "せんせい",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "school",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "teacher"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D501",
+      "scenarios": ["sc:D501"],
+      "exercises": ["ex:D501-sensei"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:shukudai",
+    "schemaVersion": "1.0.0",
+    "surface": "宿題",
+    "reading": "しゅくだい",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "school",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "homework"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D501",
+      "scenarios": ["sc:D501"],
+      "exercises": ["ex:D501-shukudai"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:jugyou",
+    "schemaVersion": "1.0.0",
+    "surface": "授業",
+    "reading": "じゅぎょう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "school",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "class; lesson"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D501",
+      "scenarios": ["sc:D501"],
+      "exercises": ["ex:D501-jugyou"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kyoushitsu",
+    "schemaVersion": "1.0.0",
+    "surface": "教室",
+    "reading": "きょうしつ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "school",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "classroom"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D501",
+      "scenarios": ["sc:D501"],
+      "exercises": ["ex:D501-kyoushitsu"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:jikoshoukai",
+    "schemaVersion": "1.0.0",
+    "surface": "自己紹介",
+    "reading": "じこしょうかい",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "school",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "self-introduction"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D501",
+      "scenarios": ["sc:D501"],
+      "exercises": ["ex:D501-jikoshoukai"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:chikoku",
+    "schemaVersion": "1.0.0",
+    "surface": "遅刻",
+    "reading": "ちこく",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "school",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "being late"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D501",
+      "scenarios": ["sc:D501"],
+      "exercises": ["ex:D501-chikoku"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:fudousan",
+    "schemaVersion": "1.0.0",
+    "surface": "不動産",
+    "reading": "ふどうさん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "housing",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "real estate agency"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D502",
+      "scenarios": ["sc:D502"],
+      "exercises": ["ex:D502-fudousan"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:yachin",
+    "schemaVersion": "1.0.0",
+    "surface": "家賃",
+    "reading": "やちん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "housing",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "rent"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D502",
+      "scenarios": ["sc:D502"],
+      "exercises": ["ex:D502-yachin"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:shikikin",
+    "schemaVersion": "1.0.0",
+    "surface": "敷金",
+    "reading": "しききん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "housing",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "security deposit"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D502",
+      "scenarios": ["sc:D502"],
+      "exercises": ["ex:D502-shikikin"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:reikin",
+    "schemaVersion": "1.0.0",
+    "surface": "礼金",
+    "reading": "れいきん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "housing",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "key money"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D502",
+      "scenarios": ["sc:D502"],
+      "exercises": ["ex:D502-reikin"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:keiyaku",
+    "schemaVersion": "1.0.0",
+    "surface": "契約",
+    "reading": "けいやく",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "housing",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "contract"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D502",
+      "scenarios": ["sc:D502"],
+      "exercises": ["ex:D502-keiyaku"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:jouken",
+    "schemaVersion": "1.0.0",
+    "surface": "条件",
+    "reading": "じょうけん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "housing",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "condition; terms"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D502",
+      "scenarios": ["sc:D502"],
+      "exercises": ["ex:D502-jouken"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kuyakusho",
+    "schemaVersion": "1.0.0",
+    "surface": "区役所",
+    "reading": "くやくしょ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "office",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "ward office"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D503",
+      "scenarios": ["sc:D503"],
+      "exercises": ["ex:D503-kuyakusho"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:juumin",
+    "schemaVersion": "1.0.0",
+    "surface": "住民登録",
+    "reading": "じゅうみんとうろく",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "office",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "resident registration"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D503",
+      "scenarios": ["sc:D503"],
+      "exercises": ["ex:D503-juumin"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:hoken",
+    "schemaVersion": "1.0.0",
+    "surface": "保険",
+    "reading": "ほけん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "office",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "insurance"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D503",
+      "scenarios": ["sc:D503"],
+      "exercises": ["ex:D503-hoken"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:bangoufuda",
+    "schemaVersion": "1.0.0",
+    "surface": "番号札",
+    "reading": "ばんごうふだ",
+    "readingOverride": {
+      "analyser": "ばんごうさつ",
+      "reason": "IPAdic prefers さつ; a queue ticket is ふだ"
+    },
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "office",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "queue ticket"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D503",
+      "scenarios": ["sc:D503"],
+      "exercises": ["ex:D503-bangoufuda"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:shorui",
+    "schemaVersion": "1.0.0",
+    "surface": "書類",
+    "reading": "しょるい",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "office",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "documents"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D503",
+      "scenarios": ["sc:D503"],
+      "exercises": ["ex:D503-shorui"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:zairyuu",
+    "schemaVersion": "1.0.0",
+    "surface": "在留カード",
+    "reading": "ざいりゅうカード",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "office",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "residence card"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D503",
+      "scenarios": ["sc:D503"],
+      "exercises": ["ex:D503-zairyuu"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:madoguchi",
+    "schemaVersion": "1.0.0",
+    "surface": "窓口",
+    "reading": "まどぐち",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "office",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "service window"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D503",
+      "scenarios": ["sc:D503"],
+      "exercises": ["ex:D503-madoguchi"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:byouin",
+    "schemaVersion": "1.0.0",
+    "surface": "病院",
+    "reading": "びょういん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "health",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "hospital; clinic"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D504",
+      "scenarios": ["sc:D504"],
+      "exercises": ["ex:D504-byouin"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:netsu",
+    "schemaVersion": "1.0.0",
+    "surface": "熱",
+    "reading": "ねつ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "health",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "fever"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D504",
+      "scenarios": ["sc:D504"],
+      "exercises": ["ex:D504-netsu"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:atama",
+    "schemaVersion": "1.0.0",
+    "surface": "頭",
+    "reading": "あたま",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "health",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "head"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D504",
+      "scenarios": ["sc:D504"],
+      "exercises": ["ex:D504-atama"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:itai",
+    "schemaVersion": "1.0.0",
+    "surface": "痛い",
+    "reading": "いたい",
+    "pos": ["adjective-i"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "health",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "painful"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D504",
+      "scenarios": ["sc:D504"],
+      "exercises": ["ex:D504-itai"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kusuri",
+    "schemaVersion": "1.0.0",
+    "surface": "薬",
+    "reading": "くすり",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "health",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "medicine"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D504",
+      "scenarios": ["sc:D504"],
+      "exercises": ["ex:D504-kusuri"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:hokenshou",
+    "schemaVersion": "1.0.0",
+    "surface": "保険証",
+    "reading": "ほけんしょう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "health",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "insurance card"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D504",
+      "scenarios": ["sc:D504"],
+      "exercises": ["ex:D504-hokenshou"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:shinsatsu",
+    "schemaVersion": "1.0.0",
+    "surface": "診察",
+    "reading": "しんさつ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "health",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "medical examination"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D504",
+      "scenarios": ["sc:D504"],
+      "exercises": ["ex:D504-shinsatsu"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:yakkyoku",
+    "schemaVersion": "1.0.0",
+    "surface": "薬局",
+    "reading": "やっきょく",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "health",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "pharmacy"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D505",
+      "scenarios": ["sc:D505"],
+      "exercises": ["ex:D505-yakkyoku"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:shohousen",
+    "schemaVersion": "1.0.0",
+    "surface": "処方箋",
+    "reading": "しょほうせん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "health",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "prescription"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D505",
+      "scenarios": ["sc:D505"],
+      "exercises": ["ex:D505-shohousen"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:nomu",
+    "schemaVersion": "1.0.0",
+    "surface": "飲む",
+    "reading": "のむ",
+    "pos": ["verb"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "action",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "to drink; to take (medicine)"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D505",
+      "scenarios": ["sc:D505"],
+      "exercises": ["ex:D505-nomu"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:shokugo",
+    "schemaVersion": "1.0.0",
+    "surface": "食後",
+    "reading": "しょくご",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "health",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "after meals"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D505",
+      "scenarios": ["sc:D505"],
+      "exercises": ["ex:D505-shokugo"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:fukusayou",
+    "schemaVersion": "1.0.0",
+    "surface": "副作用",
+    "reading": "ふくさよう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "health",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "side effect"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D505",
+      "scenarios": ["sc:D505"],
+      "exercises": ["ex:D505-fukusayou"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:nemui",
+    "schemaVersion": "1.0.0",
+    "surface": "眠い",
+    "reading": "ねむい",
+    "pos": ["adjective-i"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "health",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "sleepy"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D505",
+      "scenarios": ["sc:D505"],
+      "exercises": ["ex:D505-nemui"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:ginkou",
+    "schemaVersion": "1.0.0",
+    "surface": "銀行",
+    "reading": "ぎんこう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "money",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "bank"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D506",
+      "scenarios": ["sc:D506"],
+      "exercises": ["ex:D506-ginkou"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kouza",
+    "schemaVersion": "1.0.0",
+    "surface": "口座",
+    "reading": "こうざ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "money",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "bank account"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D506",
+      "scenarios": ["sc:D506"],
+      "exercises": ["ex:D506-kouza"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:tsuuchou",
+    "schemaVersion": "1.0.0",
+    "surface": "通帳",
+    "reading": "つうちょう",
+    "readingOverride": {
+      "analyser": "かよいちょう",
+      "reason": "IPAdic reads 通い帳; a bank passbook is つうちょう"
+    },
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "money",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "passbook"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D506",
+      "scenarios": ["sc:D506"],
+      "exercises": ["ex:D506-tsuuchou"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:yuubinkyoku",
+    "schemaVersion": "1.0.0",
+    "surface": "郵便局",
+    "reading": "ゆうびんきょく",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "money",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "post office"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D506",
+      "scenarios": ["sc:D506"],
+      "exercises": ["ex:D506-yuubinkyoku"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:tesuuryou",
+    "schemaVersion": "1.0.0",
+    "surface": "手数料",
+    "reading": "てすうりょう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "money",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "fee"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D506",
+      "scenarios": ["sc:D506"],
+      "exercises": ["ex:D506-tesuuryou"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:todoku",
+    "schemaVersion": "1.0.0",
+    "surface": "届く",
+    "reading": "とどく",
+    "pos": ["verb"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "action",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "to arrive; to be delivered"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D506",
+      "scenarios": ["sc:D506"],
+      "exercises": ["ex:D506-todoku"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:denwa",
+    "schemaVersion": "1.0.0",
+    "surface": "電話",
+    "reading": "でんわ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "phone",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "telephone"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D507",
+      "scenarios": ["sc:D507"],
+      "exercises": ["ex:D507-denwa"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:bangou",
+    "schemaVersion": "1.0.0",
+    "surface": "番号",
+    "reading": "ばんごう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "phone",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "number"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D507",
+      "scenarios": ["sc:D507"],
+      "exercises": ["ex:D507-bangou"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kakunin",
+    "schemaVersion": "1.0.0",
+    "surface": "確認",
+    "reading": "かくにん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "phone",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "confirmation"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D507",
+      "scenarios": ["sc:D507"],
+      "exercises": ["ex:D507-kakunin"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:tantou",
+    "schemaVersion": "1.0.0",
+    "surface": "担当",
+    "reading": "たんとう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "phone",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "person in charge"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D507",
+      "scenarios": ["sc:D507"],
+      "exercises": ["ex:D507-tantou"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:orikaeshi",
+    "schemaVersion": "1.0.0",
+    "surface": "折り返し",
+    "reading": "おりかえし",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "phone",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "calling back"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D507",
+      "scenarios": ["sc:D507"],
+      "exercises": ["ex:D507-orikaeshi"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:ukagau",
+    "schemaVersion": "1.0.0",
+    "surface": "伺う",
+    "reading": "うかがう",
+    "pos": ["verb"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "action",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "to visit; to ask (humble)"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D507",
+      "scenarios": ["sc:D507"],
+      "exercises": ["ex:D507-ukagau"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:jishin",
+    "schemaVersion": "1.0.0",
+    "surface": "地震",
+    "reading": "じしん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "emergency",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "earthquake"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D508",
+      "scenarios": ["sc:D508"],
+      "exercises": ["ex:D508-jishin"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:hinan",
+    "schemaVersion": "1.0.0",
+    "surface": "避難",
+    "reading": "ひなん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "emergency",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "evacuation"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D508",
+      "scenarios": ["sc:D508"],
+      "exercises": ["ex:D508-hinan"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:hijouguchi",
+    "schemaVersion": "1.0.0",
+    "surface": "非常口",
+    "reading": "ひじょうぐち",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "emergency",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "emergency exit"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D508",
+      "scenarios": ["sc:D508"],
+      "exercises": ["ex:D508-hijouguchi"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kaji",
+    "schemaVersion": "1.0.0",
+    "surface": "火事",
+    "reading": "かじ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "emergency",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "fire"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D508",
+      "scenarios": ["sc:D508"],
+      "exercises": ["ex:D508-kaji"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kyuukyuusha",
+    "schemaVersion": "1.0.0",
+    "surface": "救急車",
+    "reading": "きゅうきゅうしゃ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "emergency",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "ambulance"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D508",
+      "scenarios": ["sc:D508"],
+      "exercises": ["ex:D508-kyuukyuusha"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:keisatsu",
+    "schemaVersion": "1.0.0",
+    "surface": "警察",
+    "reading": "けいさつ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "emergency",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "police"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D508",
+      "scenarios": ["sc:D508"],
+      "exercises": ["ex:D508-keisatsu"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:tomodachi",
+    "schemaVersion": "1.0.0",
+    "surface": "友達",
+    "reading": "ともだち",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "people",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "friend"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D509",
+      "scenarios": ["sc:D509"],
+      "exercises": ["ex:D509-tomodachi"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:iken",
+    "schemaVersion": "1.0.0",
+    "surface": "意見",
+    "reading": "いけん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "people",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "opinion"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D509",
+      "scenarios": ["sc:D509"],
+      "exercises": ["ex:D509-iken"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:tanoshimi",
+    "schemaVersion": "1.0.0",
+    "surface": "楽しみ",
+    "reading": "たのしみ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "people",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "something to look forward to"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D509",
+      "scenarios": ["sc:D509"],
+      "exercises": ["ex:D509-tanoshimi"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:zannen",
+    "schemaVersion": "1.0.0",
+    "surface": "残念",
+    "reading": "ざんねん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "people",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "regrettable"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D509",
+      "scenarios": ["sc:D509"],
+      "exercises": ["ex:D509-zannen"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:shoutai",
+    "schemaVersion": "1.0.0",
+    "surface": "招待",
+    "reading": "しょうたい",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "people",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "invitation"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D509",
+      "scenarios": ["sc:D509"],
+      "exercises": ["ex:D509-shoutai"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kansou",
+    "schemaVersion": "1.0.0",
+    "surface": "感想",
+    "reading": "かんそう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "people",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "impression; comment"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D509",
+      "scenarios": ["sc:D509"],
+      "exercises": ["ex:D509-kansou"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:nyuusu",
+    "schemaVersion": "1.0.0",
+    "surface": "ニュース",
+    "reading": "ニュース",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "news",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "news"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D510",
+      "scenarios": ["sc:D510"],
+      "exercises": ["ex:D510-nyuusu"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:happyou",
+    "schemaVersion": "1.0.0",
+    "surface": "発表",
+    "reading": "はっぴょう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "news",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "announcement"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D510",
+      "scenarios": ["sc:D510"],
+      "exercises": ["ex:D510-happyou"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:fueru",
+    "schemaVersion": "1.0.0",
+    "surface": "増える",
+    "reading": "ふえる",
+    "pos": ["verb"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "action",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "to increase"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D510",
+      "scenarios": ["sc:D510"],
+      "exercises": ["ex:D510-fueru"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:heru",
+    "schemaVersion": "1.0.0",
+    "surface": "減る",
+    "reading": "へる",
+    "pos": ["verb"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "action",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "to decrease"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D510",
+      "scenarios": ["sc:D510"],
+      "exercises": ["ex:D510-heru"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:taifuu",
+    "schemaVersion": "1.0.0",
+    "surface": "台風",
+    "reading": "たいふう",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "news",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "typhoon"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D510",
+      "scenarios": ["sc:D510"],
+      "exercises": ["ex:D510-taifuu"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:genin",
+    "schemaVersion": "1.0.0",
+    "surface": "原因",
+    "reading": "げんいん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "news",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "cause"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D510",
+      "scenarios": ["sc:D510"],
+      "exercises": ["ex:D510-genin"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:toshokan",
+    "schemaVersion": "1.0.0",
+    "surface": "図書館",
+    "reading": "としょかん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "reading",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "library"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D511",
+      "scenarios": ["sc:D511"],
+      "exercises": ["ex:D511-toshokan"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:honya",
+    "schemaVersion": "1.0.0",
+    "surface": "本屋",
+    "reading": "ほんや",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "reading",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "bookshop"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D511",
+      "scenarios": ["sc:D511"],
+      "exercises": ["ex:D511-honya"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:shinbun",
+    "schemaVersion": "1.0.0",
+    "surface": "新聞",
+    "reading": "しんぶん",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "reading",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "newspaper"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D511",
+      "scenarios": ["sc:D511"],
+      "exercises": ["ex:D511-shinbun"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kiji",
+    "schemaVersion": "1.0.0",
+    "surface": "記事",
+    "reading": "きじ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "reading",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "article"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D511",
+      "scenarios": ["sc:D511"],
+      "exercises": ["ex:D511-kiji"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kashidashi",
+    "schemaVersion": "1.0.0",
+    "surface": "貸し出し",
+    "reading": "かしだし",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "reading",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "lending"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D511",
+      "scenarios": ["sc:D511"],
+      "exercises": ["ex:D511-kashidashi"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:kaesu",
+    "schemaVersion": "1.0.0",
+    "surface": "返す",
+    "reading": "かえす",
+    "pos": ["verb"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "action",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "to return"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D511",
+      "scenarios": ["sc:D511"],
+      "exercises": ["ex:D511-kaesu"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:hakone",
+    "schemaVersion": "1.0.0",
+    "surface": "箱根",
+    "reading": "はこね",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "place",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "Hakone"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D512",
+      "scenarios": ["sc:D512"],
+      "exercises": ["ex:D512-hakone"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:rotenburo",
+    "schemaVersion": "1.0.0",
+    "surface": "露天風呂",
+    "reading": "ろてんぶろ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "hotel",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "open-air bath"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D512",
+      "scenarios": ["sc:D512"],
+      "exercises": ["ex:D512-rotenburo"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:nyuuyoku",
+    "schemaVersion": "1.0.0",
+    "surface": "入浴",
+    "reading": "にゅうよく",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "hotel",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "bathing"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D512",
+      "scenarios": ["sc:D512"],
+      "exercises": ["ex:D512-nyuuyoku"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:roopuweei",
+    "schemaVersion": "1.0.0",
+    "surface": "ロープウェイ",
+    "reading": "ロープウェイ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "train",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "ropeway"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D512",
+      "scenarios": ["sc:D512"],
+      "exercises": ["ex:D512-roopuweei"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:furiipasu",
+    "schemaVersion": "1.0.0",
+    "surface": "フリーパス",
+    "reading": "フリーパス",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "train",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "free pass"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D512",
+      "scenarios": ["sc:D512"],
+      "exercises": ["ex:D512-furiipasu"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:onsentamago",
+    "schemaVersion": "1.0.0",
+    "surface": "温泉卵",
+    "reading": "おんせんたまご",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "food",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "hot-spring egg"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D512",
+      "scenarios": ["sc:D512"],
+      "exercises": ["ex:D512-onsentamago"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:sapporo",
+    "schemaVersion": "1.0.0",
+    "surface": "札幌",
+    "reading": "さっぽろ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "place",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "Sapporo"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D513",
+      "scenarios": ["sc:D513"],
+      "exercises": ["ex:D513-sapporo"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:yuki",
+    "schemaVersion": "1.0.0",
+    "surface": "雪",
+    "reading": "ゆき",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "nature",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "snow"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D513",
+      "scenarios": ["sc:D513"],
+      "exercises": ["ex:D513-yuki"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:yukimatsuri",
+    "schemaVersion": "1.0.0",
+    "surface": "雪まつり",
+    "reading": "ゆきまつり",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "nature",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "snow festival"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D513",
+      "scenarios": ["sc:D513"],
+      "exercises": ["ex:D513-yukimatsuri"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:fubuki",
+    "schemaVersion": "1.0.0",
+    "surface": "吹雪",
+    "reading": "ふぶき",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "nature",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "snowstorm"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D513",
+      "scenarios": ["sc:D513"],
+      "exercises": ["ex:D513-fubuki"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:tebukuro",
+    "schemaVersion": "1.0.0",
+    "surface": "手袋",
+    "reading": "てぶくろ",
+    "pos": ["noun"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "clothing",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "gloves"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D513",
+      "scenarios": ["sc:D513"],
+      "exercises": ["ex:D513-tebukuro"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "vocab:atatakai",
+    "schemaVersion": "1.0.0",
+    "surface": "温かい",
+    "reading": "あたたかい",
+    "pos": ["adjective-i"],
+    "register": "neutral",
+    "level": "N3",
+    "category": "adjective",
+    "glosses": [
+      {
+        "lang": "en",
+        "text": "warm (to the touch)"
+      }
+    ],
+    "trace": {
+      "stage": "S3",
+      "chapter": "CH05",
+      "destination": "D513",
+      "scenarios": ["sc:D513"],
+      "exercises": ["ex:D513-atatakai"]
+    },
+    "review": {
+      "skills": ["recognise", "recall"]
+    },
+    "reviewStatus": "unreviewed"
   }
 ]

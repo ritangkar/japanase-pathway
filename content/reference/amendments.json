@@ -21,6 +21,10 @@
     "G4-04": {
       "to": "D407",
       "reason": "Same as G4-03."
+    },
+    "G3-17": {
+      "to": "D509",
+      "reason": "The chapter's own D509 grammar list includes G3-17; the table puts it in D512, which only reuses it."
     }
   }
 }

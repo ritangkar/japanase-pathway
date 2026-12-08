@@ -1329,5 +1329,753 @@
       "licence": "LIC-ORIGINAL"
     },
     "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-01-1",
+    "ja": "この学校では、授業の前に自己紹介をすることになっています。",
+    "reading": "このがっこうでは、じゅぎょうのまえにじこしょうかいをすることになっています。",
+    "register": "polite",
+    "en": "At this school, you are supposed to introduce yourself before class.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-01-2",
+    "ja": "わたしは、まいあさ、あるくことにしています。",
+    "reading": "わたしは、まいあさ、あるくことにしています。",
+    "register": "polite",
+    "en": "I make a point of walking every morning.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-04-1",
+    "ja": "いま、宿題を出したところです。",
+    "reading": "いま、しゅくだいをだしたところです。",
+    "register": "polite",
+    "en": "I have just handed in my homework.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-04-2",
+    "ja": "いま、ごはんをたべたばかりです。",
+    "reading": "いま、ごはんをたべたばかりです。",
+    "register": "polite",
+    "en": "I have only just eaten.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-13-1",
+    "ja": "わたしは、まいにち、宿題をさせられます。",
+    "reading": "わたしは、まいにち、しゅくだいをさせられます。",
+    "register": "polite",
+    "en": "I am made to do homework every day.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-13-2",
+    "ja": "ともだちに、おさけをのまされました。",
+    "reading": "ともだちに、おさけをのまされました。",
+    "register": "polite",
+    "en": "I was made to drink by my friend.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-02-1",
+    "ja": "家賃が安いわけではありません。",
+    "reading": "やちんがやすいわけではありません。",
+    "register": "polite",
+    "en": "It is not that the rent is cheap.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-02-2",
+    "ja": "ずっとここにすんでいますから、くわしいわけです。",
+    "reading": "ずっとここにすんでいますから、くわしいわけです。",
+    "register": "polite",
+    "en": "I have lived here a long time, so naturally I know it well.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-03-1",
+    "ja": "きょうはやすみですから、店があいているはずがありません。",
+    "reading": "きょうはやすみですから、みせがあいているはずがありません。",
+    "register": "polite",
+    "en": "It is a holiday, so the shop cannot possibly be open.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-03-2",
+    "ja": "もうすぐ、つくはずです。",
+    "reading": "もうすぐ、つくはずです。",
+    "register": "polite",
+    "en": "It should arrive soon.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-06-1",
+    "ja": "留学生として、日本にきました。",
+    "reading": "りゅうがくせいとして、にほんにきました。",
+    "register": "polite",
+    "en": "I came to Japan as an exchange student.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-06-2",
+    "ja": "住民登録について、おはなしします。",
+    "reading": "じゅうみんとうろくについて、おはなしします。",
+    "register": "polite",
+    "en": "I will talk about resident registration.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-08-1",
+    "ja": "会議は、東京において、おこなわれます。",
+    "reading": "かいぎは、とうきょうにおいて、おこなわれます。",
+    "register": "honorific",
+    "en": "The meeting will be held in Tokyo.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-08-2",
+    "ja": "この問題に関しては、あとでせつめいします。",
+    "reading": "このもんだいにかんしては、あとでせつめいします。",
+    "register": "polite",
+    "en": "About this matter, I will explain later.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-23-1",
+    "ja": "書類をかいた上で、出してください。",
+    "reading": "しょるいをかいたうえで、だしてください。",
+    "register": "polite",
+    "en": "Please hand in the form after you have filled it in.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-23-2",
+    "ja": "登録をしてからでないと、保険は使えません。",
+    "reading": "とうろくをしてからでないと、ほけんはつかえません。",
+    "register": "polite",
+    "en": "You cannot use the insurance until you have registered.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-11-1",
+    "ja": "あさごはんをたべずに、きました。",
+    "reading": "あさごはんをたべずに、きました。",
+    "register": "polite",
+    "en": "I came without eating breakfast.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-11-2",
+    "ja": "かさをもたないで、でかけました。",
+    "reading": "かさをもたないで、でかけました。",
+    "register": "polite",
+    "en": "I went out without taking an umbrella.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-12-1",
+    "ja": "ここは、あるくしかありません。",
+    "reading": "ここは、あるくしかありません。",
+    "register": "polite",
+    "en": "There is nothing to do here but walk.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-12-2",
+    "ja": "あの人は、せんせいにちがいありません。",
+    "reading": "あのひとは、せんせいにちがいありません。",
+    "register": "polite",
+    "en": "That person must be a teacher.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-25-1",
+    "ja": "いちにちににかい、のみます。",
+    "reading": "いちにちににかい、のみます。",
+    "register": "polite",
+    "en": "I take it twice a day.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-25-2",
+    "ja": "この店は、ほかの店のにばい高いです。",
+    "reading": "このみせは、ほかのみせのにばいたかいです。",
+    "register": "polite",
+    "en": "This shop is twice as expensive as the other shops.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-14-1",
+    "ja": "ご確認させていただきます。",
+    "reading": "ごかくにんさせていただきます。",
+    "register": "humble",
+    "en": "Allow me to confirm.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-14-2",
+    "ja": "あした、お休みさせていただきます。",
+    "reading": "あした、おやすみさせていただきます。",
+    "register": "humble",
+    "en": "I will take tomorrow off, if you will allow me.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-22-1",
+    "ja": "あしたはやくくるように、いわれました。",
+    "reading": "あしたはやくくるように、いわれました。",
+    "register": "polite",
+    "en": "I was told to come early tomorrow.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-22-2",
+    "ja": "せんせいは、がくせいにしずかにするようにいいました。",
+    "reading": "せんせいは、がくせいにしずかにするようにいいました。",
+    "register": "polite",
+    "en": "The teacher told the students to be quiet.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-26-1",
+    "ja": "せんせいは、いま、いらっしゃいますか。",
+    "reading": "せんせいは、いま、いらっしゃいますか。",
+    "register": "honorific",
+    "en": "Is the teacher in right now?",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-26-2",
+    "ja": "あした、うかがいます。",
+    "reading": "あした、うかがいます。",
+    "register": "humble",
+    "en": "I will visit tomorrow.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-30-1",
+    "ja": "せんせいが、おしえてくださいました。",
+    "reading": "せんせいが、おしえてくださいました。",
+    "register": "honorific",
+    "en": "The teacher kindly taught me.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-30-2",
+    "ja": "せんせいに、おしえていただきました。",
+    "reading": "せんせいに、おしえていただきました。",
+    "register": "humble",
+    "en": "I was taught by the teacher (and am grateful).",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-15-1",
+    "ja": "ひらがなさえ、よめません。",
+    "reading": "ひらがなさえ、よめません。",
+    "register": "polite",
+    "en": "I cannot even read hiragana.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-15-2",
+    "ja": "駅まで、あるいてじゅっぷんぐらいです。",
+    "reading": "えきまで、あるいてじゅっぷんぐらいです。",
+    "register": "polite",
+    "en": "It is about ten minutes on foot to the station.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-16-1",
+    "ja": "こどものときは、よくあそんだものです。",
+    "reading": "こどものときは、よくあそんだものです。",
+    "register": "polite",
+    "en": "When I was a child, I used to play a lot.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-16-2",
+    "ja": "けんこうのためには、よくねることです。",
+    "reading": "けんこうのためには、よくねることです。",
+    "register": "polite",
+    "en": "For your health, the thing to do is sleep well.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-17-1",
+    "ja": "まどをあけたまま、でかけました。",
+    "reading": "まどをあけたまま、でかけました。",
+    "register": "polite",
+    "en": "I went out leaving the window open.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-17-2",
+    "ja": "かぜ気味なので、はやくねます。",
+    "reading": "かぜぎみなので、はやくねます。",
+    "register": "polite",
+    "en": "I seem to be coming down with a cold, so I will go to bed early.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-18-1",
+    "ja": "ねむくてたまりません。",
+    "reading": "ねむくてたまりません。",
+    "register": "polite",
+    "en": "I am unbearably sleepy.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-18-2",
+    "ja": "おかしを見ると、たべずにはいられません。",
+    "reading": "おかしをみると、たべずにはいられません。",
+    "register": "polite",
+    "en": "When I see sweets, I cannot help eating them.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-24-1",
+    "ja": "わたしがりょうりをするかわりに、あなたがせんたくをしてください。",
+    "reading": "わたしがりょうりをするかわりに、あなたがせんたくをしてください。",
+    "register": "polite",
+    "en": "Instead of me cooking, please do the laundry.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-24-2",
+    "ja": "さむいどころか、あついです。",
+    "reading": "さむいどころか、あついです。",
+    "register": "polite",
+    "en": "Far from cold, it is hot.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-27-1",
+    "ja": "安ければ、買います。",
+    "reading": "やすければ、かいます。",
+    "register": "polite",
+    "en": "If it is cheap, I will buy it.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-27-2",
+    "ja": "あした雨なら、いきません。",
+    "reading": "あしたあめなら、いきません。",
+    "register": "polite",
+    "en": "If it rains tomorrow, I will not go.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-28-1",
+    "ja": "ぜひ、あそびにきてください。",
+    "reading": "ぜひ、あそびにきてください。",
+    "register": "polite",
+    "en": "Please do come and visit.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-28-2",
+    "ja": "なかなか、おもしろい映画ですね。",
+    "reading": "なかなか、おもしろいえいがですね。",
+    "register": "polite",
+    "en": "This is quite an interesting film.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-29-1",
+    "ja": "いくつもりでしたが、いけませんでした。",
+    "reading": "いくつもりでしたが、いけませんでした。",
+    "register": "polite",
+    "en": "I had meant to go, but could not.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-29-2",
+    "ja": "きょうは、あえるはずでした。",
+    "reading": "きょうは、あえるはずでした。",
+    "register": "polite",
+    "en": "I was supposed to be able to meet you today.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-07-1",
+    "ja": "この店は、安いだけでなく、おいしいです。",
+    "reading": "このみせは、やすいだけでなく、おいしいです。",
+    "register": "polite",
+    "en": "This shop is not only cheap but also tasty.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-07-2",
+    "ja": "あついというより、いたいです。",
+    "reading": "あついというより、いたいです。",
+    "register": "polite",
+    "en": "It is less hot than painful.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-10-1",
+    "ja": "だんだん、さむくなってきました。",
+    "reading": "だんだん、さむくなってきました。",
+    "register": "polite",
+    "en": "It has gradually been getting colder.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-10-2",
+    "ja": "これから、もっとあつくなっていきます。",
+    "reading": "これから、もっとあつくなっていきます。",
+    "register": "polite",
+    "en": "From now on it will keep getting hotter.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-19-1",
+    "ja": "ニュースによると、あしたは雨らしいです。",
+    "reading": "ニュースによると、あしたはあめらしいです。",
+    "register": "polite",
+    "en": "According to the news, it seems it will rain tomorrow.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-19-2",
+    "ja": "新聞によると、台風がちかづいているとのことです。",
+    "reading": "しんぶんによると、たいふうがちかづいているとのことです。",
+    "register": "polite",
+    "en": "According to the newspaper, a typhoon is approaching.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-20-1",
+    "ja": "べんきょうしました。しかし、ふごうかくでした。",
+    "reading": "べんきょうしました。しかし、ふごうかくでした。",
+    "register": "polite",
+    "en": "I studied. However, I failed.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-20-2",
+    "ja": "雨がふりました。そのため、電車がとまりました。",
+    "reading": "あめがふりました。そのため、でんしゃがとまりました。",
+    "register": "polite",
+    "en": "It rained. Because of that, the trains stopped.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-31-1",
+    "ja": "しゅうまつにおおぜいくることから、とてもこんでいます。",
+    "reading": "しゅうまつにおおぜいくることから、とてもこんでいます。",
+    "register": "polite",
+    "en": "Because many people come on weekends, it is very crowded.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-31-2",
+    "ja": "雨のために、電車がとまりました。",
+    "reading": "あめのために、でんしゃがとまりました。",
+    "register": "polite",
+    "en": "The trains stopped because of the rain.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-32-1",
+    "ja": "きょねんに比べて、台風がふえました。",
+    "reading": "きょねんにくらべて、たいふうがふえました。",
+    "register": "polite",
+    "en": "Compared with last year, typhoons have increased.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-32-2",
+    "ja": "あにはしずかなのに対して、いもうとはにぎやかです。",
+    "reading": "あにはしずかなのにたいして、いもうとはにぎやかです。",
+    "register": "polite",
+    "en": "My older brother is quiet, whereas my younger sister is lively.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-05-1",
+    "ja": "かいもののついでに、本屋へいきました。",
+    "reading": "かいもののついでに、ほんやへいきました。",
+    "register": "polite",
+    "en": "I went to the bookshop while I was out shopping.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-05-2",
+    "ja": "あつくならないうちに、でかけましょう。",
+    "reading": "あつくならないうちに、でかけましょう。",
+    "register": "polite",
+    "en": "Let us go out before it gets hot.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-21-1",
+    "ja": "この問題は、むずかしい。",
+    "reading": "このもんだいは、むずかしい。",
+    "register": "written",
+    "en": "This problem is difficult. (written style)",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-21-2",
+    "ja": "これは、たいせつなことである。",
+    "reading": "これは、たいせつなことである。",
+    "register": "written",
+    "en": "This is an important matter. (written style)",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-33-1",
+    "ja": "ゆめを見ているかのようです。",
+    "reading": "ゆめをみているかのようです。",
+    "register": "polite",
+    "en": "It is as if I were dreaming.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-33-2",
+    "ja": "きょうは、雨がやみそうにありません。",
+    "reading": "きょうは、あめがやみそうにありません。",
+    "register": "polite",
+    "en": "It does not look like the rain will stop today.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-34-1",
+    "ja": "いそがしくて、りょこうどころではありません。",
+    "reading": "いそがしくて、りょこうどころではありません。",
+    "register": "polite",
+    "en": "I am so busy that travelling is out of the question.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-34-2",
+    "ja": "ここでやめるわけにはいきません。",
+    "reading": "ここでやめるわけにはいきません。",
+    "register": "polite",
+    "en": "I cannot possibly quit here.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-09-1",
+    "ja": "まいにち、にほんごをはなすようにしています。",
+    "reading": "まいにち、にほんごをはなすようにしています。",
+    "register": "polite",
+    "en": "I try to speak Japanese every day.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "sent:G3-09-2",
+    "ja": "にほんごがはなせるようになりました。",
+    "reading": "にほんごがはなせるようになりました。",
+    "register": "polite",
+    "en": "I have become able to speak Japanese.",
+    "source": {
+      "licence": "LIC-ORIGINAL"
+    },
+    "reviewStatus": "unreviewed"
   }
 ]
